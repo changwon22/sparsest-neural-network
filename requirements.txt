@@ -1,0 +1,9 @@
+# Versions used for the recorded runs are listed in README.md.
+numpy
+scipy
+pandas
+matplotlib
+torch
+scikit-learn
+gurobipy    # a Gurobi license is needed to solve the MIPs
+jupyter
