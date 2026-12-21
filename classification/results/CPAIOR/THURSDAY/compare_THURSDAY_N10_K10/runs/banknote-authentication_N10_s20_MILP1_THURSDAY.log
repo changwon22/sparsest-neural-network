@@ -1,0 +1,11 @@
+Set parameter Username
+Set parameter LicenseID to value 2887987
+Academic license - for non-commercial use only - expires 2027-11-24
+data=banknote-authentication  N=10  D=4  K=10  class balance (+1)=0.20
+features: variance, skewness, curtosis, entropy  |  label: class (larger value -> +1)
+MIP: MILP1  exact: f(x_n) = y_n  time limit=900 s CPU
+attempt 1: bounds w=10 b=1  status=TimeLimit  objective=5  LB=2.0  nodes=193221  959.7 s
+CPU 900.2 s, wall 960.0 s
+status=TimeLimit  MSE=2.31e-25  train acc=1.000  spars=5  act=2  min margin=1.000  gap=60.0%
+whole-dataset acc=0.966 (1372 points)  out-of-sample acc=0.965 (1362 points)
+saved results to classification/results/CPAIOR/THURSDAY/compare_THURSDAY_N10_K10/runs/banknote-authentication_N10_s20_MILP1_THURSDAY.json

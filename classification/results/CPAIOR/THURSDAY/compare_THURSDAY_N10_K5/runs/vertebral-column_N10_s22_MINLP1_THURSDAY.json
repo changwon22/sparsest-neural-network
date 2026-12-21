@@ -1,0 +1,133 @@
+{
+  "formulation": "MINLP1",
+  "args": {
+    "K": 5,
+    "N": 10,
+    "data": "vertebral-column",
+    "noise": 0.0,
+    "factor": 0.5,
+    "n_features": 2,
+    "cluster_std": 1.0,
+    "n_total": 1000,
+    "seed": 22,
+    "no_scale": false,
+    "check_conflicts": false,
+    "formulation": "MINLP1",
+    "margin": 1.0,
+    "exact": true,
+    "w_bound": 10.0,
+    "b_bound": 1.0,
+    "v_bound": 1.0,
+    "retries": 3,
+    "time_limit": 900.0,
+    "cpu_time": true,
+    "wall_limit": null,
+    "threads": 1,
+    "verbose": false,
+    "gurobi_log": null,
+    "out": "classification/results/CPAIOR/THURSDAY/compare_THURSDAY_N10_K5/runs/vertebral-column_N10_s22_MINLP1_THURSDAY.json"
+  },
+  "D": 5,
+  "features": [
+    "pelvic_incidence",
+    "pelvic_tilt",
+    "lumbar_lordosis_angle",
+    "pelvic_radius",
+    "degree_spondylolisthesis"
+  ],
+  "label": "class=Abnormal",
+  "n_total": 309,
+  "n_oos": 299,
+  "train_idx": [
+    81,
+    200,
+    60,
+    231,
+    287,
+    141,
+    27,
+    199,
+    5,
+    110
+  ],
+  "attempts": [
+    {
+      "w_bound": 10.0,
+      "b_bound": 1.0,
+      "status": "TimeLimit",
+      "UB": 14.0,
+      "LB": 1.0000000000000016,
+      "nodes": 227924,
+      "runtime": 907.4059998989105,
+      "subproblems": null
+    }
+  ],
+  "status": "TimeLimit",
+  "objective": 14.0,
+  "LB": 1.0000000000000016,
+  "nodes": 227924,
+  "runtime": 907.4059998989105,
+  "cpu_seconds": 900.046875,
+  "wall_seconds": 907.473387002945,
+  "wall_limit": null,
+  "wall_capped": false,
+  "full_acc": 0.6051779935275081,
+  "oos_acc": 0.5919732441471572,
+  "mse": 1.0275983183106385e-26,
+  "acc": 1.0,
+  "spars": 14,
+  "act": 4,
+  "min_margin": 0.9999999999998432,
+  "gap": 92.85714285714285,
+  "W": [
+    [
+      0.0,
+      3.1787960329980924,
+      5.572047022619997,
+      -0.4689712816081659,
+      0.0
+    ],
+    [
+      0.0,
+      -8.899639523632352,
+      -4.11275830421086,
+      0.0,
+      0.0
+    ],
+    [
+      9.683056852732127,
+      5.266540846186344,
+      0.0,
+      1.925979263393983,
+      0.0
+    ],
+    [
+      5.8001968659345176,
+      7.166358324698096,
+      9.331034402851513,
+      0.0,
+      0.0
+    ],
+    [
+      -9.683056852732127,
+      0.0,
+      0.0,
+      -4.429699132711481,
+      0.0
+    ]
+  ],
+  "b": [
+    0.0,
+    0.0,
+    0.0,
+    0.5571541138733214,
+    0.0
+  ],
+  "v": [
+    -1.0,
+    1.0,
+    1.0,
+    1.0,
+    -1.0
+  ]
+}

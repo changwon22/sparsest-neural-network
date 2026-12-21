@@ -1,0 +1,10 @@
+Set parameter Username
+Set parameter LicenseID to value 2887987
+Academic license - for non-commercial use only - expires 2027-11-24
+data=habermans-survival  N=10  D=3  K=5  class balance (+1)=0.50
+features: age, operation_year, positive_auxillary_nodes  |  label: survival_status=died_within_5_years (larger value -> +1)
+MIP: MINLP1  exact: f(x_n) = y_n  time limit=900 s CPU
+attempt 1: bounds w=10 b=1  status=TimeLimit  objective=inf  LB=1.0000000000000009  nodes=277576  909.7 s
+CPU 900.0 s, wall 909.7 s
+no solution found (status=TimeLimit)
+saved results to classification/results/CPAIOR/THURSDAY/compare_THURSDAY_N10_K5/runs/habermans-survival_N10_s22_MINLP1_THURSDAY.json

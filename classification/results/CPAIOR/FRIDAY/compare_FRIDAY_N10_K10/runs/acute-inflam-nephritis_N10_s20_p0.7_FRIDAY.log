@@ -1,0 +1,55 @@
+data=acute-inflam-nephritis  N=10  D=6  K=10  p=0.7  class balance (+1)=0.20
+features: temperature, nausea=yes, lumbar-pain=yes, urine-pushing=yes, micturition-pains=yes, burning-urethra=yes  |  label: nephritis=yes (larger value -> +1)
+snapshot: fixed (old v x old w)
+best iterate checked every 100 epochs; stop: epoch >= max(3 x e_best, e_best + 30000), CPU budget 300 s, at most 10000000 epochs
+Epoch 1:  MSE=9.41e-01  train acc=0.500  spars=70  act=10  lp=6.6438
+Epoch 1000:  MSE=5.27e-06  train acc=1.000  spars=36  act=9  lp=7.2118
+Epoch 2000:  MSE=1.85e-08  train acc=1.000  spars=21  act=7  lp=5.6259
+Epoch 3000:  MSE=4.67e-09  train acc=1.000  spars=18  act=7  lp=5.2574
+Epoch 4000:  MSE=9.78e-10  train acc=1.000  spars=15  act=6  lp=4.7698
+Epoch 5000:  MSE=3.84e-10  train acc=1.000  spars=11  act=5  lp=4.2051
+Epoch 6000:  MSE=1.55e-09  train acc=1.000  spars=10  act=5  lp=3.9980
+Epoch 7000:  MSE=4.08e-10  train acc=1.000  spars=8  act=4  lp=3.8487
+Epoch 8000:  MSE=2.35e-10  train acc=1.000  spars=7  act=3  lp=3.6655
+Epoch 9000:  MSE=5.76e-10  train acc=1.000  spars=6  act=3  lp=3.6271
+Epoch 10000:  MSE=1.87e-11  train acc=1.000  spars=6  act=3  lp=3.6033
+Epoch 11000:  MSE=8.17e-07  train acc=1.000  spars=6  act=3  lp=3.5796
+Epoch 12000:  MSE=2.30e-06  train acc=1.000  spars=6  act=3  lp=3.5863
+Epoch 13000:  MSE=9.23e-07  train acc=1.000  spars=6  act=3  lp=3.5637
+Epoch 14000:  MSE=9.24e-08  train acc=1.000  spars=6  act=3  lp=3.5414
+Epoch 15000:  MSE=2.03e-06  train acc=1.000  spars=6  act=3  lp=3.4830
+Epoch 16000:  MSE=5.16e-12  train acc=1.000  spars=5  act=3  lp=3.4812
+Epoch 17000:  MSE=1.57e-08  train acc=1.000  spars=5  act=3  lp=3.4670
+Epoch 18000:  MSE=7.94e-12  train acc=1.000  spars=5  act=3  lp=3.4812
+Epoch 19000:  MSE=6.05e-12  train acc=1.000  spars=5  act=3  lp=3.4941
+Epoch 20000:  MSE=4.39e-07  train acc=1.000  spars=5  act=3  lp=3.4662
+Epoch 21000:  MSE=3.18e-08  train acc=1.000  spars=5  act=3  lp=3.4646
+Epoch 22000:  MSE=1.65e-06  train acc=1.000  spars=5  act=3  lp=3.4957
+Epoch 23000:  MSE=2.62e-07  train acc=1.000  spars=5  act=3  lp=3.4666
+Epoch 24000:  MSE=2.07e-11  train acc=1.000  spars=5  act=3  lp=3.4883
+Epoch 25000:  MSE=1.79e-08  train acc=1.000  spars=5  act=3  lp=3.4731
+Epoch 26000:  MSE=1.96e-07  train acc=1.000  spars=5  act=3  lp=3.4681
+Epoch 27000:  MSE=1.23e-11  train acc=1.000  spars=5  act=3  lp=3.4844
+Epoch 28000:  MSE=1.20e-11  train acc=1.000  spars=5  act=3  lp=3.4754
+Epoch 29000:  MSE=4.64e-07  train acc=1.000  spars=5  act=3  lp=3.4893
+Epoch 30000:  MSE=4.61e-07  train acc=1.000  spars=5  act=3  lp=3.4645
+Epoch 31000:  MSE=7.25e-12  train acc=1.000  spars=5  act=3  lp=3.4685
+Epoch 32000:  MSE=1.67e-07  train acc=1.000  spars=5  act=3  lp=3.4723
+Epoch 33000:  MSE=5.70e-11  train acc=1.000  spars=5  act=3  lp=3.4794
+Epoch 34000:  MSE=3.68e-07  train acc=1.000  spars=5  act=3  lp=3.4787
+Epoch 35000:  MSE=2.07e-07  train acc=1.000  spars=5  act=3  lp=3.4820
+Epoch 36000:  MSE=7.19e-12  train acc=1.000  spars=5  act=3  lp=3.4799
+Epoch 37000:  MSE=5.16e-06  train acc=1.000  spars=5  act=3  lp=3.4617
+Epoch 38000:  MSE=2.61e-07  train acc=1.000  spars=5  act=3  lp=3.4700
+Epoch 39000:  MSE=7.31e-08  train acc=1.000  spars=5  act=3  lp=3.4722
+Epoch 40000:  MSE=8.30e-07  train acc=1.000  spars=5  act=3  lp=3.4710
+Epoch 41000:  MSE=9.98e-07  train acc=1.000  spars=5  act=3  lp=3.4641
+Epoch 42000:  MSE=1.81e-06  train acc=1.000  spars=5  act=3  lp=3.4648
+Epoch 43000:  MSE=3.01e-08  train acc=1.000  spars=5  act=3  lp=3.4664
+Epoch 44000:  MSE=3.00e-11  train acc=1.000  spars=5  act=3  lp=3.4899
+Epoch 45000:  MSE=5.22e-07  train acc=1.000  spars=5  act=3  lp=3.4639
+Epoch 45300:  MSE=5.48e-09  train acc=1.000  spars=5  act=3  lp=3.4752
+stopped at epoch 45300 (rule); CPU 62.4 s, wall 63.0 s
+last iterate: train acc=1.000 spars=5 whole-dataset acc=0.833 (120 points)  out-of-sample acc=0.818 (110 points)
+best iterate (epoch 15100): train acc=1.000 spars=5 act=3 whole-dataset acc=0.833  out-of-sample acc=0.818
+saved metrics to src\results\compare_20261206_040848_K10\runs\acute-inflam-nephritis_N10_s20_p0.7.json

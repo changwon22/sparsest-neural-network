@@ -1,0 +1,117 @@
+{
+  "formulation": "MINLP1",
+  "args": {
+    "K": 5,
+    "N": 10,
+    "data": "blood-transfusion-center",
+    "noise": 0.0,
+    "factor": 0.5,
+    "n_features": 2,
+    "cluster_std": 1.0,
+    "n_total": 1000,
+    "seed": 22,
+    "no_scale": false,
+    "check_conflicts": false,
+    "formulation": "MINLP1",
+    "margin": 1.0,
+    "exact": true,
+    "w_bound": 10.0,
+    "b_bound": 1.0,
+    "v_bound": 1.0,
+    "retries": 3,
+    "time_limit": 900.0,
+    "cpu_time": true,
+    "wall_limit": null,
+    "threads": 1,
+    "verbose": false,
+    "gurobi_log": null,
+    "out": "classification/results/CPAIOR/THURSDAY/compare_THURSDAY_N10_K5/runs/blood-transfusion-center_N10_s22_MINLP1_THURSDAY.json"
+  },
+  "D": 3,
+  "features": [
+    "Recency",
+    "Frequency",
+    "Time"
+  ],
+  "label": "Donated_Blood",
+  "n_total": 748,
+  "n_oos": 738,
+  "train_idx": [
+    197,
+    487,
+    147,
+    569,
+    701,
+    343,
+    65,
+    488,
+    12,
+    271
+  ],
+  "attempts": [
+    {
+      "w_bound": 10.0,
+      "b_bound": 1.0,
+      "status": "TimeLimit",
+      "UB": 8.0,
+      "LB": 1.0000000000000013,
+      "nodes": 236309,
+      "runtime": 919.1010000705719,
+      "subproblems": null
+    }
+  ],
+  "status": "TimeLimit",
+  "objective": 8.0,
+  "LB": 1.0000000000000013,
+  "nodes": 236309,
+  "runtime": 919.1010000705719,
+  "cpu_seconds": 900.078125,
+  "wall_seconds": 919.2110025882721,
+  "wall_limit": null,
+  "wall_capped": false,
+  "full_acc": 0.7887700534759359,
+  "oos_acc": 0.7859078590785907,
+  "mse": 1.3290694018499003e-26,
+  "acc": 1.0,
+  "spars": 8,
+  "act": 4,
+  "min_margin": 0.9999999999999651,
+  "gap": 87.49999999999997,
+  "W": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -6.687698971363538
+    ],
+    [
+      -1.335205489619058,
+      0.0,
+      -1.3352054896192163,
+      0.0,
+      9.968358942092845
+    ],
+    [
+      0.0,
+      -1.5429864345258328,
+      1.5429864345258526,
+      0.0,
+      -3.9818902104988347
+    ]
+  ],
+  "b": [
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "v": [
+    1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    1.0
+  ]
+}

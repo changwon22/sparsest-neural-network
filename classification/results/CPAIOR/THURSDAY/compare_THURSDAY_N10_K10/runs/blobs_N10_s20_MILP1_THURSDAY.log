@@ -1,0 +1,11 @@
+Set parameter Username
+Set parameter LicenseID to value 2887987
+Academic license - for non-commercial use only - expires 2027-11-24
+data=blobs  N=10  D=2  K=10  class balance (+1)=0.50
+features: x1, x2  |  label: class (larger value -> +1)
+MIP: MILP1  exact: f(x_n) = y_n  time limit=900 s CPU
+attempt 1: bounds w=10 b=1  status=TimeLimit  objective=5  LB=3.0  nodes=224636  936.9 s
+CPU 900.1 s, wall 937.2 s
+status=TimeLimit  MSE=0.00e+00  train acc=1.000  spars=5  act=3  min margin=1.000  gap=40.0%
+whole-dataset acc=0.998 (1000 points)  out-of-sample acc=0.998 (990 points)
+saved results to classification/results/CPAIOR/THURSDAY/compare_THURSDAY_N10_K10/runs/blobs_N10_s20_MILP1_THURSDAY.json

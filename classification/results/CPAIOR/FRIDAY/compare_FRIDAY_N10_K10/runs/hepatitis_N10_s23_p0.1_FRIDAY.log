@@ -1,0 +1,52 @@
+data=hepatitis  N=10  D=4  K=10  p=0.1  class balance (+1)=0.00
+features: Age, Sex=female, Antivirals=yes, Histology=yes  |  label: Class=die (larger value -> +1)
+snapshot: fixed (old v x old w)
+best iterate checked every 100 epochs; stop: epoch >= max(3 x e_best, e_best + 30000), CPU budget 300 s, at most 10000000 epochs
+Epoch 1:  MSE=1.28e+00  train acc=0.200  spars=50  act=10  lp=34.4814
+Epoch 1000:  MSE=1.72e-08  train acc=1.000  spars=10  act=4  lp=8.1481
+Epoch 2000:  MSE=5.82e-09  train acc=1.000  spars=8  act=4  lp=6.6233
+Epoch 3000:  MSE=1.16e-08  train acc=1.000  spars=7  act=4  lp=5.7637
+Epoch 4000:  MSE=1.12e-10  train acc=1.000  spars=6  act=3  lp=5.1041
+Epoch 5000:  MSE=4.05e-11  train acc=1.000  spars=6  act=3  lp=5.0556
+Epoch 6000:  MSE=1.31e-11  train acc=1.000  spars=6  act=3  lp=4.9248
+Epoch 7000:  MSE=5.68e-12  train acc=1.000  spars=4  act=3  lp=3.4723
+Epoch 8000:  MSE=2.05e-11  train acc=1.000  spars=4  act=3  lp=3.4688
+Epoch 9000:  MSE=3.13e-06  train acc=1.000  spars=4  act=3  lp=3.4631
+Epoch 10000:  MSE=7.26e-06  train acc=1.000  spars=4  act=3  lp=3.4544
+Epoch 11000:  MSE=3.64e-12  train acc=1.000  spars=4  act=3  lp=3.4391
+Epoch 12000:  MSE=1.88e-09  train acc=1.000  spars=4  act=3  lp=3.3558
+Epoch 13000:  MSE=1.42e-14  train acc=1.000  spars=3  act=3  lp=2.6875
+Epoch 14000:  MSE=1.16e-08  train acc=1.000  spars=3  act=3  lp=2.6875
+Epoch 15000:  MSE=4.78e-11  train acc=1.000  spars=3  act=3  lp=2.6874
+Epoch 16000:  MSE=2.22e-12  train acc=1.000  spars=3  act=3  lp=2.6873
+Epoch 17000:  MSE=2.55e-08  train acc=1.000  spars=3  act=3  lp=2.6873
+Epoch 18000:  MSE=3.01e-11  train acc=1.000  spars=3  act=3  lp=2.6872
+Epoch 19000:  MSE=7.78e-11  train acc=1.000  spars=3  act=3  lp=2.6871
+Epoch 20000:  MSE=4.20e-10  train acc=1.000  spars=3  act=3  lp=2.6870
+Epoch 21000:  MSE=3.20e-10  train acc=1.000  spars=3  act=3  lp=2.6869
+Epoch 22000:  MSE=5.00e-08  train acc=1.000  spars=3  act=3  lp=2.6868
+Epoch 23000:  MSE=1.11e-09  train acc=1.000  spars=3  act=3  lp=2.6866
+Epoch 24000:  MSE=9.28e-07  train acc=1.000  spars=3  act=3  lp=2.6861
+Epoch 25000:  MSE=9.24e-12  train acc=1.000  spars=3  act=3  lp=2.6862
+Epoch 26000:  MSE=2.49e-06  train acc=1.000  spars=3  act=3  lp=2.6855
+Epoch 27000:  MSE=1.28e-09  train acc=1.000  spars=3  act=3  lp=2.6857
+Epoch 28000:  MSE=1.74e-06  train acc=1.000  spars=3  act=3  lp=2.6858
+Epoch 29000:  MSE=4.30e-13  train acc=1.000  spars=3  act=3  lp=2.6851
+Epoch 30000:  MSE=5.82e-11  train acc=1.000  spars=3  act=3  lp=2.6848
+Epoch 31000:  MSE=1.37e-06  train acc=1.000  spars=3  act=3  lp=2.6847
+Epoch 32000:  MSE=2.30e-09  train acc=1.000  spars=3  act=3  lp=2.6839
+Epoch 33000:  MSE=2.05e-12  train acc=1.000  spars=3  act=3  lp=2.6834
+Epoch 34000:  MSE=3.65e-09  train acc=1.000  spars=3  act=3  lp=2.6828
+Epoch 35000:  MSE=1.62e-08  train acc=1.000  spars=3  act=3  lp=2.6821
+Epoch 36000:  MSE=5.64e-11  train acc=1.000  spars=3  act=3  lp=2.6814
+Epoch 37000:  MSE=4.71e-10  train acc=1.000  spars=3  act=3  lp=2.6806
+Epoch 38000:  MSE=2.52e-05  train acc=1.000  spars=3  act=3  lp=2.6782
+Epoch 39000:  MSE=1.70e-07  train acc=1.000  spars=3  act=3  lp=2.6786
+Epoch 40000:  MSE=5.45e-09  train acc=1.000  spars=3  act=3  lp=2.6773
+Epoch 41000:  MSE=8.32e-08  train acc=1.000  spars=3  act=3  lp=2.6758
+Epoch 42000:  MSE=3.77e-07  train acc=1.000  spars=3  act=3  lp=2.6744
+Epoch 42100:  MSE=2.27e-11  train acc=1.000  spars=3  act=3  lp=2.6741
+stopped at epoch 42100 (rule); CPU 67.5 s, wall 102.4 s
+last iterate: train acc=1.000 spars=3 whole-dataset acc=0.690 (155 points)  out-of-sample acc=0.669 (145 points)
+best iterate (epoch 12100): train acc=1.000 spars=3 act=3 whole-dataset acc=0.690  out-of-sample acc=0.669
+saved metrics to src\results\compare_20261206_040848_K10\runs\hepatitis_N10_s23_p0.1.json

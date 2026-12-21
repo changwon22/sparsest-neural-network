@@ -1,0 +1,162 @@
+{
+  "formulation": "MILP6",
+  "args": {
+    "K": 5,
+    "N": 10,
+    "data": "blood-transfusion-center",
+    "noise": 0.0,
+    "factor": 0.5,
+    "n_features": 2,
+    "cluster_std": 1.0,
+    "n_total": 1000,
+    "seed": 22,
+    "no_scale": false,
+    "check_conflicts": false,
+    "formulation": "MILP6",
+    "margin": 1.0,
+    "exact": true,
+    "w_bound": 10.0,
+    "b_bound": 100.0,
+    "v_bound": 1.0,
+    "retries": 0,
+    "time_limit": 900.0,
+    "cpu_time": true,
+    "wall_limit": null,
+    "threads": 1,
+    "verbose": false,
+    "gurobi_log": null,
+    "out": "classification/results/CPAIOR/SATURDAY/compare_SATURDAY_N10_K5/runs/blood-transfusion-center_N10_s22_MILP6_SATURDAY.json"
+  },
+  "D": 3,
+  "features": [
+    "Recency",
+    "Frequency",
+    "Time"
+  ],
+  "label": "Donated_Blood",
+  "n_total": 748,
+  "n_oos": 738,
+  "train_idx": [
+    197,
+    487,
+    147,
+    569,
+    701,
+    343,
+    65,
+    488,
+    12,
+    271
+  ],
+  "attempts": [
+    {
+      "w_bound": 10.0,
+      "b_bound": 100.0,
+      "status": "Optimal",
+      "UB": 5.0,
+      "LB": 5.0,
+      "nodes": 4424,
+      "runtime": 4.550999879837036,
+      "subproblems": [
+        {
+          "k": 2,
+          "status": "Optimal",
+          "cpu_seconds": 3.875,
+          "gurobi_seconds": 3.953000068664551,
+          "time_limit": 500.0,
+          "nodes": 3931,
+          "UB": 5.0,
+          "LB": 5.0,
+          "cutoff": null
+        },
+        {
+          "k": 3,
+          "status": "Cutoff",
+          "cpu_seconds": 0.59375,
+          "gurobi_seconds": 0.5869998931884766,
+          "time_limit": 448.0625,
+          "nodes": 491,
+          "UB": null,
+          "LB": 4.001000000500102,
+          "cutoff": 4.001
+        },
+        {
+          "k": 1,
+          "status": "Cutoff",
+          "cpu_seconds": 0.015625,
+          "gurobi_seconds": 0.00599980354309082,
+          "time_limit": 447.765625,
+          "nodes": 1,
+          "UB": null,
+          "LB": 4.001000000500102,
+          "cutoff": 4.001
+        },
+        {
+          "k": 4,
+          "status": "Cutoff",
+          "cpu_seconds": 0.03125,
+          "gurobi_seconds": 0.005000114440917969,
+          "time_limit": 895.515625,
+          "nodes": 1,
+          "UB": null,
+          "LB": 4.001000000500102,
+          "cutoff": 4.001
+        }
+      ]
+    }
+  ],
+  "status": "Optimal",
+  "objective": 5.0,
+  "LB": 5.0,
+  "nodes": 4424,
+  "runtime": 4.550999879837036,
+  "cpu_seconds": 4.515625,
+  "wall_seconds": 4.600908279418945,
+  "wall_limit": null,
+  "wall_capped": false,
+  "full_acc": 0.7874331550802139,
+  "oos_acc": 0.7845528455284553,
+  "mse": 4.0822607677291425e-25,
+  "acc": 1.0,
+  "spars": 5,
+  "act": 3,
+  "min_margin": 0.9999999999985927,
+  "gap": 0.0,
+  "W": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -7.071308287287617
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      10.0
+    ],
+    [
+      0.0,
+      1.6681860503337282,
+      0.0,
+      0.0,
+      -3.5726298044084492
+    ]
+  ],
+  "b": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "v": [
+    -1.0,
+    -1.0,
+    1.0,
+    1.0,
+    1.0
+  ]
+}

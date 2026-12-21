@@ -1,0 +1,117 @@
+{
+  "formulation": "MILP1",
+  "args": {
+    "K": 5,
+    "N": 10,
+    "data": "habermans-survival",
+    "noise": 0.0,
+    "factor": 0.5,
+    "n_features": 2,
+    "cluster_std": 1.0,
+    "n_total": 1000,
+    "seed": 22,
+    "no_scale": false,
+    "check_conflicts": false,
+    "formulation": "MILP1",
+    "margin": 1.0,
+    "exact": true,
+    "w_bound": 10.0,
+    "b_bound": 1.0,
+    "v_bound": 1.0,
+    "retries": 3,
+    "time_limit": 900.0,
+    "cpu_time": true,
+    "wall_limit": null,
+    "threads": 1,
+    "verbose": false,
+    "gurobi_log": null,
+    "out": "classification/results/CPAIOR/THURSDAY/compare_THURSDAY_N10_K5/runs/habermans-survival_N10_s22_MILP1_THURSDAY.json"
+  },
+  "D": 3,
+  "features": [
+    "age",
+    "operation_year",
+    "positive_auxillary_nodes"
+  ],
+  "label": "survival_status=died_within_5_years",
+  "n_total": 306,
+  "n_oos": 296,
+  "train_idx": [
+    80,
+    198,
+    59,
+    229,
+    284,
+    140,
+    26,
+    197,
+    5,
+    109
+  ],
+  "attempts": [
+    {
+      "w_bound": 10.0,
+      "b_bound": 1.0,
+      "status": "TimeLimit",
+      "UB": 9.0,
+      "LB": 4.0,
+      "nodes": 780915,
+      "runtime": 1000.4119999408722,
+      "subproblems": null
+    }
+  ],
+  "status": "TimeLimit",
+  "objective": 9.0,
+  "LB": 4.0,
+  "nodes": 780915,
+  "runtime": 1000.4119999408722,
+  "cpu_seconds": 900.4375,
+  "wall_seconds": 1000.911707162857,
+  "wall_limit": null,
+  "wall_capped": false,
+  "full_acc": 0.6045751633986928,
+  "oos_acc": 0.5912162162162162,
+  "mse": 9.501426649112553e-14,
+  "acc": 1.0,
+  "spars": 9,
+  "act": 5,
+  "min_margin": 0.9999999999999991,
+  "gap": 55.55555555555556,
+  "W": [
+    [
+      0.0,
+      8.04956625290334,
+      2.1084981587267326,
+      0.0,
+      5.759419746660105
+    ],
+    [
+      0.0,
+      8.246962537528239,
+      0.0,
+      10.0,
+      0.0
+    ],
+    [
+      0.0,
+      -2.5627017439079722,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "b": [
+    1.0,
+    0.0,
+    0.8515487165541896,
+    0.0,
+    1.0
+  ],
+  "v": [
+    -1.0,
+    -1.0,
+    1.0,
+    1.0,
+    1.0
+  ]
+}

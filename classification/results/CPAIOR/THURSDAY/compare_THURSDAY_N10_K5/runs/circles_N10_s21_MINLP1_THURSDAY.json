@@ -1,0 +1,71 @@
+{
+  "formulation": "MINLP1",
+  "args": {
+    "K": 5,
+    "N": 10,
+    "data": "circles",
+    "noise": 0.0,
+    "factor": 0.5,
+    "n_features": 2,
+    "cluster_std": 1.0,
+    "n_total": 1000,
+    "seed": 21,
+    "no_scale": false,
+    "check_conflicts": false,
+    "formulation": "MINLP1",
+    "margin": 1.0,
+    "exact": true,
+    "w_bound": 10.0,
+    "b_bound": 1.0,
+    "v_bound": 1.0,
+    "retries": 3,
+    "time_limit": 900.0,
+    "cpu_time": true,
+    "wall_limit": null,
+    "threads": 1,
+    "verbose": false,
+    "gurobi_log": null,
+    "out": "classification/results/CPAIOR/THURSDAY/compare_THURSDAY_N10_K5/runs/circles_N10_s21_MINLP1_THURSDAY.json"
+  },
+  "D": 2,
+  "features": [
+    "x1",
+    "x2"
+  ],
+  "label": "class",
+  "n_total": 1000,
+  "n_oos": 990,
+  "train_idx": [
+    463,
+    88,
+    602,
+    630,
+    298,
+    706,
+    383,
+    774,
+    293,
+    343
+  ],
+  "attempts": [
+    {
+      "w_bound": 10.0,
+      "b_bound": 1.0,
+      "status": "TimeLimit",
+      "UB": Infinity,
+      "LB": 2.0,
+      "nodes": 281026,
+      "runtime": 907.9990000724792,
+      "subproblems": null
+    }
+  ],
+  "status": "TimeLimit",
+  "objective": Infinity,
+  "LB": 2.0,
+  "nodes": 281026,
+  "runtime": 907.9990000724792,
+  "cpu_seconds": 900.046875,
+  "wall_seconds": 908.0605852603912,
+  "wall_limit": null,
+  "wall_capped": false
+}

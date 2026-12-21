@@ -1,0 +1,186 @@
+{
+  "formulation": "MILP6",
+  "args": {
+    "K": 5,
+    "N": 10,
+    "data": "acute-inflam-urinary",
+    "noise": 0.0,
+    "factor": 0.5,
+    "n_features": 2,
+    "cluster_std": 1.0,
+    "n_total": 1000,
+    "seed": 20,
+    "no_scale": false,
+    "check_conflicts": false,
+    "formulation": "MILP6",
+    "margin": 1.0,
+    "exact": true,
+    "w_bound": 10.0,
+    "b_bound": 100.0,
+    "v_bound": 1.0,
+    "retries": 0,
+    "time_limit": 900.0,
+    "cpu_time": true,
+    "wall_limit": null,
+    "threads": 1,
+    "verbose": false,
+    "gurobi_log": null,
+    "out": "classification/results/CPAIOR/SATURDAY/compare_SATURDAY_N10_K5/runs/acute-inflam-urinary_N10_s20_MILP6_SATURDAY.json"
+  },
+  "D": 6,
+  "features": [
+    "temperature",
+    "nausea=yes",
+    "lumbar-pain=yes",
+    "urine-pushing=yes",
+    "micturition-pains=yes",
+    "burning-urethra=yes"
+  ],
+  "label": "bladder-inflammation=yes",
+  "n_total": 120,
+  "n_oos": 110,
+  "train_idx": [
+    116,
+    31,
+    29,
+    14,
+    102,
+    49,
+    61,
+    28,
+    99,
+    52
+  ],
+  "attempts": [
+    {
+      "w_bound": 10.0,
+      "b_bound": 100.0,
+      "status": "Optimal",
+      "UB": 2.0,
+      "LB": 2.0,
+      "nodes": 4,
+      "runtime": 0.1700000762939453,
+      "subproblems": [
+        {
+          "k": 2,
+          "status": "Optimal",
+          "cpu_seconds": 0.140625,
+          "gurobi_seconds": 0.13700008392333984,
+          "time_limit": 500.0,
+          "nodes": 1,
+          "UB": 2.0,
+          "LB": 2.0,
+          "cutoff": null
+        },
+        {
+          "k": 3,
+          "status": "Cutoff",
+          "cpu_seconds": 0.015625,
+          "gurobi_seconds": 0.013000011444091797,
+          "time_limit": 449.9296875,
+          "nodes": 1,
+          "UB": null,
+          "LB": 1.0010000002001,
+          "cutoff": 1.001
+        },
+        {
+          "k": 1,
+          "status": "Cutoff",
+          "cpu_seconds": 0.03125,
+          "gurobi_seconds": 0.007999897003173828,
+          "time_limit": 449.921875,
+          "nodes": 1,
+          "UB": null,
+          "LB": 1.0010000002001,
+          "cutoff": 1.001
+        },
+        {
+          "k": 4,
+          "status": "Cutoff",
+          "cpu_seconds": 0.0,
+          "gurobi_seconds": 0.012000083923339844,
+          "time_limit": 899.8125,
+          "nodes": 1,
+          "UB": null,
+          "LB": 1.0010000002001,
+          "cutoff": 1.001
+        }
+      ]
+    }
+  ],
+  "status": "Optimal",
+  "objective": 2.0,
+  "LB": 2.0,
+  "nodes": 4,
+  "runtime": 0.1700000762939453,
+  "cpu_seconds": 0.1875,
+  "wall_seconds": 0.2365870475769043,
+  "wall_limit": null,
+  "wall_capped": false,
+  "full_acc": 0.8333333333333334,
+  "oos_acc": 0.8181818181818182,
+  "mse": 0.0,
+  "acc": 1.0,
+  "spars": 2,
+  "act": 2,
+  "min_margin": 1.0,
+  "gap": 0.0,
+  "W": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      -1.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "b": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "v": [
+    -1.0,
+    -1.0,
+    1.0,
+    1.0,
+    1.0
+  ]
+}

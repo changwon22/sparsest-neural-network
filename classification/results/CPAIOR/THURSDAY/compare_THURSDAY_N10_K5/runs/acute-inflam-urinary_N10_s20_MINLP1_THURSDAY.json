@@ -1,0 +1,141 @@
+{
+  "formulation": "MINLP1",
+  "args": {
+    "K": 5,
+    "N": 10,
+    "data": "acute-inflam-urinary",
+    "noise": 0.0,
+    "factor": 0.5,
+    "n_features": 2,
+    "cluster_std": 1.0,
+    "n_total": 1000,
+    "seed": 20,
+    "no_scale": false,
+    "check_conflicts": false,
+    "formulation": "MINLP1",
+    "margin": 1.0,
+    "exact": true,
+    "w_bound": 10.0,
+    "b_bound": 1.0,
+    "v_bound": 1.0,
+    "retries": 3,
+    "time_limit": 900.0,
+    "cpu_time": true,
+    "wall_limit": null,
+    "threads": 1,
+    "verbose": false,
+    "gurobi_log": null,
+    "out": "classification/results/CPAIOR/THURSDAY/compare_THURSDAY_N10_K5/runs/acute-inflam-urinary_N10_s20_MINLP1_THURSDAY.json"
+  },
+  "D": 6,
+  "features": [
+    "temperature",
+    "nausea=yes",
+    "lumbar-pain=yes",
+    "urine-pushing=yes",
+    "micturition-pains=yes",
+    "burning-urethra=yes"
+  ],
+  "label": "bladder-inflammation=yes",
+  "n_total": 120,
+  "n_oos": 110,
+  "train_idx": [
+    116,
+    31,
+    29,
+    14,
+    102,
+    49,
+    61,
+    28,
+    99,
+    52
+  ],
+  "attempts": [
+    {
+      "w_bound": 10.0,
+      "b_bound": 1.0,
+      "status": "TimeLimit",
+      "UB": 2.0,
+      "LB": 1.0000000000000084,
+      "nodes": 571091,
+      "runtime": 930.6490001678467,
+      "subproblems": null
+    }
+  ],
+  "status": "TimeLimit",
+  "objective": 2.0,
+  "LB": 1.0000000000000084,
+  "nodes": 571091,
+  "runtime": 930.6490001678467,
+  "cpu_seconds": 900.015625,
+  "wall_seconds": 930.6810204982758,
+  "wall_limit": null,
+  "wall_capped": false,
+  "full_acc": 0.8333333333333334,
+  "oos_acc": 0.8181818181818182,
+  "mse": 0.0,
+  "acc": 1.0,
+  "spars": 2,
+  "act": 2,
+  "min_margin": 1.0,
+  "gap": 49.99999999999958,
+  "W": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      -1.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "b": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "v": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    -1.0
+  ]
+}

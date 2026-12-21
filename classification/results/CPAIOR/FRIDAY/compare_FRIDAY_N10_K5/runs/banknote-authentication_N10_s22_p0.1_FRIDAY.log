@@ -1,0 +1,41 @@
+data=banknote-authentication  N=10  D=4  K=5  p=0.1  class balance (+1)=0.40
+features: variance, skewness, curtosis, entropy  |  label: class (larger value -> +1)
+snapshot: fixed (old v x old w)
+best iterate checked every 100 epochs; stop: epoch >= max(3 x e_best, e_best + 30000), CPU budget 300 s, at most 10000000 epochs
+Epoch 1:  MSE=1.04e+00  train acc=0.600  spars=25  act=5  lp=17.1464
+Epoch 1000:  MSE=3.63e-02  train acc=1.000  spars=8  act=4  lp=8.3642
+Epoch 2000:  MSE=1.90e-02  train acc=1.000  spars=7  act=4  lp=7.6887
+Epoch 3000:  MSE=1.90e-02  train acc=1.000  spars=7  act=4  lp=7.6918
+Epoch 4000:  MSE=1.90e-02  train acc=1.000  spars=7  act=4  lp=7.6850
+Epoch 5000:  MSE=1.89e-02  train acc=1.000  spars=7  act=4  lp=7.6894
+Epoch 6000:  MSE=1.89e-02  train acc=1.000  spars=7  act=4  lp=7.6935
+Epoch 7000:  MSE=1.90e-02  train acc=1.000  spars=7  act=4  lp=7.6881
+Epoch 8000:  MSE=1.90e-02  train acc=1.000  spars=7  act=4  lp=7.6895
+Epoch 9000:  MSE=1.90e-02  train acc=1.000  spars=7  act=4  lp=7.6946
+Epoch 10000:  MSE=1.90e-02  train acc=1.000  spars=7  act=4  lp=7.6898
+Epoch 11000:  MSE=1.90e-02  train acc=1.000  spars=7  act=4  lp=7.6882
+Epoch 12000:  MSE=1.91e-02  train acc=1.000  spars=7  act=4  lp=7.6841
+Epoch 13000:  MSE=1.90e-02  train acc=1.000  spars=7  act=4  lp=7.6906
+Epoch 14000:  MSE=1.90e-02  train acc=1.000  spars=7  act=4  lp=7.6860
+Epoch 15000:  MSE=1.90e-02  train acc=1.000  spars=7  act=4  lp=7.6898
+Epoch 16000:  MSE=1.89e-02  train acc=1.000  spars=7  act=4  lp=7.6870
+Epoch 17000:  MSE=1.90e-02  train acc=1.000  spars=7  act=4  lp=7.6852
+Epoch 18000:  MSE=1.90e-02  train acc=1.000  spars=7  act=4  lp=7.6940
+Epoch 19000:  MSE=1.90e-02  train acc=1.000  spars=7  act=4  lp=7.6889
+Epoch 20000:  MSE=1.90e-02  train acc=1.000  spars=7  act=4  lp=7.6908
+Epoch 21000:  MSE=1.90e-02  train acc=1.000  spars=7  act=4  lp=7.6894
+Epoch 22000:  MSE=1.90e-02  train acc=1.000  spars=7  act=4  lp=7.6864
+Epoch 23000:  MSE=1.90e-02  train acc=1.000  spars=7  act=4  lp=7.6890
+Epoch 24000:  MSE=1.89e-02  train acc=1.000  spars=7  act=4  lp=7.6885
+Epoch 25000:  MSE=1.89e-02  train acc=1.000  spars=7  act=4  lp=7.6878
+Epoch 26000:  MSE=1.90e-02  train acc=1.000  spars=7  act=4  lp=7.6917
+Epoch 27000:  MSE=1.89e-02  train acc=1.000  spars=7  act=4  lp=7.6899
+Epoch 28000:  MSE=1.90e-02  train acc=1.000  spars=7  act=4  lp=7.6899
+Epoch 29000:  MSE=1.89e-02  train acc=1.000  spars=7  act=4  lp=7.6886
+Epoch 30000:  MSE=1.89e-02  train acc=1.000  spars=7  act=4  lp=7.6838
+Epoch 31000:  MSE=1.89e-02  train acc=1.000  spars=7  act=4  lp=7.6867
+Epoch 31200:  MSE=1.90e-02  train acc=1.000  spars=7  act=4  lp=7.6853
+stopped at epoch 31200 (rule); CPU 48.0 s, wall 48.5 s
+last iterate: train acc=1.000 spars=7 whole-dataset acc=0.941 (1372 points)  out-of-sample acc=0.941 (1362 points)
+best iterate (epoch 1200): train acc=1.000 spars=7 act=4 whole-dataset acc=0.940  out-of-sample acc=0.94
+saved metrics to src\results\compare_20261205_134728\runs\banknote-authentication_N10_s22_p0.1.json

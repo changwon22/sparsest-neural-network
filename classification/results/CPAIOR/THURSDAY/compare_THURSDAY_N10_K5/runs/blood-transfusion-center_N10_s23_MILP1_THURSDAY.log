@@ -1,0 +1,10 @@
+Set parameter Username
+Set parameter LicenseID to value 2887987
+Academic license - for non-commercial use only - expires 2027-11-24
+data=blood-transfusion-center  N=10  D=3  K=5  class balance (+1)=0.40
+features: Recency, Frequency, Time  |  label: Donated_Blood (larger value -> +1)
+MIP: MILP1  exact: f(x_n) = y_n  time limit=900 s CPU
+attempt 1: bounds w=10 b=1  status=TimeLimit  objective=inf  LB=7.0  nodes=694232  908.1 s
+CPU 900.2 s, wall 908.4 s
+no solution found (status=TimeLimit)
+saved results to classification/results/CPAIOR/THURSDAY/compare_THURSDAY_N10_K5/runs/blood-transfusion-center_N10_s23_MILP1_THURSDAY.json

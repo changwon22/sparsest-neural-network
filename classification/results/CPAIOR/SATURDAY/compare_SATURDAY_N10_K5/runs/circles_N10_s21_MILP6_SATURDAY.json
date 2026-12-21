@@ -1,0 +1,154 @@
+{
+  "formulation": "MILP6",
+  "args": {
+    "K": 5,
+    "N": 10,
+    "data": "circles",
+    "noise": 0.0,
+    "factor": 0.5,
+    "n_features": 2,
+    "cluster_std": 1.0,
+    "n_total": 1000,
+    "seed": 21,
+    "no_scale": false,
+    "check_conflicts": false,
+    "formulation": "MILP6",
+    "margin": 1.0,
+    "exact": true,
+    "w_bound": 10.0,
+    "b_bound": 100.0,
+    "v_bound": 1.0,
+    "retries": 0,
+    "time_limit": 900.0,
+    "cpu_time": true,
+    "wall_limit": null,
+    "threads": 1,
+    "verbose": false,
+    "gurobi_log": null,
+    "out": "classification/results/CPAIOR/SATURDAY/compare_SATURDAY_N10_K5/runs/circles_N10_s21_MILP6_SATURDAY.json"
+  },
+  "D": 2,
+  "features": [
+    "x1",
+    "x2"
+  ],
+  "label": "class",
+  "n_total": 1000,
+  "n_oos": 990,
+  "train_idx": [
+    463,
+    88,
+    602,
+    630,
+    298,
+    706,
+    383,
+    774,
+    293,
+    343
+  ],
+  "attempts": [
+    {
+      "w_bound": 10.0,
+      "b_bound": 100.0,
+      "status": "Optimal",
+      "UB": 6.0,
+      "LB": 6.0,
+      "nodes": 26609,
+      "runtime": 32.046000242233276,
+      "subproblems": [
+        {
+          "k": 2,
+          "status": "Optimal",
+          "cpu_seconds": 2.9375,
+          "gurobi_seconds": 2.9600000381469727,
+          "time_limit": 499.99131944444446,
+          "nodes": 2540,
+          "UB": 6.0,
+          "LB": 6.0,
+          "cutoff": null
+        },
+        {
+          "k": 3,
+          "status": "Cutoff",
+          "cpu_seconds": 27.375,
+          "gurobi_seconds": 27.564000129699707,
+          "time_limit": 448.5234375,
+          "nodes": 23322,
+          "UB": null,
+          "LB": 5.001000000600102,
+          "cutoff": 5.001
+        },
+        {
+          "k": 1,
+          "status": "Cutoff",
+          "cpu_seconds": 0.140625,
+          "gurobi_seconds": 0.14499998092651367,
+          "time_limit": 434.8359375,
+          "nodes": 85,
+          "UB": null,
+          "LB": 5.001000000600102,
+          "cutoff": 5.001
+        },
+        {
+          "k": 4,
+          "status": "Cutoff",
+          "cpu_seconds": 1.390625,
+          "gurobi_seconds": 1.377000093460083,
+          "time_limit": 869.53125,
+          "nodes": 662,
+          "UB": null,
+          "LB": 5.001000000600102,
+          "cutoff": 5.001
+        }
+      ]
+    }
+  ],
+  "status": "Optimal",
+  "objective": 6.0,
+  "LB": 6.0,
+  "nodes": 26609,
+  "runtime": 32.046000242233276,
+  "cpu_seconds": 31.859375,
+  "wall_seconds": 32.09935283660889,
+  "wall_limit": null,
+  "wall_capped": false,
+  "full_acc": 0.762,
+  "oos_acc": 0.7595959595959596,
+  "mse": 9.996264741813367e-25,
+  "acc": 1.0,
+  "spars": 6,
+  "act": 3,
+  "min_margin": 0.9999999999990381,
+  "gap": 0.0,
+  "W": [
+    [
+      0.0,
+      -6.888239381928975,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      -10.0,
+      10.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "b": [
+    -5.7051323652277075,
+    -7.356196183400358,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "v": [
+    -1.0,
+    -1.0,
+    1.0,
+    1.0,
+    1.0
+  ]
+}

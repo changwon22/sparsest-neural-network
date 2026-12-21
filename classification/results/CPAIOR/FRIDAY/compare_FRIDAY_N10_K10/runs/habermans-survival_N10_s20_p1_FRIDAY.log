@@ -1,0 +1,71 @@
+data=habermans-survival  N=10  D=3  K=10  p=1.0  class balance (+1)=0.50
+features: age, operation_year, positive_auxillary_nodes  |  label: survival_status=died_within_5_years (larger value -> +1)
+snapshot: fixed (old v x old w)
+best iterate checked every 100 epochs; stop: epoch >= max(3 x e_best, e_best + 30000), CPU budget 300 s, at most 10000000 epochs
+Epoch 1:  MSE=1.01e+00  train acc=0.500  spars=40  act=10  lp=1.8131
+Epoch 1000:  MSE=5.99e-04  train acc=1.000  spars=29  act=10  lp=93.5236
+Epoch 2000:  MSE=8.94e-05  train acc=1.000  spars=17  act=5  lp=96.4953
+Epoch 3000:  MSE=1.27e-04  train acc=1.000  spars=16  act=4  lp=96.4214
+Epoch 4000:  MSE=8.75e-05  train acc=1.000  spars=16  act=4  lp=96.3635
+Epoch 5000:  MSE=1.01e-04  train acc=1.000  spars=16  act=4  lp=96.3586
+Epoch 6000:  MSE=1.17e-04  train acc=1.000  spars=16  act=4  lp=96.2910
+Epoch 7000:  MSE=8.58e-05  train acc=1.000  spars=16  act=4  lp=96.2794
+Epoch 8000:  MSE=9.22e-05  train acc=1.000  spars=15  act=4  lp=96.3196
+Epoch 9000:  MSE=1.07e-04  train acc=1.000  spars=16  act=4  lp=96.1961
+Epoch 10000:  MSE=8.53e-05  train acc=1.000  spars=16  act=4  lp=96.3518
+Epoch 11000:  MSE=2.54e-04  train acc=1.000  spars=16  act=4  lp=96.2041
+Epoch 12000:  MSE=8.78e-05  train acc=1.000  spars=16  act=4  lp=96.0710
+Epoch 13000:  MSE=8.28e-05  train acc=1.000  spars=14  act=4  lp=95.9181
+Epoch 14000:  MSE=8.27e-05  train acc=1.000  spars=14  act=4  lp=96.1465
+Epoch 15000:  MSE=8.36e-05  train acc=1.000  spars=16  act=4  lp=96.0208
+Epoch 16000:  MSE=1.99e-04  train acc=1.000  spars=16  act=4  lp=95.8598
+Epoch 17000:  MSE=9.58e-05  train acc=1.000  spars=16  act=4  lp=95.7236
+Epoch 18000:  MSE=1.85e-04  train acc=1.000  spars=15  act=4  lp=96.0726
+Epoch 19000:  MSE=1.16e-04  train acc=1.000  spars=16  act=4  lp=95.9345
+Epoch 20000:  MSE=1.18e-04  train acc=1.000  spars=16  act=4  lp=95.7663
+Epoch 21000:  MSE=1.23e-04  train acc=1.000  spars=16  act=4  lp=95.6428
+Epoch 22000:  MSE=2.63e-04  train acc=1.000  spars=16  act=4  lp=95.5067
+Epoch 23000:  MSE=8.71e-05  train acc=1.000  spars=16  act=4  lp=95.3630
+Epoch 24000:  MSE=8.27e-05  train acc=1.000  spars=12  act=4  lp=95.1684
+Epoch 25000:  MSE=8.32e-05  train acc=1.000  spars=16  act=4  lp=95.0924
+Epoch 26000:  MSE=8.30e-05  train acc=1.000  spars=15  act=4  lp=95.3128
+Epoch 27000:  MSE=1.11e-04  train acc=1.000  spars=16  act=4  lp=95.1725
+Epoch 28000:  MSE=1.19e-04  train acc=1.000  spars=16  act=4  lp=95.0372
+Epoch 29000:  MSE=8.92e-05  train acc=1.000  spars=16  act=4  lp=94.9013
+Epoch 30000:  MSE=1.71e-04  train acc=1.000  spars=16  act=4  lp=94.7596
+Epoch 31000:  MSE=8.54e-05  train acc=1.000  spars=15  act=4  lp=94.6878
+Epoch 32000:  MSE=1.76e-04  train acc=1.000  spars=16  act=4  lp=94.6785
+Epoch 33000:  MSE=1.30e-04  train acc=1.000  spars=16  act=4  lp=94.6106
+Epoch 34000:  MSE=1.67e-04  train acc=1.000  spars=16  act=4  lp=95.2587
+Epoch 35000:  MSE=9.81e-05  train acc=1.000  spars=15  act=4  lp=95.0516
+Epoch 36000:  MSE=1.00e-04  train acc=1.000  spars=16  act=4  lp=94.8885
+Epoch 37000:  MSE=1.44e-04  train acc=1.000  spars=16  act=4  lp=94.8333
+Epoch 38000:  MSE=8.55e-05  train acc=1.000  spars=13  act=4  lp=94.8034
+Epoch 39000:  MSE=9.32e-05  train acc=1.000  spars=16  act=4  lp=94.7593
+Epoch 40000:  MSE=9.14e-05  train acc=1.000  spars=16  act=4  lp=94.6988
+Epoch 41000:  MSE=1.09e-04  train acc=1.000  spars=16  act=4  lp=94.6250
+Epoch 42000:  MSE=2.04e-04  train acc=1.000  spars=16  act=4  lp=95.1837
+Epoch 43000:  MSE=1.24e-04  train acc=1.000  spars=16  act=4  lp=94.9776
+Epoch 44000:  MSE=9.22e-05  train acc=1.000  spars=16  act=4  lp=94.8798
+Epoch 45000:  MSE=1.02e-04  train acc=1.000  spars=16  act=4  lp=94.8462
+Epoch 46000:  MSE=8.29e-05  train acc=1.000  spars=15  act=4  lp=94.7962
+Epoch 47000:  MSE=1.12e-04  train acc=1.000  spars=15  act=4  lp=94.7147
+Epoch 48000:  MSE=1.03e-04  train acc=1.000  spars=16  act=4  lp=94.7209
+Epoch 49000:  MSE=1.09e-04  train acc=1.000  spars=16  act=4  lp=94.6153
+Epoch 50000:  MSE=9.71e-05  train acc=1.000  spars=16  act=4  lp=95.5500
+Epoch 51000:  MSE=1.51e-04  train acc=1.000  spars=16  act=4  lp=95.3192
+Epoch 52000:  MSE=8.95e-05  train acc=1.000  spars=16  act=4  lp=95.1183
+Epoch 53000:  MSE=9.23e-05  train acc=1.000  spars=16  act=4  lp=94.9850
+Epoch 54000:  MSE=1.45e-04  train acc=1.000  spars=16  act=4  lp=94.8506
+Epoch 55000:  MSE=9.14e-05  train acc=1.000  spars=15  act=4  lp=94.7644
+Epoch 56000:  MSE=1.53e-04  train acc=1.000  spars=16  act=4  lp=94.7064
+Epoch 57000:  MSE=9.72e-05  train acc=1.000  spars=16  act=4  lp=94.6437
+Epoch 58000:  MSE=1.31e-04  train acc=1.000  spars=16  act=4  lp=95.3874
+Epoch 59000:  MSE=2.79e-04  train acc=1.000  spars=16  act=4  lp=95.1600
+Epoch 60000:  MSE=1.06e-04  train acc=1.000  spars=15  act=4  lp=95.0062
+Epoch 61000:  MSE=8.40e-05  train acc=1.000  spars=15  act=4  lp=94.8754
+Epoch 61800:  MSE=8.27e-05  train acc=1.000  spars=12  act=4  lp=94.8516
+stopped at epoch 61800 (rule); CPU 88.6 s, wall 133.6 s
+last iterate: train acc=1.000 spars=12 whole-dataset acc=0.582 (306 points)  out-of-sample acc=0.568 (296 points)
+best iterate (epoch 20600): train acc=1.000 spars=12 act=4 whole-dataset acc=0.588  out-of-sample acc=0.574
+saved metrics to src\results\compare_20261206_040848_K10\runs\habermans-survival_N10_s20_p1.json

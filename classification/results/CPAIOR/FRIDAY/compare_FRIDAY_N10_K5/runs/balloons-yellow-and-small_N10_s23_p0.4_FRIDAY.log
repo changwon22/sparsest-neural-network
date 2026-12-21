@@ -1,0 +1,48 @@
+data=balloons-yellow-and-small  N=10  D=4  K=5  p=0.4  class balance (+1)=0.40
+features: color=yellow, size=small, act=stretch, age=adult  |  label: inflated=T (larger value -> +1)
+snapshot: fixed (old v x old w)
+best iterate checked every 100 epochs; stop: epoch >= max(3 x e_best, e_best + 30000), CPU budget 300 s, at most 10000000 epochs
+Epoch 1:  MSE=9.01e-01  train acc=0.700  spars=25  act=5  lp=8.2803
+Epoch 1000:  MSE=2.57e-07  train acc=1.000  spars=18  act=5  lp=8.5678
+Epoch 2000:  MSE=6.92e-09  train acc=1.000  spars=10  act=4  lp=6.1739
+Epoch 3000:  MSE=1.92e-09  train acc=1.000  spars=8  act=3  lp=5.4081
+Epoch 4000:  MSE=8.39e-10  train acc=1.000  spars=8  act=3  lp=5.3841
+Epoch 5000:  MSE=3.03e-10  train acc=1.000  spars=8  act=3  lp=5.3512
+Epoch 6000:  MSE=9.02e-11  train acc=1.000  spars=8  act=3  lp=5.3028
+Epoch 7000:  MSE=1.42e-08  train acc=1.000  spars=8  act=3  lp=5.2204
+Epoch 8000:  MSE=1.77e-08  train acc=1.000  spars=8  act=3  lp=4.9923
+Epoch 9000:  MSE=1.81e-08  train acc=1.000  spars=6  act=3  lp=4.5559
+Epoch 10000:  MSE=1.77e-09  train acc=1.000  spars=6  act=3  lp=4.5552
+Epoch 11000:  MSE=1.56e-08  train acc=1.000  spars=6  act=3  lp=4.5664
+Epoch 12000:  MSE=7.30e-08  train acc=1.000  spars=6  act=3  lp=4.5545
+Epoch 13000:  MSE=9.05e-12  train acc=1.000  spars=6  act=3  lp=4.5569
+Epoch 14000:  MSE=2.10e-11  train acc=1.000  spars=6  act=3  lp=4.5517
+Epoch 15000:  MSE=5.69e-10  train acc=1.000  spars=6  act=3  lp=4.5527
+Epoch 16000:  MSE=3.30e-06  train acc=1.000  spars=6  act=3  lp=4.5506
+Epoch 17000:  MSE=3.38e-07  train acc=1.000  spars=6  act=3  lp=4.5701
+Epoch 18000:  MSE=3.55e-09  train acc=1.000  spars=6  act=3  lp=4.5577
+Epoch 19000:  MSE=3.03e-07  train acc=1.000  spars=6  act=3  lp=4.5526
+Epoch 20000:  MSE=1.04e-06  train acc=1.000  spars=6  act=3  lp=4.5693
+Epoch 21000:  MSE=8.62e-07  train acc=1.000  spars=6  act=3  lp=4.5576
+Epoch 22000:  MSE=1.79e-10  train acc=1.000  spars=6  act=3  lp=4.5511
+Epoch 23000:  MSE=1.36e-06  train acc=1.000  spars=6  act=3  lp=4.5540
+Epoch 24000:  MSE=2.41e-06  train acc=1.000  spars=6  act=3  lp=4.5466
+Epoch 25000:  MSE=1.82e-07  train acc=1.000  spars=6  act=3  lp=4.5506
+Epoch 26000:  MSE=1.62e-09  train acc=1.000  spars=6  act=3  lp=4.5498
+Epoch 27000:  MSE=3.09e-07  train acc=1.000  spars=6  act=3  lp=4.5703
+Epoch 28000:  MSE=2.70e-08  train acc=1.000  spars=6  act=3  lp=4.5579
+Epoch 29000:  MSE=1.45e-06  train acc=1.000  spars=6  act=3  lp=4.5494
+Epoch 30000:  MSE=2.28e-11  train acc=1.000  spars=6  act=3  lp=4.5651
+Epoch 31000:  MSE=3.48e-06  train acc=1.000  spars=6  act=3  lp=4.5510
+Epoch 32000:  MSE=2.47e-06  train acc=1.000  spars=6  act=3  lp=4.5488
+Epoch 33000:  MSE=3.35e-07  train acc=1.000  spars=6  act=3  lp=4.5499
+Epoch 34000:  MSE=5.30e-07  train acc=1.000  spars=6  act=3  lp=4.5489
+Epoch 35000:  MSE=6.33e-09  train acc=1.000  spars=6  act=3  lp=4.5583
+Epoch 36000:  MSE=6.52e-07  train acc=1.000  spars=6  act=3  lp=4.5642
+Epoch 37000:  MSE=3.03e-09  train acc=1.000  spars=6  act=3  lp=4.5561
+Epoch 38000:  MSE=2.72e-12  train acc=1.000  spars=6  act=3  lp=4.5610
+Epoch 38800:  MSE=6.03e-07  train acc=1.000  spars=6  act=3  lp=4.5524
+stopped at epoch 38800 (rule); CPU 62.8 s, wall 63.5 s
+last iterate: train acc=1.000 spars=6 whole-dataset acc=1.000 (20 points)  out-of-sample acc=1.0 (10 points)
+best iterate (epoch 8800): train acc=1.000 spars=6 act=3 whole-dataset acc=1.000  out-of-sample acc=1.0
+saved metrics to src\results\compare_20261205_134728\runs\balloons-yellow-and-small_N10_s23_p0.4.json

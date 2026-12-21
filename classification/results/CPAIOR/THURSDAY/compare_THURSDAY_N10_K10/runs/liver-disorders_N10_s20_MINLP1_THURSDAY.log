@@ -1,0 +1,11 @@
+Set parameter Username
+Set parameter LicenseID to value 2887987
+Academic license - for non-commercial use only - expires 2027-11-24
+data=liver-disorders  N=10  D=5  K=10  class balance (+1)=0.50
+features: mcv, alkphos, sgpt, sgot, gammagt  |  label: drinks>3 (larger value -> +1)
+MIP: MINLP1  exact: f(x_n) = y_n  time limit=900 s CPU
+attempt 1: bounds w=10 b=1  status=TimeLimit  objective=22  LB=0.0  nodes=164773  923.0 s
+CPU 900.2 s, wall 923.3 s
+status=TimeLimit  MSE=7.60e-26  train acc=1.000  spars=22  act=5  min margin=1.000  gap=100.0%
+whole-dataset acc=0.667 (345 points)  out-of-sample acc=0.657 (335 points)
+saved results to classification/results/CPAIOR/THURSDAY/compare_THURSDAY_N10_K10/runs/liver-disorders_N10_s20_MINLP1_THURSDAY.json

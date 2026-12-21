@@ -1,0 +1,125 @@
+{
+  "formulation": "MILP1",
+  "args": {
+    "K": 5,
+    "N": 10,
+    "data": "hepatitis",
+    "noise": 0.0,
+    "factor": 0.5,
+    "n_features": 2,
+    "cluster_std": 1.0,
+    "n_total": 1000,
+    "seed": 25,
+    "no_scale": false,
+    "check_conflicts": false,
+    "formulation": "MILP1",
+    "margin": 1.0,
+    "exact": true,
+    "w_bound": 10.0,
+    "b_bound": 1.0,
+    "v_bound": 1.0,
+    "retries": 3,
+    "time_limit": 900.0,
+    "cpu_time": true,
+    "wall_limit": null,
+    "threads": 1,
+    "verbose": false,
+    "gurobi_log": null,
+    "out": "classification/results/CPAIOR/THURSDAY/compare_THURSDAY_N10_K5/runs/hepatitis_N10_s25_MILP1_THURSDAY.json"
+  },
+  "D": 4,
+  "features": [
+    "Age",
+    "Sex=female",
+    "Antivirals=yes",
+    "Histology=yes"
+  ],
+  "label": "Class=die",
+  "n_total": 155,
+  "n_oos": 145,
+  "train_idx": [
+    24,
+    34,
+    73,
+    56,
+    154,
+    0,
+    82,
+    126,
+    23,
+    32
+  ],
+  "attempts": [
+    {
+      "w_bound": 10.0,
+      "b_bound": 1.0,
+      "status": "Optimal",
+      "UB": 3.0,
+      "LB": 3.0,
+      "nodes": 12684,
+      "runtime": 16.0770001411438,
+      "subproblems": null
+    }
+  ],
+  "status": "Optimal",
+  "objective": 3.0,
+  "LB": 3.0,
+  "nodes": 12684,
+  "runtime": 16.0770001411438,
+  "cpu_seconds": 9.9375,
+  "wall_seconds": 16.12501072883606,
+  "wall_limit": null,
+  "wall_capped": false,
+  "full_acc": 0.7161290322580646,
+  "oos_acc": 0.696551724137931,
+  "mse": 2.9689569028898e-27,
+  "acc": 1.0,
+  "spars": 3,
+  "act": 2,
+  "min_margin": 1.0,
+  "gap": 0.0,
+  "W": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      10.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      -0.0,
+      0.0,
+      0.0,
+      1.859154932201081
+    ]
+  ],
+  "b": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "v": [
+    1.0,
+    -1.0,
+    1.0,
+    1.0,
+    1.0
+  ]
+}

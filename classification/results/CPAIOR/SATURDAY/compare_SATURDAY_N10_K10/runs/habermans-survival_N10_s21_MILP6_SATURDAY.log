@@ -1,0 +1,11 @@
+Set parameter Username
+Set parameter LicenseID to value 2887987
+Academic license - for non-commercial use only - expires 2027-11-24
+data=habermans-survival  N=10  D=3  K=10  class balance (+1)=0.40
+features: age, operation_year, positive_auxillary_nodes  |  label: survival_status=died_within_5_years (larger value -> +1)
+MIP: MILP6  exact: f(x_n) = y_n  time limit=900 s CPU
+attempt 1: bounds w=10 b=100  status=TimeLimit  objective=8  LB=4.0  nodes=508676  1286.4 s
+CPU 900.0 s, wall 1287.3 s
+status=TimeLimit  MSE=3.76e-24  train acc=1.000  spars=8  act=4  min margin=1.000  gap=50.0%
+whole-dataset acc=0.693 (306 points)  out-of-sample acc=0.682 (296 points)
+saved results to classification/results/CPAIOR/SATURDAY/compare_SATURDAY_N10_K10/runs/habermans-survival_N10_s21_MILP6_SATURDAY.json

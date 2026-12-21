@@ -1,0 +1,178 @@
+{
+  "formulation": "MILP6",
+  "args": {
+    "K": 5,
+    "N": 10,
+    "data": "liver-disorders",
+    "noise": 0.0,
+    "factor": 0.5,
+    "n_features": 2,
+    "cluster_std": 1.0,
+    "n_total": 1000,
+    "seed": 22,
+    "no_scale": false,
+    "check_conflicts": false,
+    "formulation": "MILP6",
+    "margin": 1.0,
+    "exact": true,
+    "w_bound": 10.0,
+    "b_bound": 100.0,
+    "v_bound": 1.0,
+    "retries": 0,
+    "time_limit": 900.0,
+    "cpu_time": true,
+    "wall_limit": null,
+    "threads": 1,
+    "verbose": false,
+    "gurobi_log": null,
+    "out": "classification/results/CPAIOR/SATURDAY/compare_SATURDAY_N10_K5/runs/liver-disorders_N10_s22_MILP6_SATURDAY.json"
+  },
+  "D": 5,
+  "features": [
+    "mcv",
+    "alkphos",
+    "sgpt",
+    "sgot",
+    "gammagt"
+  ],
+  "label": "drinks>3",
+  "n_total": 345,
+  "n_oos": 335,
+  "train_idx": [
+    90,
+    224,
+    67,
+    259,
+    321,
+    158,
+    30,
+    223,
+    5,
+    123
+  ],
+  "attempts": [
+    {
+      "w_bound": 10.0,
+      "b_bound": 100.0,
+      "status": "TimeLimit",
+      "UB": 9.0,
+      "LB": 5.0,
+      "nodes": 1068403,
+      "runtime": 909.7110002040863,
+      "subproblems": [
+        {
+          "k": 2,
+          "status": "TimeLimit",
+          "cpu_seconds": 500.1875,
+          "gurobi_seconds": 505.2760000228882,
+          "time_limit": 500.0,
+          "nodes": 588187,
+          "UB": 10.0,
+          "LB": 5.000000000000002,
+          "cutoff": null
+        },
+        {
+          "k": 3,
+          "status": "TimeLimit",
+          "cpu_seconds": 199.90625,
+          "gurobi_seconds": 202.0400002002716,
+          "time_limit": 199.90625,
+          "nodes": 257992,
+          "UB": 9.0,
+          "LB": 5.0,
+          "cutoff": 9.001
+        },
+        {
+          "k": 1,
+          "status": "TimeLimit",
+          "cpu_seconds": 99.96875,
+          "gurobi_seconds": 101.16499996185303,
+          "time_limit": 99.953125,
+          "nodes": 110002,
+          "UB": null,
+          "LB": 6.0,
+          "cutoff": 8.001
+        },
+        {
+          "k": 4,
+          "status": "TimeLimit",
+          "cpu_seconds": 99.96875,
+          "gurobi_seconds": 101.23000001907349,
+          "time_limit": 99.9375,
+          "nodes": 112222,
+          "UB": null,
+          "LB": 5.0,
+          "cutoff": 8.001
+        }
+      ]
+    }
+  ],
+  "status": "TimeLimit",
+  "objective": 9.0,
+  "LB": 5.0,
+  "nodes": 1068403,
+  "runtime": 909.7110002040863,
+  "cpu_seconds": 900.046875,
+  "wall_seconds": 910.035651922226,
+  "wall_limit": null,
+  "wall_capped": false,
+  "full_acc": 0.5855072463768116,
+  "oos_acc": 0.573134328358209,
+  "mse": 2.3419308123748788e-30,
+  "acc": 1.0,
+  "spars": 9,
+  "act": 4,
+  "min_margin": 0.9999999999999996,
+  "gap": 44.44444444444444,
+  "W": [
+    [
+      0.0,
+      0.0,
+      7.806448411155625,
+      9.538190241846987,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      -8.636612294378072,
+      5.494743838487652
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      8.35075130544713,
+      -9.704195119872587
+    ],
+    [
+      0.0,
+      0.0,
+      3.2676002670878175,
+      0.0,
+      10.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "b": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "v": [
+    -1.0,
+    -1.0,
+    -1.0,
+    1.0,
+    1.0
+  ]
+}

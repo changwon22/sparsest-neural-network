@@ -1,0 +1,63 @@
+data=magic-gamma-telescope  N=10  D=10  K=5  p=0.7  class balance (+1)=0.80
+features: fLength, fWidth, fSize, fConc, fConc1, fAsym, fM3Long, fM3Trans, fAlpha, fDist  |  label: class=g (larger value -> +1)
+snapshot: fixed (old v x old w)
+best iterate checked every 100 epochs; stop: epoch >= max(3 x e_best, e_best + 30000), CPU budget 300 s, at most 10000000 epochs
+Epoch 1:  MSE=1.04e+00  train acc=0.300  spars=55  act=5  lp=3.7722
+Epoch 1000:  MSE=2.07e-01  train acc=0.800  spars=22  act=4  lp=25.5021
+Epoch 2000:  MSE=2.01e-01  train acc=0.800  spars=22  act=4  lp=29.4627
+Epoch 3000:  MSE=2.00e-01  train acc=0.800  spars=21  act=4  lp=30.4552
+Epoch 4000:  MSE=2.00e-01  train acc=0.800  spars=21  act=4  lp=30.9446
+Epoch 5000:  MSE=2.01e-01  train acc=0.800  spars=20  act=4  lp=31.2321
+Epoch 6000:  MSE=2.01e-01  train acc=0.800  spars=20  act=4  lp=33.0990
+Epoch 7000:  MSE=2.00e-01  train acc=0.800  spars=20  act=4  lp=32.7494
+Epoch 8000:  MSE=2.02e-01  train acc=0.800  spars=20  act=4  lp=34.1430
+Epoch 9000:  MSE=2.02e-01  train acc=0.800  spars=20  act=4  lp=34.2815
+Epoch 10000:  MSE=2.01e-01  train acc=0.800  spars=20  act=4  lp=35.6575
+Epoch 11000:  MSE=2.01e-01  train acc=0.800  spars=19  act=4  lp=36.7638
+Epoch 12000:  MSE=2.01e-01  train acc=0.800  spars=19  act=4  lp=38.1350
+Epoch 13000:  MSE=2.01e-01  train acc=0.800  spars=18  act=4  lp=40.2745
+Epoch 14000:  MSE=2.00e-01  train acc=0.800  spars=18  act=4  lp=40.7786
+Epoch 15000:  MSE=2.01e-01  train acc=0.800  spars=18  act=4  lp=42.7143
+Epoch 16000:  MSE=2.00e-01  train acc=0.800  spars=18  act=4  lp=43.4450
+Epoch 17000:  MSE=2.00e-01  train acc=0.800  spars=17  act=4  lp=44.1452
+Epoch 18000:  MSE=2.00e-01  train acc=0.800  spars=16  act=4  lp=45.0062
+Epoch 19000:  MSE=2.01e-01  train acc=0.800  spars=16  act=4  lp=46.6626
+Epoch 20000:  MSE=2.00e-01  train acc=0.800  spars=16  act=4  lp=48.0468
+Epoch 21000:  MSE=2.00e-01  train acc=0.800  spars=16  act=4  lp=47.5687
+Epoch 22000:  MSE=2.00e-01  train acc=0.800  spars=16  act=4  lp=47.4212
+Epoch 23000:  MSE=2.00e-01  train acc=0.800  spars=16  act=4  lp=47.3151
+Epoch 24000:  MSE=2.00e-01  train acc=0.800  spars=16  act=4  lp=47.1637
+Epoch 25000:  MSE=2.00e-01  train acc=0.800  spars=16  act=4  lp=47.8161
+Epoch 26000:  MSE=2.00e-01  train acc=0.800  spars=16  act=4  lp=47.3855
+Epoch 27000:  MSE=2.00e-01  train acc=0.800  spars=16  act=4  lp=47.2669
+Epoch 28000:  MSE=2.00e-01  train acc=0.800  spars=16  act=4  lp=47.1618
+Epoch 29000:  MSE=2.00e-01  train acc=0.800  spars=16  act=4  lp=47.0556
+Epoch 30000:  MSE=2.00e-01  train acc=0.800  spars=16  act=4  lp=48.0655
+Epoch 31000:  MSE=2.00e-01  train acc=0.800  spars=16  act=4  lp=47.9041
+Epoch 32000:  MSE=2.00e-01  train acc=0.800  spars=16  act=4  lp=47.7962
+Epoch 33000:  MSE=2.00e-01  train acc=0.800  spars=16  act=4  lp=47.6775
+Epoch 34000:  MSE=2.00e-01  train acc=0.800  spars=16  act=4  lp=47.4396
+Epoch 35000:  MSE=2.00e-01  train acc=0.800  spars=16  act=4  lp=48.4250
+Epoch 36000:  MSE=2.00e-01  train acc=0.800  spars=16  act=4  lp=48.2917
+Epoch 37000:  MSE=2.00e-01  train acc=0.800  spars=16  act=4  lp=48.8894
+Epoch 38000:  MSE=2.00e-01  train acc=0.800  spars=16  act=4  lp=48.6809
+Epoch 39000:  MSE=2.00e-01  train acc=0.800  spars=16  act=4  lp=48.5515
+Epoch 40000:  MSE=2.00e-01  train acc=0.800  spars=16  act=4  lp=48.4434
+Epoch 41000:  MSE=2.00e-01  train acc=0.800  spars=16  act=4  lp=48.2781
+Epoch 42000:  MSE=2.00e-01  train acc=0.800  spars=16  act=4  lp=48.0379
+Epoch 43000:  MSE=2.00e-01  train acc=0.800  spars=16  act=4  lp=47.7902
+Epoch 44000:  MSE=2.00e-01  train acc=0.800  spars=16  act=4  lp=47.7308
+Epoch 45000:  MSE=2.00e-01  train acc=0.800  spars=16  act=4  lp=47.6131
+Epoch 46000:  MSE=2.00e-01  train acc=0.800  spars=16  act=4  lp=47.5041
+Epoch 47000:  MSE=2.00e-01  train acc=0.800  spars=16  act=4  lp=48.9708
+Epoch 48000:  MSE=2.00e-01  train acc=0.800  spars=16  act=4  lp=48.6138
+Epoch 49000:  MSE=2.00e-01  train acc=0.800  spars=16  act=4  lp=48.5024
+Epoch 50000:  MSE=2.00e-01  train acc=0.800  spars=16  act=4  lp=48.3978
+Epoch 51000:  MSE=2.00e-01  train acc=0.800  spars=16  act=4  lp=48.2693
+Epoch 52000:  MSE=2.02e-01  train acc=0.800  spars=16  act=4  lp=48.5832
+Epoch 53000:  MSE=2.00e-01  train acc=0.800  spars=16  act=4  lp=48.2715
+Epoch 53100:  MSE=2.00e-01  train acc=0.800  spars=16  act=4  lp=48.2607
+stopped at epoch 53100 (rule); CPU 72.5 s, wall 112.2 s
+last iterate: train acc=0.800 spars=16 whole-dataset acc=0.554 (19020 points)  out-of-sample acc=0.554 (19010 points)
+best iterate (epoch 17700): train acc=0.800 spars=16 act=4 whole-dataset acc=0.572  out-of-sample acc=0.572
+saved metrics to src\results\compare_20261205_134728\runs\magic-gamma-telescope_N10_s23_p0.7.json

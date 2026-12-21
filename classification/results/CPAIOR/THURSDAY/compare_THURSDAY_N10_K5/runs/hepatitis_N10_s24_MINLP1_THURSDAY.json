@@ -1,0 +1,125 @@
+{
+  "formulation": "MINLP1",
+  "args": {
+    "K": 5,
+    "N": 10,
+    "data": "hepatitis",
+    "noise": 0.0,
+    "factor": 0.5,
+    "n_features": 2,
+    "cluster_std": 1.0,
+    "n_total": 1000,
+    "seed": 24,
+    "no_scale": false,
+    "check_conflicts": false,
+    "formulation": "MINLP1",
+    "margin": 1.0,
+    "exact": true,
+    "w_bound": 10.0,
+    "b_bound": 1.0,
+    "v_bound": 1.0,
+    "retries": 3,
+    "time_limit": 900.0,
+    "cpu_time": true,
+    "wall_limit": null,
+    "threads": 1,
+    "verbose": false,
+    "gurobi_log": null,
+    "out": "classification/results/CPAIOR/THURSDAY/compare_THURSDAY_N10_K5/runs/hepatitis_N10_s24_MINLP1_THURSDAY.json"
+  },
+  "D": 4,
+  "features": [
+    "Age",
+    "Sex=female",
+    "Antivirals=yes",
+    "Histology=yes"
+  ],
+  "label": "Class=die",
+  "n_total": 155,
+  "n_oos": 145,
+  "train_idx": [
+    48,
+    77,
+    60,
+    62,
+    55,
+    111,
+    19,
+    117,
+    87,
+    86
+  ],
+  "attempts": [
+    {
+      "w_bound": 10.0,
+      "b_bound": 1.0,
+      "status": "TimeLimit",
+      "UB": 6.0,
+      "LB": 1.0000000000000027,
+      "nodes": 351076,
+      "runtime": 911.3519999980927,
+      "subproblems": null
+    }
+  ],
+  "status": "TimeLimit",
+  "objective": 6.0,
+  "LB": 1.0000000000000027,
+  "nodes": 351076,
+  "runtime": 911.3519999980927,
+  "cpu_seconds": 900.078125,
+  "wall_seconds": 911.4688427448273,
+  "wall_limit": null,
+  "wall_capped": false,
+  "full_acc": 0.7290322580645161,
+  "oos_acc": 0.7103448275862069,
+  "mse": 1.0141776372712914e-25,
+  "acc": 1.0,
+  "spars": 6,
+  "act": 4,
+  "min_margin": 0.9999999999997021,
+  "gap": 83.33333333333329,
+  "W": [
+    [
+      0.0,
+      0.0,
+      10.0,
+      1.833333292924282,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      -1.0000000000003735,
+      0.0,
+      -0.4225352033970621,
+      -0.07746478558198967,
+      1.0
+    ]
+  ],
+  "b": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "v": [
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    1.0
+  ]
+}

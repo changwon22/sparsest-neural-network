@@ -1,0 +1,237 @@
+{
+  "formulation": "MILP1",
+  "args": {
+    "K": 5,
+    "N": 10,
+    "data": "climate-simul-crashes",
+    "noise": 0.0,
+    "factor": 0.5,
+    "n_features": 2,
+    "cluster_std": 1.0,
+    "n_total": 1000,
+    "seed": 24,
+    "no_scale": false,
+    "check_conflicts": false,
+    "formulation": "MILP1",
+    "margin": 1.0,
+    "exact": true,
+    "w_bound": 10.0,
+    "b_bound": 1.0,
+    "v_bound": 1.0,
+    "retries": 3,
+    "time_limit": 900.0,
+    "cpu_time": true,
+    "wall_limit": null,
+    "threads": 1,
+    "verbose": false,
+    "gurobi_log": null,
+    "out": "classification/results/CPAIOR/THURSDAY/compare_THURSDAY_N10_K5/runs/climate-simul-crashes_N10_s24_MILP1_THURSDAY.json"
+  },
+  "D": 18,
+  "features": [
+    "vconst_corr",
+    "vconst_2",
+    "vconst_3",
+    "vconst_4",
+    "vconst_5",
+    "vconst_7",
+    "ah_corr",
+    "ah_bolus",
+    "slm_corr",
+    "efficiency_factor",
+    "tidal_mix_max",
+    "vertical_decay_scale",
+    "convect_corr",
+    "bckgrnd_vdc1",
+    "bckgrnd_vdc_ban",
+    "bckgrnd_vdc_eq",
+    "bckgrnd_vdc_psim",
+    "Prandtl"
+  ],
+  "label": "outcome",
+  "n_total": 540,
+  "n_oos": 530,
+  "train_idx": [
+    175,
+    272,
+    216,
+    219,
+    203,
+    400,
+    68,
+    419,
+    304,
+    308
+  ],
+  "attempts": [
+    {
+      "w_bound": 10.0,
+      "b_bound": 1.0,
+      "status": "TimeLimit",
+      "UB": 5.0,
+      "LB": 1.0000000000000093,
+      "nodes": 648700,
+      "runtime": 909.0539999008179,
+      "subproblems": null
+    }
+  ],
+  "status": "TimeLimit",
+  "objective": 5.0,
+  "LB": 1.0000000000000093,
+  "nodes": 648700,
+  "runtime": 909.0539999008179,
+  "cpu_seconds": 900.375,
+  "wall_seconds": 909.4515843391418,
+  "wall_limit": null,
+  "wall_capped": false,
+  "full_acc": 0.6074074074074074,
+  "oos_acc": 0.6,
+  "mse": 1.578386327147059e-25,
+  "acc": 1.0,
+  "spars": 5,
+  "act": 2,
+  "min_margin": 0.9999999999999958,
+  "gap": 79.99999999999982,
+  "W": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.653974529796169,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      -0.4625100969464442,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      -0.6902955603390457,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      -4.368058251109182,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "b": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "v": [
+    1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0
+  ]
+}

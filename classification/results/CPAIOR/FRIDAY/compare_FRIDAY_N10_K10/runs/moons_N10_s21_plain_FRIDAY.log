@@ -1,0 +1,85 @@
+data=moons  N=10  D=2  K=10  plain (no sparsity step)  class balance (+1)=0.70
+features: x1, x2  |  label: class (larger value -> +1)
+snapshot: fixed (old v x old w)
+best iterate checked every 100 epochs; stop: epoch >= max(3 x e_best, e_best + 30000), CPU budget 300 s, at most 10000000 epochs
+Epoch 1:  MSE=1.38e+00  train acc=0.300  spars=30  act=10  lp=1.4716
+Epoch 1000:  MSE=8.04e-03  train acc=1.000  spars=30  act=10  lp=13.9055
+Epoch 2000:  MSE=8.64e-07  train acc=1.000  spars=30  act=10  lp=17.5128
+Epoch 3000:  MSE=2.14e-08  train acc=1.000  spars=30  act=10  lp=17.5490
+Epoch 4000:  MSE=2.14e-08  train acc=1.000  spars=30  act=10  lp=17.5491
+Epoch 5000:  MSE=1.80e-06  train acc=1.000  spars=30  act=10  lp=17.5196
+Epoch 6000:  MSE=4.54e-07  train acc=1.000  spars=30  act=10  lp=17.4967
+Epoch 7000:  MSE=2.30e-08  train acc=1.000  spars=30  act=10  lp=17.4842
+Epoch 8000:  MSE=2.11e-08  train acc=1.000  spars=30  act=10  lp=17.4332
+Epoch 9000:  MSE=2.04e-08  train acc=1.000  spars=30  act=10  lp=17.3741
+Epoch 10000:  MSE=2.51e-08  train acc=1.000  spars=30  act=10  lp=17.3477
+Epoch 11000:  MSE=2.95e-08  train acc=1.000  spars=30  act=10  lp=17.2619
+Epoch 12000:  MSE=1.94e-08  train acc=1.000  spars=30  act=10  lp=17.1958
+Epoch 13000:  MSE=1.90e-08  train acc=1.000  spars=30  act=10  lp=17.1497
+Epoch 14000:  MSE=1.86e-08  train acc=1.000  spars=30  act=10  lp=17.0693
+Epoch 15000:  MSE=3.62e-07  train acc=1.000  spars=30  act=10  lp=17.0192
+Epoch 16000:  MSE=1.78e-08  train acc=1.000  spars=30  act=10  lp=16.9510
+Epoch 17000:  MSE=1.99e-08  train acc=1.000  spars=30  act=10  lp=16.8965
+Epoch 18000:  MSE=5.19e-08  train acc=1.000  spars=30  act=10  lp=16.8137
+Epoch 19000:  MSE=1.67e-08  train acc=1.000  spars=30  act=10  lp=16.7903
+Epoch 20000:  MSE=1.63e-08  train acc=1.000  spars=30  act=10  lp=16.7242
+Epoch 21000:  MSE=1.41e-06  train acc=1.000  spars=30  act=10  lp=16.6575
+Epoch 22000:  MSE=2.75e-08  train acc=1.000  spars=30  act=10  lp=16.6407
+Epoch 23000:  MSE=1.36e-06  train acc=1.000  spars=30  act=10  lp=16.5931
+Epoch 24000:  MSE=1.02e-07  train acc=1.000  spars=30  act=10  lp=16.5700
+Epoch 25000:  MSE=1.92e-05  train acc=1.000  spars=29  act=10  lp=16.5282
+Epoch 26000:  MSE=1.42e-08  train acc=1.000  spars=27  act=9  lp=16.5046
+Epoch 27000:  MSE=1.42e-08  train acc=1.000  spars=27  act=9  lp=16.4569
+Epoch 28000:  MSE=3.47e-05  train acc=1.000  spars=27  act=9  lp=16.4154
+Epoch 29000:  MSE=5.22e-08  train acc=1.000  spars=27  act=9  lp=16.4011
+Epoch 30000:  MSE=2.24e-05  train acc=1.000  spars=27  act=9  lp=16.3571
+Epoch 31000:  MSE=9.94e-06  train acc=1.000  spars=27  act=9  lp=16.3374
+Epoch 32000:  MSE=2.74e-07  train acc=1.000  spars=27  act=9  lp=16.3472
+Epoch 33000:  MSE=1.39e-08  train acc=1.000  spars=27  act=9  lp=16.2966
+Epoch 34000:  MSE=1.19e-08  train acc=1.000  spars=27  act=9  lp=16.2624
+Epoch 35000:  MSE=1.15e-08  train acc=1.000  spars=27  act=9  lp=16.2148
+Epoch 36000:  MSE=1.10e-08  train acc=1.000  spars=27  act=9  lp=16.2022
+Epoch 37000:  MSE=1.07e-08  train acc=1.000  spars=27  act=9  lp=16.1542
+Epoch 38000:  MSE=1.05e-08  train acc=1.000  spars=27  act=9  lp=16.1404
+Epoch 39000:  MSE=1.00e-08  train acc=1.000  spars=27  act=9  lp=16.1429
+Epoch 40000:  MSE=9.68e-09  train acc=1.000  spars=27  act=9  lp=16.1021
+Epoch 41000:  MSE=9.57e-09  train acc=1.000  spars=27  act=9  lp=16.0698
+Epoch 42000:  MSE=3.37e-07  train acc=1.000  spars=27  act=9  lp=16.0250
+Epoch 43000:  MSE=8.84e-09  train acc=1.000  spars=27  act=9  lp=16.0204
+Epoch 44000:  MSE=7.79e-05  train acc=1.000  spars=27  act=9  lp=15.9684
+Epoch 45000:  MSE=9.38e-09  train acc=1.000  spars=27  act=9  lp=15.9489
+Epoch 46000:  MSE=1.51e-04  train acc=1.000  spars=27  act=9  lp=15.9158
+Epoch 47000:  MSE=8.22e-09  train acc=1.000  spars=27  act=9  lp=15.9139
+Epoch 48000:  MSE=7.45e-09  train acc=1.000  spars=27  act=9  lp=15.8849
+Epoch 49000:  MSE=6.19e-06  train acc=1.000  spars=27  act=9  lp=15.8641
+Epoch 50000:  MSE=3.29e-06  train acc=1.000  spars=27  act=9  lp=15.8393
+Epoch 51000:  MSE=3.39e-07  train acc=1.000  spars=27  act=9  lp=15.8093
+Epoch 52000:  MSE=8.71e-09  train acc=1.000  spars=27  act=9  lp=15.7912
+Epoch 53000:  MSE=4.47e-07  train acc=1.000  spars=27  act=9  lp=15.7330
+Epoch 54000:  MSE=2.41e-06  train acc=1.000  spars=27  act=9  lp=15.7148
+Epoch 55000:  MSE=5.60e-09  train acc=1.000  spars=27  act=9  lp=15.6706
+Epoch 56000:  MSE=1.08e-06  train acc=1.000  spars=27  act=9  lp=15.6258
+Epoch 57000:  MSE=5.27e-09  train acc=1.000  spars=27  act=9  lp=15.6390
+Epoch 58000:  MSE=4.43e-06  train acc=1.000  spars=27  act=9  lp=15.6310
+Epoch 59000:  MSE=8.95e-09  train acc=1.000  spars=27  act=9  lp=15.5665
+Epoch 60000:  MSE=4.53e-09  train acc=1.000  spars=27  act=9  lp=15.5494
+Epoch 61000:  MSE=1.31e-06  train acc=1.000  spars=27  act=9  lp=15.5042
+Epoch 62000:  MSE=5.40e-09  train acc=1.000  spars=27  act=9  lp=15.4680
+Epoch 63000:  MSE=4.01e-09  train acc=1.000  spars=27  act=9  lp=15.5046
+Epoch 64000:  MSE=3.97e-08  train acc=1.000  spars=27  act=9  lp=15.4408
+Epoch 65000:  MSE=3.75e-09  train acc=1.000  spars=27  act=9  lp=15.4076
+Epoch 66000:  MSE=7.01e-07  train acc=1.000  spars=27  act=9  lp=15.3843
+Epoch 67000:  MSE=3.31e-09  train acc=1.000  spars=27  act=9  lp=15.3802
+Epoch 68000:  MSE=3.32e-05  train acc=1.000  spars=27  act=9  lp=15.3275
+Epoch 69000:  MSE=2.89e-09  train acc=1.000  spars=27  act=9  lp=15.2948
+Epoch 70000:  MSE=6.96e-05  train acc=1.000  spars=27  act=9  lp=15.2473
+Epoch 71000:  MSE=4.27e-09  train acc=1.000  spars=27  act=9  lp=15.2355
+Epoch 72000:  MSE=2.41e-09  train acc=1.000  spars=27  act=9  lp=15.1954
+Epoch 73000:  MSE=4.73e-05  train acc=1.000  spars=27  act=9  lp=15.1679
+Epoch 74000:  MSE=3.22e-07  train acc=1.000  spars=27  act=9  lp=15.1621
+Epoch 75000:  MSE=1.95e-09  train acc=1.000  spars=27  act=9  lp=15.1149
+Epoch 75300:  MSE=1.59e-05  train acc=1.000  spars=27  act=9  lp=15.1005
+stopped at epoch 75300 (rule); CPU 84.2 s, wall 120.4 s
+last iterate: train acc=1.000 spars=27 whole-dataset acc=0.860 (1000 points)  out-of-sample acc=0.859 (990 points)
+best iterate (epoch 25100): train acc=1.000 spars=27 act=9 whole-dataset acc=0.860  out-of-sample acc=0.859
+saved metrics to src\results\compare_20261206_040848_K10\runs\moons_N10_s21_plain.json

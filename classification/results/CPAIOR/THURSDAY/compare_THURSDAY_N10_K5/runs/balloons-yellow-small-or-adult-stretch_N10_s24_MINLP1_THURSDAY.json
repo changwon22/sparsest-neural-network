@@ -1,0 +1,125 @@
+{
+  "formulation": "MINLP1",
+  "args": {
+    "K": 5,
+    "N": 10,
+    "data": "balloons-yellow-small-or-adult-stretch",
+    "noise": 0.0,
+    "factor": 0.5,
+    "n_features": 2,
+    "cluster_std": 1.0,
+    "n_total": 1000,
+    "seed": 24,
+    "no_scale": false,
+    "check_conflicts": false,
+    "formulation": "MINLP1",
+    "margin": 1.0,
+    "exact": true,
+    "w_bound": 10.0,
+    "b_bound": 1.0,
+    "v_bound": 1.0,
+    "retries": 3,
+    "time_limit": 900.0,
+    "cpu_time": true,
+    "wall_limit": null,
+    "threads": 1,
+    "verbose": false,
+    "gurobi_log": null,
+    "out": "classification/results/CPAIOR/THURSDAY/compare_THURSDAY_N10_K5/runs/balloons-yellow-small-or-adult-stretch_N10_s24_MINLP1_THURSDAY.json"
+  },
+  "D": 4,
+  "features": [
+    "color=yellow",
+    "size=small",
+    "act=stretch",
+    "age=adult"
+  ],
+  "label": "inflated=T",
+  "n_total": 16,
+  "n_oos": 6,
+  "train_idx": [
+    7,
+    13,
+    4,
+    14,
+    2,
+    6,
+    1,
+    8,
+    9,
+    11
+  ],
+  "attempts": [
+    {
+      "w_bound": 10.0,
+      "b_bound": 1.0,
+      "status": "TimeLimit",
+      "UB": 5.0,
+      "LB": 2.0,
+      "nodes": 286749,
+      "runtime": 917.6189999580383,
+      "subproblems": null
+    }
+  ],
+  "status": "TimeLimit",
+  "objective": 5.0,
+  "LB": 2.0,
+  "nodes": 286749,
+  "runtime": 917.6189999580383,
+  "cpu_seconds": 900.109375,
+  "wall_seconds": 917.7383368015289,
+  "wall_limit": null,
+  "wall_capped": false,
+  "full_acc": 0.875,
+  "oos_acc": 0.6666666666666666,
+  "mse": 5.781423523706382e-26,
+  "acc": 1.0,
+  "spars": 5,
+  "act": 2,
+  "min_margin": 1.0,
+  "gap": 60.0,
+  "W": [
+    [
+      1.0000000000001887,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      1.0000000000001152,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      1.0000000000002525,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      1.000000000000179,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "b": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "v": [
+    1.0,
+    -1.0,
+    1.0,
+    1.0,
+    1.0
+  ]
+}

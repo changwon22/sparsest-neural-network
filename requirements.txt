@@ -1,9 +1,8 @@
-# Versions used for the recorded runs are listed in README.md.
-numpy
-scipy
-pandas
-matplotlib
-torch
-scikit-learn
-gurobipy    # a Gurobi license is needed to solve the MIPs
+# Versions used for the paper's runs and figures (Python 3.14.6, Windows 11).
+numpy==2.5.4
+pandas==3.0.3
+matplotlib==3.11.2  # the figures are byte-identical to the paper's with this version
+torch==2.15.0
+scikit-learn==1.9.0
+gurobipy==14.0.0    # a Gurobi license is needed to solve the MIPs
 jupyter

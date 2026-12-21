@@ -1,0 +1,40 @@
+data=indian-liver-patient  N=10  D=9  K=10  plain (no sparsity step)  class balance (+1)=0.70
+features: Age, Gender=Male, TB, DB, Alkphos, Sgpt, Sgot, TP, ALB  |  label: Selector=liver_patient (larger value -> +1)
+snapshot: fixed (old v x old w)
+best iterate checked every 100 epochs; stop: epoch >= max(3 x e_best, e_best + 30000), CPU budget 300 s, at most 10000000 epochs
+Epoch 1:  MSE=7.75e-01  train acc=0.700  spars=100  act=10  lp=3.1981
+Epoch 1000:  MSE=9.96e-04  train acc=1.000  spars=100  act=10  lp=107.8713
+Epoch 2000:  MSE=2.44e-11  train acc=1.000  spars=100  act=10  lp=111.1310
+Epoch 3000:  MSE=1.43e-08  train acc=1.000  spars=100  act=10  lp=110.9434
+Epoch 4000:  MSE=6.59e-06  train acc=1.000  spars=100  act=10  lp=110.6376
+Epoch 5000:  MSE=2.31e-07  train acc=1.000  spars=100  act=10  lp=110.3788
+Epoch 6000:  MSE=4.71e-04  train acc=1.000  spars=100  act=10  lp=109.9168
+Epoch 7000:  MSE=9.86e-08  train acc=1.000  spars=100  act=10  lp=109.6133
+Epoch 8000:  MSE=2.25e-08  train acc=1.000  spars=100  act=10  lp=109.2213
+Epoch 9000:  MSE=7.76e-09  train acc=1.000  spars=100  act=10  lp=108.9193
+Epoch 10000:  MSE=2.30e-08  train acc=1.000  spars=100  act=10  lp=108.6505
+Epoch 11000:  MSE=2.81e-08  train acc=1.000  spars=100  act=10  lp=108.2552
+Epoch 12000:  MSE=8.61e-06  train acc=1.000  spars=100  act=10  lp=107.9918
+Epoch 13000:  MSE=9.19e-10  train acc=1.000  spars=100  act=10  lp=107.6016
+Epoch 14000:  MSE=1.85e-11  train acc=1.000  spars=100  act=10  lp=107.4482
+Epoch 15000:  MSE=2.50e-06  train acc=1.000  spars=100  act=10  lp=106.8888
+Epoch 16000:  MSE=4.67e-08  train acc=1.000  spars=100  act=10  lp=106.7377
+Epoch 17000:  MSE=1.25e-07  train acc=1.000  spars=100  act=10  lp=106.2219
+Epoch 18000:  MSE=4.85e-08  train acc=1.000  spars=100  act=10  lp=105.9198
+Epoch 19000:  MSE=9.62e-10  train acc=1.000  spars=100  act=10  lp=105.7014
+Epoch 20000:  MSE=8.12e-05  train acc=1.000  spars=100  act=10  lp=105.4707
+Epoch 21000:  MSE=6.43e-05  train acc=1.000  spars=100  act=10  lp=105.2327
+Epoch 22000:  MSE=2.06e-09  train acc=1.000  spars=100  act=10  lp=104.8321
+Epoch 23000:  MSE=4.60e-12  train acc=1.000  spars=100  act=10  lp=104.5335
+Epoch 24000:  MSE=4.25e-06  train acc=1.000  spars=100  act=10  lp=104.2400
+Epoch 25000:  MSE=6.66e-13  train acc=1.000  spars=100  act=10  lp=104.0886
+Epoch 26000:  MSE=1.74e-10  train acc=1.000  spars=100  act=10  lp=103.6445
+Epoch 27000:  MSE=6.90e-09  train acc=1.000  spars=100  act=10  lp=103.4699
+Epoch 28000:  MSE=1.05e-03  train acc=1.000  spars=100  act=10  lp=103.0462
+Epoch 29000:  MSE=1.27e-09  train acc=1.000  spars=100  act=10  lp=102.8979
+Epoch 30000:  MSE=4.16e-06  train acc=1.000  spars=100  act=10  lp=102.4611
+Epoch 30200:  MSE=3.01e-12  train acc=1.000  spars=100  act=10  lp=102.5019
+stopped at epoch 30200 (rule); CPU 34.0 s, wall 50.3 s
+last iterate: train acc=1.000 spars=100 whole-dataset acc=0.569 (583 points)  out-of-sample acc=0.562 (573 points)
+best iterate (epoch 200): train acc=1.000 spars=100 act=10 whole-dataset acc=0.599  out-of-sample acc=0.592
+saved metrics to src\results\compare_20261206_040848_K10\runs\indian-liver-patient_N10_s24_plain.json

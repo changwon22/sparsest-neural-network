@@ -1,19 +1,27 @@
-# Algorithm in train_classification.py
+# Gradient descent in train_classification.py
 
-What the script does, step by step, given a dataset and `--p`, `--K`, `--N`. Default values are shown. Every one can be changed from the command line (see `python train_classification.py --help`).
+What the script does, step by step, given `--data`, `--N`, `--K`, `--seed` and either `--p` or
+`--plain`. The constants are at the top of the script.
 
-Libraries: NumPy for loading, sampling and scaling; PyTorch (CPU, float32) for the model and training; scikit-learn only to generate `moons` / `circles` / `blobs`.
+Libraries: NumPy for loading, sampling and scaling; PyTorch (CPU, float32) for the model and
+training; scikit-learn only to generate `moons`, `circles` and `blobs`.
 
 ## 1. Data
 
-1. **Seed:** `torch.manual_seed(seed)` with seed = 20. The seed also selects the sample.
+1. **Seed:** `torch.manual_seed(seed)`. The seed also selects the sample.
 2. **Load:**
-   - A text file: `np.loadtxt(..., delimiter=',')`, skipping the header row if there is one. The last column is the label and the rest are features (D columns).
-   - A generated dataset: `sklearn.datasets.make_moons` / `make_circles` / `make_blobs(centers=2)` with `n_samples=N` and `random_state=seed`.
-3. **Sample** (text files only): `np.random.default_rng(seed).choice(n_rows, N, replace=False)`. The sample is not stratified by class.
-4. **Labels:** the larger class value becomes +1 and the smaller becomes −1.
-5. **Scale:** each feature is min-max scaled to [-1, 1], x ← 2(x − min)/(max − min) − 1. For a file, min and max come from the whole file. For generated data, they come from the N points. A constant feature is left at −1.
-6. **Tensors:** X is `float32` of shape (N, D) and y is `float32` of shape (N, 1). The whole sample is used at every step (full batch).
+   - A data file: `np.loadtxt(..., delimiter=',', skiprows=1)`. The last column is the label and
+     the rest are features (D columns).
+   - A generated dataset: `make_moons(noise=0)`, `make_circles(noise=0, factor=0.5)` or
+     `make_blobs(centers=2, n_features=2, cluster_std=1)`, with 1000 points and
+     `random_state=seed`.
+3. **Sample:** `np.random.default_rng(seed).choice(n_rows, N, replace=False)`, not stratified by
+   class.
+4. **Labels:** the larger class value becomes +1 and the smaller −1.
+5. **Scale:** each feature is min-max scaled to [−1, 1] over the whole dataset,
+   x ← 2(x − min)/(max − min) − 1. A constant feature is left at −1.
+6. **Tensors:** X is `float32` of shape (N, D) and y is `float32` of shape (N, 1). The whole
+   sample is used at every step (full batch).
 
 ## 2. Network
 
@@ -21,25 +29,27 @@ f(x) = Σₖ vₖ · ReLU(wₖ·x + bₖ), k = 1…K
 
 | Layer | PyTorch | Parameters | Initialization (PyTorch default) |
 |---|---|---|---|
-| hidden | `nn.Linear(D, K, bias=True)` | W (K×D), b (K) | U(−1/√D, 1/√D) for W and b |
+| hidden | `nn.Linear(D, K, bias=True)` | W (K×D), b (K) | U(−1/√D, 1/√D) |
 | activation | `nn.ReLU()` | — | — |
 | output | `nn.Linear(K, 1, bias=False)` | v (K) | U(−1/√K, 1/√K) |
 
 There is no output bias and no output activation. The prediction is sign(f(x)).
 
-**Path weights:** P_kj = vₖ · w̃_kj, where w̃ₖ = [wₖ, bₖ] has D + 1 entries. With `--no_bias_sparsity`, w̃ₖ = wₖ and has D entries.
+**Path weights:** P_kj = vₖ · w̃_kj, where w̃ₖ = [wₖ, bₖ] has D + 1 entries. A path weight counts
+as nonzero if |P_kj| > ε = 10⁻⁶; a neuron is active if some |P_kj| ≥ ε.
 
 ## 3. Training
 
 - **Loss:** `nn.MSELoss()`, the mean of (f(xᵢ) − yᵢ)² over the N points.
-- **Optimizer:** `optim.Adam(model.parameters(), lr=γ)` with γ = 0.01, betas (0.9, 0.999), eps 1e-8 and no weight decay. The Adam state is never reset.
-- **Constants:** λ = 0.005 (`--lambda_reg`), ε = 1e-6 (`--eps`), 100 000 epochs.
+- **Optimizer:** `optim.Adam(model.parameters(), lr=γ)` with γ = 0.01, betas (0.9, 0.999),
+  eps 1e-8 and no weight decay. The Adam state is never reset.
+- **Constants:** λ = 0.005 (0 with `--plain`), ε = 10⁻⁶, at most `--epochs` = 10⁷ epochs.
 
 Each epoch does the following:
 
-1. **Snapshot:** `prev_V = v` and `prev_W = w̃` are recorded before the step. By default (`--snapshot_fix`) these are real copies. See [Snapshot of the old weights](#snapshot-of-the-old-weights) for `--no_snapshot_fix`.
+1. **Snapshot:** copies `prev_V = v` and `prev_W = w̃` are taken before the step.
 2. **Adam step:** `zero_grad`, forward pass, MSE, `backward`, `step`.
-3. **Proximal step** (only when epoch > 5), inside `torch.no_grad()`:
+3. **Proximal step** (when epoch > 5, and not with `--plain`), inside `torch.no_grad()`:
    - Q = |prev_V · prev_W| (elementwise, K × (D+1)): the path weights before the Adam step
    - C = λ · γ · p · Q^(p−1)
    - P = v · w̃, using the weights after the Adam step
@@ -47,18 +57,24 @@ Each epoch does the following:
    - nₖ = ‖uₖ‖₂ for each neuron k
    - vₖ ← sign(vₖ) · √nₖ
    - w̃_kj ← sign(w̃_kj) · |u_kj| / √nₖ, or 0 if nₖ < ε
-   - The new weights are written directly to `.data`.
 
-   After this step, vₖ · w̃_kj = ±|u_kj| and |vₖ| = ‖w̃ₖ‖₂: each neuron's weight is split equally between its input and output layers. When p < 1, an entry with Q = 0 gets C = ∞ and stays 0 for the rest of training. When p = 1, C = λγ for every entry.
-4. **Log** every 5000 epochs, plus the first and last: MSE, training accuracy (mean of sign(f) = y), nonzeros (|P_kj| > ε), active neurons (some |P_kj| ≥ ε) and ℓᵖ path norm Σ|P_kj|ᵖ.
+   After this step, vₖ · w̃_kj = ±|u_kj| and |vₖ| = ‖w̃ₖ‖₂: each neuron's weight is split equally
+   between its input and output layers. When p < 1, an entry with Q = 0 gets C = ∞ and stays 0
+   for the rest of training. When p = 1, C = λγ for every entry.
+4. **Best iterate** (every 100 epochs): the training accuracy (mean of sign(f) = y) and the
+   number of nonzeros are measured. An iterate that fits every training point beats one that
+   does not; among fitted iterates, fewer nonzeros win; before any fit, higher training
+   accuracy, then fewer nonzeros. Ties keep the earlier iterate.
+5. **Stop** (at the same checks): when epoch ≥ max(3 · e_best, e_best + 30 000), with e_best the
+   epoch of the best iterate ("rule"), or when `--cpu_budget` seconds of CPU time (900 by
+   default, counted after loading the data) are used ("budget").
+6. **Log** every 1000 epochs, plus the first and last: MSE, training accuracy, nonzeros, active
+   neurons and ℓᵖ path norm Σ|P_kj|ᵖ.
 
-## Snapshot of the old weights
+## 4. Result
 
-The reweighting is meant to use the path weights from before the Adam step: Q = |old v · old w̃|. Two options control how the snapshot is taken:
-
-| Option | Snapshot | Q uses |
-|---|---|---|
-| `--snapshot_fix` (default) | `.detach().clone()` of both v and w̃ | old v × old w̃, as intended |
-| `--no_snapshot_fix` | as in the original `high_d.ipynb` | new v × old w̃; new v × new w with `--no_bias_sparsity` |
-
-In the original code, `prev_V` is a *view* of the output weights, so Adam's in-place step also changes it. `prev_W` happens to be a copy only when biases are included, because `torch.cat` allocates a new tensor. Use `--no_snapshot_fix` only to reproduce the notebook or runs made before this option existed.
+The reported network is the best iterate, with the weights whose path weight is at most ε set to
+exactly 0 (undone if that lowered the training accuracy). The JSON output has the best iterate
+(`best`: epoch, CPU time, MSE, training, whole-dataset and out-of-sample accuracy, nonzeros,
+active neurons, `W`, `b`, `v`), the last iterate (`last`), the improvements of the best iterate,
+the logged history, the stop epoch and reason, and the training rows (`train_idx`).

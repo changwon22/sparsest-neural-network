@@ -1,0 +1,40 @@
+data=planning-relax  N=10  D=12  K=10  plain (no sparsity step)  class balance (+1)=0.20
+features: coef1, coef2, coef3, coef4, coef5, coef6, coef7, coef8, coef9, coef10, coef11, coef12  |  label: class=2 (larger value -> +1)
+snapshot: fixed (old v x old w)
+best iterate checked every 100 epochs; stop: epoch >= max(3 x e_best, e_best + 30000), CPU budget 300 s, at most 10000000 epochs
+Epoch 1:  MSE=9.43e-01  train acc=0.800  spars=130  act=10  lp=2.9432
+Epoch 1000:  MSE=0.00e+00  train acc=1.000  spars=130  act=10  lp=12.2193
+Epoch 2000:  MSE=0.00e+00  train acc=1.000  spars=130  act=10  lp=12.2193
+Epoch 3000:  MSE=0.00e+00  train acc=1.000  spars=130  act=10  lp=12.2193
+Epoch 4000:  MSE=0.00e+00  train acc=1.000  spars=130  act=10  lp=12.2193
+Epoch 5000:  MSE=0.00e+00  train acc=1.000  spars=130  act=10  lp=12.2193
+Epoch 6000:  MSE=0.00e+00  train acc=1.000  spars=130  act=10  lp=12.2193
+Epoch 7000:  MSE=0.00e+00  train acc=1.000  spars=130  act=10  lp=12.2193
+Epoch 8000:  MSE=0.00e+00  train acc=1.000  spars=130  act=10  lp=12.2193
+Epoch 9000:  MSE=0.00e+00  train acc=1.000  spars=130  act=10  lp=12.2193
+Epoch 10000:  MSE=0.00e+00  train acc=1.000  spars=130  act=10  lp=12.2193
+Epoch 11000:  MSE=0.00e+00  train acc=1.000  spars=130  act=10  lp=12.2193
+Epoch 12000:  MSE=0.00e+00  train acc=1.000  spars=130  act=10  lp=12.2193
+Epoch 13000:  MSE=0.00e+00  train acc=1.000  spars=130  act=10  lp=12.2193
+Epoch 14000:  MSE=0.00e+00  train acc=1.000  spars=130  act=10  lp=12.2193
+Epoch 15000:  MSE=0.00e+00  train acc=1.000  spars=130  act=10  lp=12.2193
+Epoch 16000:  MSE=0.00e+00  train acc=1.000  spars=130  act=10  lp=12.2193
+Epoch 17000:  MSE=0.00e+00  train acc=1.000  spars=130  act=10  lp=12.2193
+Epoch 18000:  MSE=0.00e+00  train acc=1.000  spars=130  act=10  lp=12.2193
+Epoch 19000:  MSE=0.00e+00  train acc=1.000  spars=130  act=10  lp=12.2193
+Epoch 20000:  MSE=0.00e+00  train acc=1.000  spars=130  act=10  lp=12.2193
+Epoch 21000:  MSE=0.00e+00  train acc=1.000  spars=130  act=10  lp=12.2193
+Epoch 22000:  MSE=0.00e+00  train acc=1.000  spars=130  act=10  lp=12.2193
+Epoch 23000:  MSE=0.00e+00  train acc=1.000  spars=130  act=10  lp=12.2193
+Epoch 24000:  MSE=0.00e+00  train acc=1.000  spars=130  act=10  lp=12.2193
+Epoch 25000:  MSE=0.00e+00  train acc=1.000  spars=130  act=10  lp=12.2193
+Epoch 26000:  MSE=0.00e+00  train acc=1.000  spars=130  act=10  lp=12.2193
+Epoch 27000:  MSE=0.00e+00  train acc=1.000  spars=130  act=10  lp=12.2193
+Epoch 28000:  MSE=0.00e+00  train acc=1.000  spars=130  act=10  lp=12.2193
+Epoch 29000:  MSE=0.00e+00  train acc=1.000  spars=130  act=10  lp=12.2193
+Epoch 30000:  MSE=0.00e+00  train acc=1.000  spars=130  act=10  lp=12.2193
+Epoch 30100:  MSE=0.00e+00  train acc=1.000  spars=130  act=10  lp=12.2193
+stopped at epoch 30100 (rule); CPU 31.1 s, wall 46.1 s
+last iterate: train acc=1.000 spars=130 whole-dataset acc=0.648 (182 points)  out-of-sample acc=0.628 (172 points)
+best iterate (epoch 100): train acc=1.000 spars=130 act=10 whole-dataset acc=0.648  out-of-sample acc=0.628
+saved metrics to src\results\compare_20261206_040848_K10\runs\planning-relax_N10_s22_plain.json

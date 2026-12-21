@@ -1,0 +1,10 @@
+Set parameter Username
+Set parameter LicenseID to value 2887987
+Academic license - for non-commercial use only - expires 2027-11-24
+data=circles  N=10  D=2  K=10  class balance (+1)=0.60
+features: x1, x2  |  label: class (larger value -> +1)
+MIP: MINLP1  exact: f(x_n) = y_n  time limit=900 s CPU
+attempt 1: bounds w=10 b=1  status=TimeLimit  objective=inf  LB=1.1498323434602665e-16  nodes=151406  917.6 s
+CPU 900.1 s, wall 917.8 s
+no solution found (status=TimeLimit)
+saved results to classification/results/CPAIOR/THURSDAY/compare_THURSDAY_N10_K10/runs/circles_N10_s22_MINLP1_THURSDAY.json

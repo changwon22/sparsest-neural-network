@@ -1,0 +1,55 @@
+data=balloons-adult-or-stretch  N=10  D=4  K=10  p=0.7  class balance (+1)=0.60
+features: color=yellow, size=small, act=stretch, age=adult  |  label: inflated=T (larger value -> +1)
+snapshot: fixed (old v x old w)
+best iterate checked every 100 epochs; stop: epoch >= max(3 x e_best, e_best + 30000), CPU budget 300 s, at most 10000000 epochs
+Epoch 1:  MSE=1.27e+00  train acc=0.200  spars=50  act=10  lp=4.3119
+Epoch 1000:  MSE=1.03e-06  train acc=1.000  spars=21  act=6  lp=5.9291
+Epoch 2000:  MSE=2.75e-08  train acc=1.000  spars=19  act=6  lp=5.4862
+Epoch 3000:  MSE=1.03e-08  train acc=1.000  spars=14  act=6  lp=4.7819
+Epoch 4000:  MSE=2.56e-09  train acc=1.000  spars=12  act=6  lp=4.4503
+Epoch 5000:  MSE=3.10e-09  train acc=1.000  spars=10  act=6  lp=4.1406
+Epoch 6000:  MSE=3.57e-09  train acc=1.000  spars=7  act=4  lp=3.8953
+Epoch 7000:  MSE=2.01e-11  train acc=1.000  spars=6  act=4  lp=3.7819
+Epoch 8000:  MSE=1.23e-07  train acc=1.000  spars=6  act=4  lp=3.7761
+Epoch 9000:  MSE=3.89e-08  train acc=1.000  spars=6  act=4  lp=3.7564
+Epoch 10000:  MSE=8.70e-12  train acc=1.000  spars=6  act=4  lp=3.7414
+Epoch 11000:  MSE=2.36e-10  train acc=1.000  spars=6  act=4  lp=3.7103
+Epoch 12000:  MSE=1.26e-06  train acc=1.000  spars=6  act=4  lp=3.6821
+Epoch 13000:  MSE=6.60e-08  train acc=1.000  spars=6  act=4  lp=3.6508
+Epoch 14000:  MSE=2.08e-07  train acc=1.000  spars=6  act=4  lp=3.6097
+Epoch 15000:  MSE=2.74e-06  train acc=1.000  spars=6  act=4  lp=3.5380
+Epoch 16000:  MSE=9.11e-08  train acc=1.000  spars=5  act=3  lp=3.4652
+Epoch 17000:  MSE=7.38e-09  train acc=1.000  spars=5  act=3  lp=3.4934
+Epoch 18000:  MSE=4.46e-07  train acc=1.000  spars=5  act=3  lp=3.4706
+Epoch 19000:  MSE=2.16e-08  train acc=1.000  spars=5  act=3  lp=3.4662
+Epoch 20000:  MSE=5.73e-09  train acc=1.000  spars=5  act=3  lp=3.4651
+Epoch 21000:  MSE=6.15e-11  train acc=1.000  spars=5  act=3  lp=3.4784
+Epoch 22000:  MSE=3.74e-10  train acc=1.000  spars=5  act=3  lp=3.4721
+Epoch 23000:  MSE=6.64e-11  train acc=1.000  spars=5  act=3  lp=3.4726
+Epoch 24000:  MSE=5.56e-10  train acc=1.000  spars=5  act=3  lp=3.4628
+Epoch 25000:  MSE=1.18e-07  train acc=1.000  spars=5  act=3  lp=3.4635
+Epoch 26000:  MSE=1.30e-09  train acc=1.000  spars=5  act=3  lp=3.4651
+Epoch 27000:  MSE=9.04e-09  train acc=1.000  spars=5  act=3  lp=3.4623
+Epoch 28000:  MSE=5.94e-08  train acc=1.000  spars=5  act=3  lp=3.4796
+Epoch 29000:  MSE=2.15e-06  train acc=1.000  spars=5  act=3  lp=3.4644
+Epoch 30000:  MSE=4.44e-08  train acc=1.000  spars=5  act=3  lp=3.4671
+Epoch 31000:  MSE=2.10e-07  train acc=1.000  spars=5  act=3  lp=3.4744
+Epoch 32000:  MSE=5.00e-07  train acc=1.000  spars=5  act=3  lp=3.4660
+Epoch 33000:  MSE=4.24e-07  train acc=1.000  spars=5  act=3  lp=3.4723
+Epoch 34000:  MSE=3.89e-08  train acc=1.000  spars=5  act=3  lp=3.4841
+Epoch 35000:  MSE=6.06e-09  train acc=1.000  spars=5  act=3  lp=3.4691
+Epoch 36000:  MSE=7.16e-07  train acc=1.000  spars=5  act=3  lp=3.4822
+Epoch 37000:  MSE=1.19e-06  train acc=1.000  spars=5  act=3  lp=3.4631
+Epoch 38000:  MSE=1.25e-10  train acc=1.000  spars=5  act=3  lp=3.4669
+Epoch 39000:  MSE=1.62e-12  train acc=1.000  spars=5  act=3  lp=3.4928
+Epoch 40000:  MSE=3.99e-07  train acc=1.000  spars=5  act=3  lp=3.4698
+Epoch 41000:  MSE=1.49e-06  train acc=1.000  spars=5  act=3  lp=3.4612
+Epoch 42000:  MSE=1.17e-07  train acc=1.000  spars=5  act=3  lp=3.4744
+Epoch 43000:  MSE=2.59e-08  train acc=1.000  spars=5  act=3  lp=3.4863
+Epoch 44000:  MSE=4.20e-07  train acc=1.000  spars=5  act=3  lp=3.4792
+Epoch 45000:  MSE=4.98e-06  train acc=1.000  spars=5  act=3  lp=3.4754
+Epoch 45900:  MSE=3.25e-08  train acc=1.000  spars=5  act=3  lp=3.4653
+stopped at epoch 45900 (rule); CPU 62.2 s, wall 62.9 s
+last iterate: train acc=1.000 spars=5 whole-dataset acc=1.000 (20 points)  out-of-sample acc=1.0 (10 points)
+best iterate (epoch 15300): train acc=1.000 spars=5 act=3 whole-dataset acc=1.000  out-of-sample acc=1.0
+saved metrics to src\results\compare_20261206_040848_K10\runs\balloons-adult-or-stretch_N10_s21_p0.7.json

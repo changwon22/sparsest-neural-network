@@ -1,0 +1,117 @@
+{
+  "formulation": "MILP1",
+  "args": {
+    "K": 5,
+    "N": 10,
+    "data": "blood-transfusion-center",
+    "noise": 0.0,
+    "factor": 0.5,
+    "n_features": 2,
+    "cluster_std": 1.0,
+    "n_total": 1000,
+    "seed": 25,
+    "no_scale": false,
+    "check_conflicts": false,
+    "formulation": "MILP1",
+    "margin": 1.0,
+    "exact": true,
+    "w_bound": 10.0,
+    "b_bound": 1.0,
+    "v_bound": 1.0,
+    "retries": 3,
+    "time_limit": 900.0,
+    "cpu_time": true,
+    "wall_limit": null,
+    "threads": 1,
+    "verbose": false,
+    "gurobi_log": null,
+    "out": "classification/results/CPAIOR/THURSDAY/compare_THURSDAY_N10_K5/runs/blood-transfusion-center_N10_s25_MILP1_THURSDAY.json"
+  },
+  "D": 3,
+  "features": [
+    "Recency",
+    "Frequency",
+    "Time"
+  ],
+  "label": "Donated_Blood",
+  "n_total": 748,
+  "n_oos": 738,
+  "train_idx": [
+    116,
+    172,
+    372,
+    274,
+    1,
+    0,
+    404,
+    633,
+    118,
+    161
+  ],
+  "attempts": [
+    {
+      "w_bound": 10.0,
+      "b_bound": 1.0,
+      "status": "TimeLimit",
+      "UB": 9.0,
+      "LB": 4.0,
+      "nodes": 853600,
+      "runtime": 908.1710000038147,
+      "subproblems": null
+    }
+  ],
+  "status": "TimeLimit",
+  "objective": 9.0,
+  "LB": 4.0,
+  "nodes": 853600,
+  "runtime": 908.1710000038147,
+  "cpu_seconds": 900.203125,
+  "wall_seconds": 908.4075384140015,
+  "wall_limit": null,
+  "wall_capped": false,
+  "full_acc": 0.7606951871657754,
+  "oos_acc": 0.7574525745257452,
+  "mse": 1.0232018978782287e-28,
+  "acc": 1.0,
+  "spars": 9,
+  "act": 4,
+  "min_margin": 0.9999999999999858,
+  "gap": 55.55555555555556,
+  "W": [
+    [
+      -2.2335183579872044,
+      0.0,
+      -5.928449774077788,
+      0.0,
+      0.0
+    ],
+    [
+      3.901619626458068,
+      0.12464828694657722,
+      5.818459439191651,
+      0.0,
+      0.0
+    ],
+    [
+      -10.0,
+      -1.1294660729917254,
+      -9.426452306368631,
+      0.0,
+      0.0
+    ]
+  ],
+  "b": [
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0
+  ],
+  "v": [
+    -1.0,
+    -1.0,
+    1.0,
+    -1.0,
+    1.0
+  ]
+}

@@ -1,0 +1,11 @@
+Set parameter Username
+Set parameter LicenseID to value 2887987
+Academic license - for non-commercial use only - expires 2027-11-24
+data=indian-liver-patient  N=10  D=9  K=10  class balance (+1)=0.80
+features: Age, Gender=Male, TB, DB, Alkphos, Sgpt, Sgot, TP, ALB  |  label: Selector=liver_patient (larger value -> +1)
+MIP: MILP1  exact: f(x_n) = y_n  time limit=900 s CPU
+attempt 1: bounds w=10 b=1  status=TimeLimit  objective=6  LB=1.0  nodes=164167  918.6 s
+CPU 900.1 s, wall 918.8 s
+status=TimeLimit  MSE=1.97e-32  train acc=1.000  spars=6  act=3  min margin=1.000  gap=83.3%
+whole-dataset acc=0.609 (583 points)  out-of-sample acc=0.602 (573 points)
+saved results to classification/results/CPAIOR/THURSDAY/compare_THURSDAY_N10_K10/runs/indian-liver-patient_N10_s21_MILP1_THURSDAY.json

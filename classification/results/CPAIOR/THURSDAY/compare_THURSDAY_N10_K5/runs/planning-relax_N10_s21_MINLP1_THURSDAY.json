@@ -1,0 +1,189 @@
+{
+  "formulation": "MINLP1",
+  "args": {
+    "K": 5,
+    "N": 10,
+    "data": "planning-relax",
+    "noise": 0.0,
+    "factor": 0.5,
+    "n_features": 2,
+    "cluster_std": 1.0,
+    "n_total": 1000,
+    "seed": 21,
+    "no_scale": false,
+    "check_conflicts": false,
+    "formulation": "MINLP1",
+    "margin": 1.0,
+    "exact": true,
+    "w_bound": 10.0,
+    "b_bound": 1.0,
+    "v_bound": 1.0,
+    "retries": 3,
+    "time_limit": 900.0,
+    "cpu_time": true,
+    "wall_limit": null,
+    "threads": 1,
+    "verbose": false,
+    "gurobi_log": null,
+    "out": "classification/results/CPAIOR/THURSDAY/compare_THURSDAY_N10_K5/runs/planning-relax_N10_s21_MINLP1_THURSDAY.json"
+  },
+  "D": 12,
+  "features": [
+    "coef1",
+    "coef2",
+    "coef3",
+    "coef4",
+    "coef5",
+    "coef6",
+    "coef7",
+    "coef8",
+    "coef9",
+    "coef10",
+    "coef11",
+    "coef12"
+  ],
+  "label": "class=2",
+  "n_total": 182,
+  "n_oos": 172,
+  "train_idx": [
+    82,
+    16,
+    106,
+    114,
+    52,
+    126,
+    67,
+    135,
+    53,
+    61
+  ],
+  "attempts": [
+    {
+      "w_bound": 10.0,
+      "b_bound": 1.0,
+      "status": "TimeLimit",
+      "UB": 14.0,
+      "LB": 1.000000000000047,
+      "nodes": 213351,
+      "runtime": 908.9190001487732,
+      "subproblems": null
+    }
+  ],
+  "status": "TimeLimit",
+  "objective": 14.0,
+  "LB": 1.000000000000047,
+  "nodes": 213351,
+  "runtime": 908.9190001487732,
+  "cpu_seconds": 900.03125,
+  "wall_seconds": 908.967579126358,
+  "wall_limit": null,
+  "wall_capped": false,
+  "full_acc": 0.521978021978022,
+  "oos_acc": 0.4941860465116279,
+  "mse": 2.785665071561698e-31,
+  "acc": 1.0,
+  "spars": 14,
+  "act": 4,
+  "min_margin": 0.9999999999999991,
+  "gap": 92.85714285714252,
+  "W": [
+    [
+      0.0,
+      0.0,
+      -2.9490737860905125,
+      0.0,
+      9.65074876359995
+    ],
+    [
+      -5.233284696191104,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      2.3667769306566306,
+      0.0,
+      0.0,
+      0.0,
+      2.1955037924055025
+    ],
+    [
+      -9.25655719819016,
+      0.0,
+      0.0,
+      -5.51779677248256,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      9.564062807305898,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.6194968052778557,
+      4.065383798062069,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      -4.971764438696802,
+      -7.027322444006262,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      7.638891548823181,
+      0.0
+    ]
+  ],
+  "b": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.42351436638408496
+  ],
+  "v": [
+    -1.0,
+    1.0,
+    -1.0,
+    -1.0,
+    1.0
+  ]
+}

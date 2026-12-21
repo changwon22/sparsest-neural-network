@@ -1,0 +1,70 @@
+data=acute-inflam-urinary  N=10  D=6  K=5  p=0.4  class balance (+1)=0.50
+features: temperature, nausea=yes, lumbar-pain=yes, urine-pushing=yes, micturition-pains=yes, burning-urethra=yes  |  label: bladder-inflammation=yes (larger value -> +1)
+snapshot: fixed (old v x old w)
+best iterate checked every 100 epochs; stop: epoch >= max(3 x e_best, e_best + 30000), CPU budget 300 s, at most 10000000 epochs
+Epoch 1:  MSE=1.13e+00  train acc=0.300  spars=35  act=5  lp=8.4225
+Epoch 1000:  MSE=2.00e-01  train acc=0.800  spars=13  act=4  lp=5.8366
+Epoch 2000:  MSE=2.00e-01  train acc=0.800  spars=6  act=3  lp=3.8166
+Epoch 3000:  MSE=2.00e-01  train acc=0.800  spars=6  act=3  lp=3.8106
+Epoch 4000:  MSE=2.00e-01  train acc=0.800  spars=6  act=3  lp=3.8020
+Epoch 5000:  MSE=2.00e-01  train acc=0.800  spars=6  act=3  lp=3.7898
+Epoch 6000:  MSE=2.00e-01  train acc=0.800  spars=6  act=3  lp=3.7718
+Epoch 7000:  MSE=2.00e-01  train acc=0.800  spars=6  act=3  lp=3.7436
+Epoch 8000:  MSE=2.00e-01  train acc=0.800  spars=6  act=3  lp=3.6932
+Epoch 9000:  MSE=2.00e-01  train acc=0.800  spars=6  act=3  lp=3.4957
+Epoch 10000:  MSE=2.00e-01  train acc=0.800  spars=5  act=3  lp=3.2776
+Epoch 11000:  MSE=2.00e-01  train acc=0.800  spars=4  act=3  lp=3.0075
+Epoch 12000:  MSE=2.00e-01  train acc=0.800  spars=4  act=3  lp=3.0028
+Epoch 13000:  MSE=2.00e-01  train acc=0.800  spars=4  act=3  lp=2.9981
+Epoch 14000:  MSE=2.00e-01  train acc=0.800  spars=4  act=3  lp=2.9899
+Epoch 15000:  MSE=2.00e-01  train acc=0.800  spars=4  act=3  lp=2.9815
+Epoch 16000:  MSE=2.00e-01  train acc=0.800  spars=4  act=3  lp=2.9704
+Epoch 17000:  MSE=2.00e-01  train acc=0.800  spars=4  act=3  lp=2.9533
+Epoch 18000:  MSE=2.00e-01  train acc=0.800  spars=4  act=3  lp=2.9329
+Epoch 19000:  MSE=2.00e-01  train acc=0.800  spars=4  act=3  lp=2.8911
+Epoch 20000:  MSE=2.00e-01  train acc=0.800  spars=4  act=3  lp=2.7887
+Epoch 21000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5149
+Epoch 22000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5157
+Epoch 23000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5160
+Epoch 24000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5155
+Epoch 25000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5157
+Epoch 26000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5165
+Epoch 27000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5161
+Epoch 28000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5155
+Epoch 29000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5156
+Epoch 30000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5156
+Epoch 31000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5157
+Epoch 32000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5157
+Epoch 33000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5164
+Epoch 34000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5157
+Epoch 35000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5157
+Epoch 36000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5157
+Epoch 37000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5154
+Epoch 38000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5160
+Epoch 39000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5157
+Epoch 40000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5157
+Epoch 41000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5164
+Epoch 42000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5157
+Epoch 43000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5157
+Epoch 44000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5147
+Epoch 45000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5157
+Epoch 46000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5159
+Epoch 47000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5147
+Epoch 48000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5168
+Epoch 49000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5157
+Epoch 50000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5160
+Epoch 51000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5158
+Epoch 52000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5137
+Epoch 53000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5158
+Epoch 54000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5151
+Epoch 55000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5158
+Epoch 56000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5162
+Epoch 57000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5162
+Epoch 58000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5156
+Epoch 59000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5157
+Epoch 60000:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5157
+Epoch 60900:  MSE=2.00e-01  train acc=0.800  spars=3  act=2  lp=2.5157
+stopped at epoch 60900 (rule); CPU 91.5 s, wall 92.5 s
+last iterate: train acc=0.800 spars=3 whole-dataset acc=0.750 (120 points)  out-of-sample acc=0.745 (110 points)
+best iterate (epoch 20300): train acc=0.800 spars=3 act=2 whole-dataset acc=0.675  out-of-sample acc=0.664
+saved metrics to src\results\compare_20261205_134728\runs\acute-inflam-urinary_N10_s21_p0.4.json

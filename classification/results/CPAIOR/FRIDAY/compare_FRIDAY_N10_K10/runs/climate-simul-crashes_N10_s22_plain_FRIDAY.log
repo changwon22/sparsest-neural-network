@@ -1,0 +1,40 @@
+data=climate-simul-crashes  N=10  D=18  K=10  plain (no sparsity step)  class balance (+1)=1.00
+features: vconst_corr, vconst_2, vconst_3, vconst_4, vconst_5, vconst_7, ah_corr, ah_bolus, slm_corr, efficiency_factor, tidal_mix_max, vertical_decay_scale, convect_corr, bckgrnd_vdc1, bckgrnd_vdc_ban, bckgrnd_vdc_eq, bckgrnd_vdc_psim, Prandtl  |  label: outcome (larger value -> +1)
+snapshot: fixed (old v x old w)
+best iterate checked every 100 epochs; stop: epoch >= max(3 x e_best, e_best + 30000), CPU budget 300 s, at most 10000000 epochs
+Epoch 1:  MSE=5.32e-01  train acc=1.000  spars=190  act=10  lp=4.6014
+Epoch 1000:  MSE=0.00e+00  train acc=1.000  spars=190  act=10  lp=7.0803
+Epoch 2000:  MSE=0.00e+00  train acc=1.000  spars=190  act=10  lp=7.0803
+Epoch 3000:  MSE=0.00e+00  train acc=1.000  spars=190  act=10  lp=7.0803
+Epoch 4000:  MSE=0.00e+00  train acc=1.000  spars=190  act=10  lp=7.0803
+Epoch 5000:  MSE=0.00e+00  train acc=1.000  spars=190  act=10  lp=7.0803
+Epoch 6000:  MSE=0.00e+00  train acc=1.000  spars=190  act=10  lp=7.0803
+Epoch 7000:  MSE=0.00e+00  train acc=1.000  spars=190  act=10  lp=7.0803
+Epoch 8000:  MSE=0.00e+00  train acc=1.000  spars=190  act=10  lp=7.0803
+Epoch 9000:  MSE=0.00e+00  train acc=1.000  spars=190  act=10  lp=7.0803
+Epoch 10000:  MSE=0.00e+00  train acc=1.000  spars=190  act=10  lp=7.0803
+Epoch 11000:  MSE=0.00e+00  train acc=1.000  spars=190  act=10  lp=7.0803
+Epoch 12000:  MSE=0.00e+00  train acc=1.000  spars=190  act=10  lp=7.0803
+Epoch 13000:  MSE=0.00e+00  train acc=1.000  spars=190  act=10  lp=7.0803
+Epoch 14000:  MSE=0.00e+00  train acc=1.000  spars=190  act=10  lp=7.0803
+Epoch 15000:  MSE=0.00e+00  train acc=1.000  spars=190  act=10  lp=7.0803
+Epoch 16000:  MSE=0.00e+00  train acc=1.000  spars=190  act=10  lp=7.0803
+Epoch 17000:  MSE=0.00e+00  train acc=1.000  spars=190  act=10  lp=7.0803
+Epoch 18000:  MSE=0.00e+00  train acc=1.000  spars=190  act=10  lp=7.0803
+Epoch 19000:  MSE=0.00e+00  train acc=1.000  spars=190  act=10  lp=7.0803
+Epoch 20000:  MSE=0.00e+00  train acc=1.000  spars=190  act=10  lp=7.0803
+Epoch 21000:  MSE=0.00e+00  train acc=1.000  spars=190  act=10  lp=7.0803
+Epoch 22000:  MSE=0.00e+00  train acc=1.000  spars=190  act=10  lp=7.0803
+Epoch 23000:  MSE=0.00e+00  train acc=1.000  spars=190  act=10  lp=7.0803
+Epoch 24000:  MSE=0.00e+00  train acc=1.000  spars=190  act=10  lp=7.0803
+Epoch 25000:  MSE=0.00e+00  train acc=1.000  spars=190  act=10  lp=7.0803
+Epoch 26000:  MSE=0.00e+00  train acc=1.000  spars=190  act=10  lp=7.0803
+Epoch 27000:  MSE=0.00e+00  train acc=1.000  spars=190  act=10  lp=7.0803
+Epoch 28000:  MSE=0.00e+00  train acc=1.000  spars=190  act=10  lp=7.0803
+Epoch 29000:  MSE=0.00e+00  train acc=1.000  spars=190  act=10  lp=7.0803
+Epoch 30000:  MSE=0.00e+00  train acc=1.000  spars=190  act=10  lp=7.0803
+Epoch 30100:  MSE=0.00e+00  train acc=1.000  spars=190  act=10  lp=7.0803
+stopped at epoch 30100 (rule); CPU 32.1 s, wall 47.1 s
+last iterate: train acc=1.000 spars=190 whole-dataset acc=0.915 (540 points)  out-of-sample acc=0.913 (530 points)
+best iterate (epoch 100): train acc=1.000 spars=190 act=10 whole-dataset acc=0.915  out-of-sample acc=0.913
+saved metrics to src\results\compare_20261206_040848_K10\runs\climate-simul-crashes_N10_s22_plain.json

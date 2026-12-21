@@ -1,0 +1,125 @@
+{
+  "formulation": "MINLP1",
+  "args": {
+    "K": 5,
+    "N": 10,
+    "data": "banknote-authentication",
+    "noise": 0.0,
+    "factor": 0.5,
+    "n_features": 2,
+    "cluster_std": 1.0,
+    "n_total": 1000,
+    "seed": 22,
+    "no_scale": false,
+    "check_conflicts": false,
+    "formulation": "MINLP1",
+    "margin": 1.0,
+    "exact": true,
+    "w_bound": 10.0,
+    "b_bound": 1.0,
+    "v_bound": 1.0,
+    "retries": 3,
+    "time_limit": 900.0,
+    "cpu_time": true,
+    "wall_limit": null,
+    "threads": 1,
+    "verbose": false,
+    "gurobi_log": null,
+    "out": "classification/results/CPAIOR/THURSDAY/compare_THURSDAY_N10_K5/runs/banknote-authentication_N10_s22_MINLP1_THURSDAY.json"
+  },
+  "D": 4,
+  "features": [
+    "variance",
+    "skewness",
+    "curtosis",
+    "entropy"
+  ],
+  "label": "class",
+  "n_total": 1372,
+  "n_oos": 1362,
+  "train_idx": [
+    362,
+    894,
+    272,
+    1051,
+    1290,
+    630,
+    121,
+    900,
+    22,
+    499
+  ],
+  "attempts": [
+    {
+      "w_bound": 10.0,
+      "b_bound": 1.0,
+      "status": "TimeLimit",
+      "UB": 12.0,
+      "LB": 1.0000000000000013,
+      "nodes": 203599,
+      "runtime": 917.271999835968,
+      "subproblems": null
+    }
+  ],
+  "status": "TimeLimit",
+  "objective": 12.0,
+  "LB": 1.0000000000000013,
+  "nodes": 203599,
+  "runtime": 917.271999835968,
+  "cpu_seconds": 900.0625,
+  "wall_seconds": 917.3476343154907,
+  "wall_limit": null,
+  "wall_capped": false,
+  "full_acc": 0.8768221574344023,
+  "oos_acc": 0.8759177679882526,
+  "mse": 1.0309322417113287e-26,
+  "acc": 1.0,
+  "spars": 12,
+  "act": 3,
+  "min_margin": 0.9999999999999987,
+  "gap": 91.66666666666666,
+  "W": [
+    [
+      -8.533408395319405,
+      0.0,
+      -7.157960971961562,
+      3.7883454798327065,
+      0.0
+    ],
+    [
+      -2.627136056755762,
+      0.0,
+      1.1938229367538344,
+      -2.6251457412174064,
+      0.0
+    ],
+    [
+      -10.0,
+      0.0,
+      -8.722782873842775,
+      0.0,
+      0.0
+    ],
+    [
+      -2.4632383631015426,
+      0.0,
+      0.0,
+      -1.8418654462498276,
+      0.0
+    ]
+  ],
+  "b": [
+    1.0,
+    0.0,
+    -0.7330113549330877,
+    0.0,
+    0.0
+  ],
+  "v": [
+    1.0,
+    1.0,
+    -1.0,
+    -1.0,
+    1.0
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "formulation": "MINLP1",
+  "args": {
+    "K": 5,
+    "N": 10,
+    "data": "indian-liver-patient",
+    "noise": 0.0,
+    "factor": 0.5,
+    "n_features": 2,
+    "cluster_std": 1.0,
+    "n_total": 1000,
+    "seed": 21,
+    "no_scale": false,
+    "check_conflicts": false,
+    "formulation": "MINLP1",
+    "margin": 1.0,
+    "exact": true,
+    "w_bound": 10.0,
+    "b_bound": 1.0,
+    "v_bound": 1.0,
+    "retries": 3,
+    "time_limit": 900.0,
+    "cpu_time": true,
+    "wall_limit": null,
+    "threads": 1,
+    "verbose": false,
+    "gurobi_log": null,
+    "out": "classification/results/CPAIOR/THURSDAY/compare_THURSDAY_N10_K5/runs/indian-liver-patient_N10_s21_MINLP1_THURSDAY.json"
+  },
+  "D": 9,
+  "features": [
+    "Age",
+    "Gender=Male",
+    "TB",
+    "DB",
+    "Alkphos",
+    "Sgpt",
+    "Sgot",
+    "TP",
+    "ALB"
+  ],
+  "label": "Selector=liver_patient",
+  "n_total": 583,
+  "n_oos": 573,
+  "train_idx": [
+    269,
+    51,
+    349,
+    367,
+    173,
+    410,
+    222,
+    449,
+    171,
+    199
+  ],
+  "attempts": [
+    {
+      "w_bound": 10.0,
+      "b_bound": 1.0,
+      "status": "TimeLimit",
+      "UB": 8.0,
+      "LB": 1.0000000000000009,
+      "nodes": 259233,
+      "runtime": 910.9100000858307,
+      "subproblems": null
+    }
+  ],
+  "status": "TimeLimit",
+  "objective": 8.0,
+  "LB": 1.0000000000000009,
+  "nodes": 259233,
+  "runtime": 910.9100000858307,
+  "cpu_seconds": 900.0625,
+  "wall_seconds": 910.999392747879,
+  "wall_limit": null,
+  "wall_capped": false,
+  "full_acc": 0.5471698113207547,
+  "oos_acc": 0.5392670157068062,
+  "mse": 5.832621089493292e-26,
+  "acc": 1.0,
+  "spars": 8,
+  "act": 2,
+  "min_margin": 0.9999999999994484,
+  "gap": 87.49999999999999,
+  "W": [
+    [
+      10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      9.7249514642736,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      8.71340876060262,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      -9.698573478304525,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      -10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      -5.113665297326245,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      10.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "b": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "v": [
+    -1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ]
+}

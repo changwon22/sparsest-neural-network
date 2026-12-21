@@ -1,0 +1,11 @@
+Set parameter Username
+Set parameter LicenseID to value 2887987
+Academic license - for non-commercial use only - expires 2027-11-24
+data=balloons-yellow-small-or-adult-stretch  N=10  D=4  K=10  class balance (+1)=0.50
+features: color=yellow, size=small, act=stretch, age=adult  |  label: inflated=T (larger value -> +1)
+MIP: MILP1  exact: f(x_n) = y_n  time limit=900 s CPU
+attempt 1: bounds w=10 b=1  status=TimeLimit  objective=5  LB=2.0  nodes=202773  919.0 s
+CPU 900.0 s, wall 919.1 s
+status=TimeLimit  MSE=0.00e+00  train acc=1.000  spars=5  act=3  min margin=1.000  gap=60.0%
+whole-dataset acc=1.000 (16 points)  out-of-sample acc=1.0 (6 points)
+saved results to classification/results/CPAIOR/THURSDAY/compare_THURSDAY_N10_K10/runs/balloons-yellow-small-or-adult-stretch_N10_s20_MILP1_THURSDAY.json

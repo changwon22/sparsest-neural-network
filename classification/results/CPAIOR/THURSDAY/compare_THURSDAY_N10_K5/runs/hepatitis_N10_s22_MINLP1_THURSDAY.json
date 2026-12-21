@@ -1,0 +1,73 @@
+{
+  "formulation": "MINLP1",
+  "args": {
+    "K": 5,
+    "N": 10,
+    "data": "hepatitis",
+    "noise": 0.0,
+    "factor": 0.5,
+    "n_features": 2,
+    "cluster_std": 1.0,
+    "n_total": 1000,
+    "seed": 22,
+    "no_scale": false,
+    "check_conflicts": false,
+    "formulation": "MINLP1",
+    "margin": 1.0,
+    "exact": true,
+    "w_bound": 10.0,
+    "b_bound": 1.0,
+    "v_bound": 1.0,
+    "retries": 3,
+    "time_limit": 900.0,
+    "cpu_time": true,
+    "wall_limit": null,
+    "threads": 1,
+    "verbose": false,
+    "gurobi_log": null,
+    "out": "classification/results/CPAIOR/THURSDAY/compare_THURSDAY_N10_K5/runs/hepatitis_N10_s22_MINLP1_THURSDAY.json"
+  },
+  "D": 4,
+  "features": [
+    "Age",
+    "Sex=female",
+    "Antivirals=yes",
+    "Histology=yes"
+  ],
+  "label": "Class=die",
+  "n_total": 155,
+  "n_oos": 145,
+  "train_idx": [
+    40,
+    99,
+    29,
+    112,
+    141,
+    71,
+    13,
+    97,
+    2,
+    53
+  ],
+  "attempts": [
+    {
+      "w_bound": 10.0,
+      "b_bound": 1.0,
+      "status": "TimeLimit",
+      "UB": Infinity,
+      "LB": 1.0000000000000033,
+      "nodes": 266924,
+      "runtime": 910.7119998931885,
+      "subproblems": null
+    }
+  ],
+  "status": "TimeLimit",
+  "objective": Infinity,
+  "LB": 1.0000000000000033,
+  "nodes": 266924,
+  "runtime": 910.7119998931885,
+  "cpu_seconds": 900.0625,
+  "wall_seconds": 910.7874898910522,
+  "wall_limit": null,
+  "wall_capped": false
+}

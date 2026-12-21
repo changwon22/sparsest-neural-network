@@ -1,0 +1,54 @@
+data=balloons-yellow-small-or-adult-stretch  N=10  D=4  K=10  plain (no sparsity step)  class balance (+1)=0.50
+features: color=yellow, size=small, act=stretch, age=adult  |  label: inflated=T (larger value -> +1)
+snapshot: fixed (old v x old w)
+best iterate checked every 100 epochs; stop: epoch >= max(3 x e_best, e_best + 30000), CPU budget 300 s, at most 10000000 epochs
+Epoch 1:  MSE=8.26e-01  train acc=0.700  spars=50  act=10  lp=1.9422
+Epoch 1000:  MSE=1.42e-15  train acc=1.000  spars=50  act=10  lp=9.2605
+Epoch 2000:  MSE=2.20e-14  train acc=1.000  spars=50  act=10  lp=9.2605
+Epoch 3000:  MSE=4.16e-14  train acc=1.000  spars=50  act=10  lp=9.2605
+Epoch 4000:  MSE=4.93e-06  train acc=1.000  spars=50  act=10  lp=9.2777
+Epoch 5000:  MSE=2.44e-12  train acc=1.000  spars=50  act=10  lp=9.2470
+Epoch 6000:  MSE=2.06e-06  train acc=1.000  spars=50  act=10  lp=9.2185
+Epoch 7000:  MSE=1.12e-05  train acc=1.000  spars=50  act=10  lp=9.1679
+Epoch 8000:  MSE=1.38e-11  train acc=1.000  spars=50  act=10  lp=9.1144
+Epoch 9000:  MSE=4.40e-06  train acc=1.000  spars=50  act=10  lp=9.0671
+Epoch 10000:  MSE=3.95e-09  train acc=1.000  spars=50  act=10  lp=9.0024
+Epoch 11000:  MSE=5.32e-05  train acc=1.000  spars=50  act=10  lp=8.9546
+Epoch 12000:  MSE=2.07e-07  train acc=1.000  spars=50  act=10  lp=8.9107
+Epoch 13000:  MSE=4.16e-09  train acc=1.000  spars=50  act=10  lp=8.8547
+Epoch 14000:  MSE=1.35e-05  train acc=1.000  spars=50  act=10  lp=8.7640
+Epoch 15000:  MSE=2.97e-06  train acc=1.000  spars=46  act=10  lp=8.6920
+Epoch 16000:  MSE=1.10e-06  train acc=1.000  spars=46  act=10  lp=8.6393
+Epoch 17000:  MSE=2.33e-08  train acc=1.000  spars=46  act=10  lp=8.6001
+Epoch 18000:  MSE=4.27e-08  train acc=1.000  spars=46  act=10  lp=8.5762
+Epoch 19000:  MSE=1.47e-08  train acc=1.000  spars=46  act=10  lp=8.5279
+Epoch 20000:  MSE=8.34e-09  train acc=1.000  spars=46  act=10  lp=8.5657
+Epoch 21000:  MSE=3.46e-10  train acc=1.000  spars=46  act=10  lp=8.5181
+Epoch 22000:  MSE=1.25e-05  train acc=1.000  spars=46  act=10  lp=8.5076
+Epoch 23000:  MSE=1.15e-07  train acc=1.000  spars=46  act=10  lp=8.4784
+Epoch 24000:  MSE=8.90e-07  train acc=1.000  spars=46  act=10  lp=8.4468
+Epoch 25000:  MSE=1.69e-06  train acc=1.000  spars=46  act=10  lp=8.4200
+Epoch 26000:  MSE=2.02e-10  train acc=1.000  spars=46  act=10  lp=8.3838
+Epoch 27000:  MSE=3.26e-10  train acc=1.000  spars=46  act=10  lp=8.3644
+Epoch 28000:  MSE=1.55e-06  train acc=1.000  spars=46  act=10  lp=8.3284
+Epoch 29000:  MSE=5.74e-11  train acc=1.000  spars=46  act=10  lp=8.3290
+Epoch 30000:  MSE=1.42e-07  train acc=1.000  spars=46  act=10  lp=8.2965
+Epoch 31000:  MSE=1.82e-11  train acc=1.000  spars=46  act=10  lp=8.3336
+Epoch 32000:  MSE=2.98e-08  train acc=1.000  spars=46  act=10  lp=8.3359
+Epoch 33000:  MSE=8.21e-12  train acc=1.000  spars=46  act=10  lp=8.2926
+Epoch 34000:  MSE=3.67e-08  train acc=1.000  spars=46  act=10  lp=8.2649
+Epoch 35000:  MSE=3.44e-10  train acc=1.000  spars=46  act=10  lp=8.2859
+Epoch 36000:  MSE=3.07e-09  train acc=1.000  spars=46  act=10  lp=8.2417
+Epoch 37000:  MSE=3.30e-08  train acc=1.000  spars=46  act=10  lp=8.1961
+Epoch 38000:  MSE=1.50e-05  train acc=1.000  spars=46  act=10  lp=8.1852
+Epoch 39000:  MSE=2.26e-07  train acc=1.000  spars=46  act=10  lp=8.1408
+Epoch 40000:  MSE=1.19e-09  train acc=1.000  spars=46  act=10  lp=8.1327
+Epoch 41000:  MSE=9.19e-07  train acc=1.000  spars=46  act=10  lp=8.1081
+Epoch 42000:  MSE=6.66e-07  train acc=1.000  spars=46  act=10  lp=8.0791
+Epoch 43000:  MSE=7.13e-07  train acc=1.000  spars=46  act=10  lp=8.0511
+Epoch 44000:  MSE=2.28e-07  train acc=1.000  spars=46  act=10  lp=8.0260
+Epoch 44800:  MSE=3.94e-08  train acc=1.000  spars=46  act=10  lp=8.0142
+stopped at epoch 44800 (rule); CPU 45.3 s, wall 63.9 s
+last iterate: train acc=1.000 spars=46 whole-dataset acc=0.938 (16 points)  out-of-sample acc=0.833 (6 points)
+best iterate (epoch 14800): train acc=1.000 spars=46 act=10 whole-dataset acc=0.938  out-of-sample acc=0.833
+saved metrics to src\results\compare_20261206_040848_K10\runs\balloons-yellow-small-or-adult-stretch_N10_s22_plain.json

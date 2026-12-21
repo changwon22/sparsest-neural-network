@@ -1,0 +1,133 @@
+{
+  "formulation": "MILP1",
+  "args": {
+    "K": 5,
+    "N": 10,
+    "data": "liver-disorders",
+    "noise": 0.0,
+    "factor": 0.5,
+    "n_features": 2,
+    "cluster_std": 1.0,
+    "n_total": 1000,
+    "seed": 24,
+    "no_scale": false,
+    "check_conflicts": false,
+    "formulation": "MILP1",
+    "margin": 1.0,
+    "exact": true,
+    "w_bound": 10.0,
+    "b_bound": 1.0,
+    "v_bound": 1.0,
+    "retries": 3,
+    "time_limit": 900.0,
+    "cpu_time": true,
+    "wall_limit": null,
+    "threads": 1,
+    "verbose": false,
+    "gurobi_log": null,
+    "out": "classification/results/CPAIOR/THURSDAY/compare_THURSDAY_N10_K5/runs/liver-disorders_N10_s24_MILP1_THURSDAY.json"
+  },
+  "D": 5,
+  "features": [
+    "mcv",
+    "alkphos",
+    "sgpt",
+    "sgot",
+    "gammagt"
+  ],
+  "label": "drinks>3",
+  "n_total": 345,
+  "n_oos": 335,
+  "train_idx": [
+    111,
+    173,
+    137,
+    140,
+    128,
+    253,
+    43,
+    266,
+    194,
+    195
+  ],
+  "attempts": [
+    {
+      "w_bound": 10.0,
+      "b_bound": 1.0,
+      "status": "TimeLimit",
+      "UB": 13.0,
+      "LB": 2.0,
+      "nodes": 775421,
+      "runtime": 1357.6209998130798,
+      "subproblems": null
+    }
+  ],
+  "status": "TimeLimit",
+  "objective": 13.0,
+  "LB": 2.0,
+  "nodes": 775421,
+  "runtime": 1357.6209998130798,
+  "cpu_seconds": 900.25,
+  "wall_seconds": 1358.016548871994,
+  "wall_limit": null,
+  "wall_capped": false,
+  "full_acc": 0.5014492753623189,
+  "oos_acc": 0.48656716417910445,
+  "mse": 9.858673592670708e-13,
+  "acc": 1.0,
+  "spars": 14,
+  "act": 5,
+  "min_margin": 0.999997174489564,
+  "gap": 84.61538461538461,
+  "W": [
+    [
+      0.0,
+      0.0,
+      0.49962117047010607,
+      10.0,
+      -6.034136011315711
+    ],
+    [
+      -7.448258017658246,
+      1.035228613485845e-06,
+      -10.0,
+      0.0,
+      10.0
+    ],
+    [
+      0.0,
+      0.0,
+      -6.353858020822281,
+      0.0,
+      1.9155009586789125
+    ],
+    [
+      0.0,
+      0.0,
+      6.962698412698413,
+      8.328590961534728,
+      7.117883266530726
+    ],
+    [
+      -1.6626224980073656,
+      0.0,
+      0.0,
+      0.0,
+      -7.705266353838059
+    ]
+  ],
+  "b": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "v": [
+    -1.0,
+    1.0,
+    1.0,
+    -1.0,
+    1.0
+  ]
+}

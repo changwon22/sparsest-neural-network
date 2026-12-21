@@ -1,0 +1,42 @@
+data=blood-transfusion-center  N=10  D=3  K=5  p=0.7  class balance (+1)=0.10
+features: Recency, Frequency, Time  |  label: Donated_Blood (larger value -> +1)
+snapshot: fixed (old v x old w)
+best iterate checked every 100 epochs; stop: epoch >= max(3 x e_best, e_best + 30000), CPU budget 300 s, at most 10000000 epochs
+Epoch 1:  MSE=9.41e-01  train acc=0.900  spars=20  act=5  lp=2.0532
+Epoch 1000:  MSE=1.08e-01  train acc=0.900  spars=9  act=3  lp=11.7554
+Epoch 2000:  MSE=1.05e-01  train acc=0.900  spars=9  act=3  lp=14.3042
+Epoch 3000:  MSE=1.05e-01  train acc=0.900  spars=8  act=3  lp=14.5750
+Epoch 4000:  MSE=1.05e-01  train acc=0.900  spars=8  act=3  lp=14.5467
+Epoch 5000:  MSE=1.05e-01  train acc=0.900  spars=8  act=3  lp=14.5680
+Epoch 6000:  MSE=1.05e-01  train acc=0.900  spars=8  act=3  lp=14.5730
+Epoch 7000:  MSE=1.05e-01  train acc=0.900  spars=8  act=3  lp=14.6293
+Epoch 8000:  MSE=1.05e-01  train acc=0.900  spars=8  act=3  lp=14.5986
+Epoch 9000:  MSE=1.05e-01  train acc=0.900  spars=8  act=3  lp=14.5570
+Epoch 10000:  MSE=1.05e-01  train acc=0.900  spars=8  act=3  lp=14.5370
+Epoch 11000:  MSE=1.05e-01  train acc=0.900  spars=8  act=3  lp=14.5633
+Epoch 12000:  MSE=1.05e-01  train acc=0.900  spars=8  act=3  lp=14.6113
+Epoch 13000:  MSE=1.05e-01  train acc=0.900  spars=8  act=3  lp=14.5564
+Epoch 14000:  MSE=1.05e-01  train acc=0.900  spars=8  act=3  lp=14.5391
+Epoch 15000:  MSE=1.05e-01  train acc=0.900  spars=8  act=3  lp=14.5786
+Epoch 16000:  MSE=1.05e-01  train acc=0.900  spars=8  act=3  lp=14.6101
+Epoch 17000:  MSE=1.05e-01  train acc=0.900  spars=8  act=3  lp=14.5552
+Epoch 18000:  MSE=1.05e-01  train acc=0.900  spars=8  act=3  lp=14.5414
+Epoch 19000:  MSE=1.05e-01  train acc=0.900  spars=8  act=3  lp=14.5779
+Epoch 20000:  MSE=1.05e-01  train acc=0.900  spars=8  act=3  lp=14.6056
+Epoch 21000:  MSE=1.05e-01  train acc=0.900  spars=8  act=3  lp=14.5556
+Epoch 22000:  MSE=1.05e-01  train acc=0.900  spars=8  act=3  lp=14.5402
+Epoch 23000:  MSE=1.05e-01  train acc=0.900  spars=8  act=3  lp=14.5801
+Epoch 24000:  MSE=1.05e-01  train acc=0.900  spars=8  act=3  lp=14.6062
+Epoch 25000:  MSE=1.05e-01  train acc=0.900  spars=8  act=3  lp=14.5513
+Epoch 26000:  MSE=1.05e-01  train acc=0.900  spars=8  act=3  lp=14.5372
+Epoch 27000:  MSE=1.05e-01  train acc=0.900  spars=8  act=3  lp=14.5833
+Epoch 28000:  MSE=1.05e-01  train acc=0.900  spars=8  act=3  lp=14.6006
+Epoch 29000:  MSE=1.05e-01  train acc=0.900  spars=8  act=3  lp=14.5474
+Epoch 30000:  MSE=1.05e-01  train acc=0.900  spars=8  act=3  lp=14.5300
+Epoch 31000:  MSE=1.05e-01  train acc=0.900  spars=8  act=3  lp=14.5900
+Epoch 32000:  MSE=1.05e-01  train acc=0.900  spars=8  act=3  lp=14.5924
+Epoch 32300:  MSE=1.05e-01  train acc=0.900  spars=8  act=3  lp=14.5894
+stopped at epoch 32300 (rule); CPU 52.7 s, wall 53.3 s
+last iterate: train acc=0.900 spars=8 whole-dataset acc=0.753 (748 points)  out-of-sample acc=0.751 (738 points)
+best iterate (epoch 2300): train acc=0.900 spars=8 act=3 whole-dataset acc=0.753  out-of-sample acc=0.751
+saved metrics to src\results\compare_20261205_134728\runs\blood-transfusion-center_N10_s22_p0.7.json

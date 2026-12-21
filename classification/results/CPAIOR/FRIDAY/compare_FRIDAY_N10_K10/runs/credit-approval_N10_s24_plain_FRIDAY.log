@@ -1,0 +1,40 @@
+data=credit-approval  N=10  D=10  K=10  plain (no sparsity step)  class balance (+1)=0.20
+features: A3, A8, A9=t, A10=t, A11, A12=t, A13=g, A13=p, A13=s, A15  |  label: A16=+ (larger value -> +1)
+snapshot: fixed (old v x old w)
+best iterate checked every 100 epochs; stop: epoch >= max(3 x e_best, e_best + 30000), CPU budget 300 s, at most 10000000 epochs
+Epoch 1:  MSE=9.05e-01  train acc=0.600  spars=110  act=10  lp=3.3706
+Epoch 1000:  MSE=4.75e-10  train acc=1.000  spars=110  act=10  lp=23.2588
+Epoch 2000:  MSE=4.75e-10  train acc=1.000  spars=110  act=10  lp=23.2589
+Epoch 3000:  MSE=4.74e-10  train acc=1.000  spars=110  act=10  lp=24.4060
+Epoch 4000:  MSE=4.74e-10  train acc=1.000  spars=110  act=10  lp=24.4060
+Epoch 5000:  MSE=4.68e-10  train acc=1.000  spars=110  act=10  lp=24.2337
+Epoch 6000:  MSE=4.55e-10  train acc=1.000  spars=110  act=10  lp=24.2779
+Epoch 7000:  MSE=2.44e-05  train acc=1.000  spars=110  act=10  lp=24.4020
+Epoch 8000:  MSE=1.92e-09  train acc=1.000  spars=110  act=10  lp=24.3325
+Epoch 9000:  MSE=1.97e-06  train acc=1.000  spars=110  act=10  lp=24.0551
+Epoch 10000:  MSE=1.03e-05  train acc=1.000  spars=110  act=10  lp=24.2608
+Epoch 11000:  MSE=2.98e-04  train acc=1.000  spars=110  act=10  lp=24.1862
+Epoch 12000:  MSE=3.57e-05  train acc=1.000  spars=110  act=10  lp=24.2323
+Epoch 13000:  MSE=4.60e-10  train acc=1.000  spars=110  act=10  lp=24.1292
+Epoch 14000:  MSE=1.46e-09  train acc=1.000  spars=110  act=10  lp=24.0710
+Epoch 15000:  MSE=2.09e-06  train acc=1.000  spars=110  act=10  lp=23.7440
+Epoch 16000:  MSE=4.42e-10  train acc=1.000  spars=110  act=10  lp=24.4273
+Epoch 17000:  MSE=9.68e-09  train acc=1.000  spars=110  act=10  lp=23.9144
+Epoch 18000:  MSE=1.13e-06  train acc=1.000  spars=110  act=10  lp=23.7633
+Epoch 19000:  MSE=5.12e-10  train acc=1.000  spars=110  act=10  lp=23.5055
+Epoch 20000:  MSE=7.69e-06  train acc=1.000  spars=110  act=10  lp=23.6551
+Epoch 21000:  MSE=5.74e-10  train acc=1.000  spars=110  act=10  lp=23.5403
+Epoch 22000:  MSE=3.38e-06  train acc=1.000  spars=110  act=10  lp=23.6503
+Epoch 23000:  MSE=3.27e-10  train acc=1.000  spars=110  act=10  lp=23.7893
+Epoch 24000:  MSE=3.31e-11  train acc=1.000  spars=110  act=10  lp=24.0217
+Epoch 25000:  MSE=1.30e-10  train acc=1.000  spars=110  act=10  lp=23.6184
+Epoch 26000:  MSE=2.77e-10  train acc=1.000  spars=110  act=10  lp=23.3555
+Epoch 27000:  MSE=1.44e-03  train acc=1.000  spars=110  act=10  lp=23.3768
+Epoch 28000:  MSE=1.11e-06  train acc=1.000  spars=110  act=10  lp=23.5274
+Epoch 29000:  MSE=2.76e-10  train acc=1.000  spars=110  act=10  lp=23.4435
+Epoch 30000:  MSE=2.75e-10  train acc=1.000  spars=110  act=10  lp=24.0852
+Epoch 30100:  MSE=2.76e-10  train acc=1.000  spars=110  act=10  lp=24.0852
+stopped at epoch 30100 (rule); CPU 33.2 s, wall 47.8 s
+last iterate: train acc=1.000 spars=110 whole-dataset acc=0.558 (690 points)  out-of-sample acc=0.551 (680 points)
+best iterate (epoch 100): train acc=1.000 spars=110 act=10 whole-dataset acc=0.580  out-of-sample acc=0.574
+saved metrics to src\results\compare_20261206_040848_K10\runs\credit-approval_N10_s24_plain.json

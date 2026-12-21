@@ -1,0 +1,44 @@
+data=blobs  N=10  D=2  K=10  p=1.0  class balance (+1)=0.60
+features: x1, x2  |  label: class (larger value -> +1)
+snapshot: fixed (old v x old w)
+best iterate checked every 100 epochs; stop: epoch >= max(3 x e_best, e_best + 30000), CPU budget 300 s, at most 10000000 epochs
+Epoch 1:  MSE=6.90e-01  train acc=0.600  spars=30  act=10  lp=2.0201
+Epoch 1000:  MSE=2.28e-03  train acc=1.000  spars=22  act=8  lp=4.1478
+Epoch 2000:  MSE=1.70e-03  train acc=1.000  spars=19  act=7  lp=4.5389
+Epoch 3000:  MSE=1.68e-03  train acc=1.000  spars=17  act=7  lp=4.4244
+Epoch 4000:  MSE=1.64e-03  train acc=1.000  spars=17  act=6  lp=4.6673
+Epoch 5000:  MSE=1.06e-03  train acc=1.000  spars=15  act=5  lp=9.1717
+Epoch 6000:  MSE=1.03e-03  train acc=1.000  spars=15  act=5  lp=10.4852
+Epoch 7000:  MSE=1.01e-03  train acc=1.000  spars=15  act=5  lp=10.9335
+Epoch 8000:  MSE=1.01e-03  train acc=1.000  spars=15  act=5  lp=11.0400
+Epoch 9000:  MSE=1.01e-03  train acc=1.000  spars=15  act=5  lp=11.0195
+Epoch 10000:  MSE=1.01e-03  train acc=1.000  spars=15  act=5  lp=11.0725
+Epoch 11000:  MSE=1.01e-03  train acc=1.000  spars=15  act=5  lp=11.1188
+Epoch 12000:  MSE=1.02e-03  train acc=1.000  spars=15  act=5  lp=11.0789
+Epoch 13000:  MSE=1.02e-03  train acc=1.000  spars=15  act=5  lp=11.1289
+Epoch 14000:  MSE=1.01e-03  train acc=1.000  spars=15  act=5  lp=11.0719
+Epoch 15000:  MSE=1.02e-03  train acc=1.000  spars=15  act=5  lp=11.1100
+Epoch 16000:  MSE=1.01e-03  train acc=1.000  spars=15  act=5  lp=11.1360
+Epoch 17000:  MSE=8.45e-04  train acc=1.000  spars=15  act=5  lp=11.8766
+Epoch 18000:  MSE=7.89e-06  train acc=1.000  spars=15  act=5  lp=21.3067
+Epoch 19000:  MSE=5.60e-06  train acc=1.000  spars=15  act=5  lp=21.4127
+Epoch 20000:  MSE=5.38e-06  train acc=1.000  spars=15  act=5  lp=21.3268
+Epoch 21000:  MSE=7.35e-08  train acc=1.000  spars=15  act=5  lp=21.0334
+Epoch 22000:  MSE=1.57e-08  train acc=1.000  spars=15  act=5  lp=20.8170
+Epoch 23000:  MSE=6.00e-06  train acc=1.000  spars=15  act=5  lp=20.5405
+Epoch 24000:  MSE=5.71e-07  train acc=1.000  spars=15  act=5  lp=20.4867
+Epoch 25000:  MSE=1.89e-06  train acc=1.000  spars=15  act=5  lp=20.4522
+Epoch 26000:  MSE=8.75e-07  train acc=1.000  spars=15  act=5  lp=20.5146
+Epoch 27000:  MSE=4.38e-06  train acc=1.000  spars=15  act=5  lp=20.5109
+Epoch 28000:  MSE=5.70e-06  train acc=1.000  spars=15  act=5  lp=20.4954
+Epoch 29000:  MSE=2.42e-07  train acc=1.000  spars=15  act=5  lp=20.5257
+Epoch 30000:  MSE=1.14e-07  train acc=1.000  spars=15  act=5  lp=20.5532
+Epoch 31000:  MSE=2.05e-05  train acc=1.000  spars=15  act=5  lp=20.6194
+Epoch 32000:  MSE=1.31e-07  train acc=1.000  spars=15  act=5  lp=20.6207
+Epoch 33000:  MSE=1.48e-05  train acc=1.000  spars=15  act=5  lp=20.6052
+Epoch 34000:  MSE=8.00e-07  train acc=1.000  spars=15  act=5  lp=20.6639
+Epoch 34500:  MSE=6.58e-05  train acc=1.000  spars=15  act=5  lp=20.6139
+stopped at epoch 34500 (rule); CPU 45.0 s, wall 45.5 s
+last iterate: train acc=1.000 spars=15 whole-dataset acc=0.899 (1000 points)  out-of-sample acc=0.898 (990 points)
+best iterate (epoch 4500): train acc=1.000 spars=15 act=5 whole-dataset acc=1.000  out-of-sample acc=1.0
+saved metrics to src\results\compare_20261206_040848_K10\runs\blobs_N10_s24_p1.json

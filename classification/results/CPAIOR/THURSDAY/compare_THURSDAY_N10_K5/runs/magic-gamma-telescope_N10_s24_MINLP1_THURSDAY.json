@@ -1,0 +1,173 @@
+{
+  "formulation": "MINLP1",
+  "args": {
+    "K": 5,
+    "N": 10,
+    "data": "magic-gamma-telescope",
+    "noise": 0.0,
+    "factor": 0.5,
+    "n_features": 2,
+    "cluster_std": 1.0,
+    "n_total": 1000,
+    "seed": 24,
+    "no_scale": false,
+    "check_conflicts": false,
+    "formulation": "MINLP1",
+    "margin": 1.0,
+    "exact": true,
+    "w_bound": 10.0,
+    "b_bound": 1.0,
+    "v_bound": 1.0,
+    "retries": 3,
+    "time_limit": 900.0,
+    "cpu_time": true,
+    "wall_limit": null,
+    "threads": 1,
+    "verbose": false,
+    "gurobi_log": null,
+    "out": "classification/results/CPAIOR/THURSDAY/compare_THURSDAY_N10_K5/runs/magic-gamma-telescope_N10_s24_MINLP1_THURSDAY.json"
+  },
+  "D": 10,
+  "features": [
+    "fLength",
+    "fWidth",
+    "fSize",
+    "fConc",
+    "fConc1",
+    "fAsym",
+    "fM3Long",
+    "fM3Trans",
+    "fAlpha",
+    "fDist"
+  ],
+  "label": "class=g",
+  "n_total": 19020,
+  "n_oos": 19010,
+  "train_idx": [
+    6279,
+    9630,
+    7704,
+    7742,
+    7275,
+    14282,
+    2420,
+    14920,
+    10731,
+    10929
+  ],
+  "attempts": [
+    {
+      "w_bound": 10.0,
+      "b_bound": 1.0,
+      "status": "TimeLimit",
+      "UB": 3.0,
+      "LB": 1.0000000000000295,
+      "nodes": 298032,
+      "runtime": 907.7869999408722,
+      "subproblems": null
+    }
+  ],
+  "status": "TimeLimit",
+  "objective": 3.0,
+  "LB": 1.0000000000000295,
+  "nodes": 298032,
+  "runtime": 907.7869999408722,
+  "cpu_seconds": 900.046875,
+  "wall_seconds": 907.8578956127167,
+  "wall_limit": null,
+  "wall_capped": false,
+  "full_acc": 0.617770767613039,
+  "oos_acc": 0.6175697001578117,
+  "mse": 4.450884828977462e-24,
+  "acc": 1.0,
+  "spars": 3,
+  "act": 3,
+  "min_margin": 0.999999999993344,
+  "gap": 66.66666666666569,
+  "W": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      6.34619530592846,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      -4.463660822533831,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "b": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "v": [
+    1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    1.0
+  ]
+}

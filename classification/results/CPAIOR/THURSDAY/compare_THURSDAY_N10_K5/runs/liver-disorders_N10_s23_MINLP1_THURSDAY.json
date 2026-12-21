@@ -1,0 +1,133 @@
+{
+  "formulation": "MINLP1",
+  "args": {
+    "K": 5,
+    "N": 10,
+    "data": "liver-disorders",
+    "noise": 0.0,
+    "factor": 0.5,
+    "n_features": 2,
+    "cluster_std": 1.0,
+    "n_total": 1000,
+    "seed": 23,
+    "no_scale": false,
+    "check_conflicts": false,
+    "formulation": "MINLP1",
+    "margin": 1.0,
+    "exact": true,
+    "w_bound": 10.0,
+    "b_bound": 1.0,
+    "v_bound": 1.0,
+    "retries": 3,
+    "time_limit": 900.0,
+    "cpu_time": true,
+    "wall_limit": null,
+    "threads": 1,
+    "verbose": false,
+    "gurobi_log": null,
+    "out": "classification/results/CPAIOR/THURSDAY/compare_THURSDAY_N10_K5/runs/liver-disorders_N10_s23_MINLP1_THURSDAY.json"
+  },
+  "D": 5,
+  "features": [
+    "mcv",
+    "alkphos",
+    "sgpt",
+    "sgot",
+    "gammagt"
+  ],
+  "label": "drinks>3",
+  "n_total": 345,
+  "n_oos": 335,
+  "train_idx": [
+    41,
+    89,
+    142,
+    12,
+    43,
+    225,
+    233,
+    217,
+    39,
+    207
+  ],
+  "attempts": [
+    {
+      "w_bound": 10.0,
+      "b_bound": 1.0,
+      "status": "TimeLimit",
+      "UB": 14.0,
+      "LB": 1.0000000000000018,
+      "nodes": 292987,
+      "runtime": 907.816999912262,
+      "subproblems": null
+    }
+  ],
+  "status": "TimeLimit",
+  "objective": 14.0,
+  "LB": 1.0000000000000018,
+  "nodes": 292987,
+  "runtime": 907.816999912262,
+  "cpu_seconds": 900.078125,
+  "wall_seconds": 907.8971402645111,
+  "wall_limit": null,
+  "wall_capped": false,
+  "full_acc": 0.5043478260869565,
+  "oos_acc": 0.48955223880597015,
+  "mse": 1.168344539089359e-26,
+  "acc": 1.0,
+  "spars": 14,
+  "act": 4,
+  "min_margin": 0.9999999999999997,
+  "gap": 92.85714285714285,
+  "W": [
+    [
+      -2.9862297747406945,
+      -6.345031079300891,
+      0.0,
+      0.0,
+      -2.1682953099871902
+    ],
+    [
+      3.2189161562032567,
+      -6.403201849918481,
+      0.0,
+      0.0,
+      -1.4153360338885403
+    ],
+    [
+      1.3674112928279705,
+      0.0,
+      0.0,
+      -3.3087658877391473,
+      0.0
+    ],
+    [
+      9.222344698873222,
+      0.0,
+      0.0,
+      -3.6504158269735583,
+      1.8071632412265295
+    ],
+    [
+      -7.788456789717041,
+      0.0,
+      0.0,
+      4.343391650833256,
+      -2.3524859665380826
+    ]
+  ],
+  "b": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "v": [
+    -1.0,
+    -1.0,
+    1.0,
+    -1.0,
+    1.0
+  ]
+}

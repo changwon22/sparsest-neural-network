@@ -1,0 +1,178 @@
+{
+  "formulation": "MILP6",
+  "args": {
+    "K": 5,
+    "N": 10,
+    "data": "vertebral-column",
+    "noise": 0.0,
+    "factor": 0.5,
+    "n_features": 2,
+    "cluster_std": 1.0,
+    "n_total": 1000,
+    "seed": 20,
+    "no_scale": false,
+    "check_conflicts": false,
+    "formulation": "MILP6",
+    "margin": 1.0,
+    "exact": true,
+    "w_bound": 10.0,
+    "b_bound": 100.0,
+    "v_bound": 1.0,
+    "retries": 0,
+    "time_limit": 900.0,
+    "cpu_time": true,
+    "wall_limit": null,
+    "threads": 1,
+    "verbose": false,
+    "gurobi_log": null,
+    "out": "classification/results/CPAIOR/SATURDAY/compare_SATURDAY_N10_K5/runs/vertebral-column_N10_s20_MILP6_SATURDAY.json"
+  },
+  "D": 5,
+  "features": [
+    "pelvic_incidence",
+    "pelvic_tilt",
+    "lumbar_lordosis_angle",
+    "pelvic_radius",
+    "degree_spondylolisthesis"
+  ],
+  "label": "class=Abnormal",
+  "n_total": 309,
+  "n_oos": 299,
+  "train_idx": [
+    76,
+    84,
+    79,
+    37,
+    272,
+    126,
+    160,
+    74,
+    267,
+    139
+  ],
+  "attempts": [
+    {
+      "w_bound": 10.0,
+      "b_bound": 100.0,
+      "status": "Optimal",
+      "UB": 5.0,
+      "LB": 5.0,
+      "nodes": 6827,
+      "runtime": 8.367999792098999,
+      "subproblems": [
+        {
+          "k": 2,
+          "status": "Optimal",
+          "cpu_seconds": 8.09375,
+          "gurobi_seconds": 8.102999925613403,
+          "time_limit": 500.0,
+          "nodes": 6718,
+          "UB": 5.0,
+          "LB": 5.0,
+          "cutoff": null
+        },
+        {
+          "k": 3,
+          "status": "Cutoff",
+          "cpu_seconds": 0.265625,
+          "gurobi_seconds": 0.25099992752075195,
+          "time_limit": 445.953125,
+          "nodes": 107,
+          "UB": null,
+          "LB": 4.001000000500102,
+          "cutoff": 4.001
+        },
+        {
+          "k": 1,
+          "status": "Cutoff",
+          "cpu_seconds": 0.015625,
+          "gurobi_seconds": 0.00599980354309082,
+          "time_limit": 445.8203125,
+          "nodes": 1,
+          "UB": null,
+          "LB": 4.001000000500102,
+          "cutoff": 4.001
+        },
+        {
+          "k": 4,
+          "status": "Cutoff",
+          "cpu_seconds": 0.015625,
+          "gurobi_seconds": 0.00800013542175293,
+          "time_limit": 891.625,
+          "nodes": 1,
+          "UB": null,
+          "LB": 4.001000000500102,
+          "cutoff": 4.001
+        }
+      ]
+    }
+  ],
+  "status": "Optimal",
+  "objective": 5.0,
+  "LB": 5.0,
+  "nodes": 6827,
+  "runtime": 8.367999792098999,
+  "cpu_seconds": 8.390625,
+  "wall_seconds": 8.424731731414795,
+  "wall_limit": null,
+  "wall_capped": false,
+  "full_acc": 0.6957928802588996,
+  "oos_acc": 0.68561872909699,
+  "mse": 5.225698626109862e-26,
+  "acc": 1.0,
+  "spars": 5,
+  "act": 2,
+  "min_margin": 0.9999999999993392,
+  "gap": 0.0,
+  "W": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      -1.0805748172033898,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      -4.938676055991227,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      -9.614355968334204,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "b": [
+    0.0,
+    -6.165744440815233,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "v": [
+    -1.0,
+    -1.0,
+    1.0,
+    1.0,
+    1.0
+  ]
+}

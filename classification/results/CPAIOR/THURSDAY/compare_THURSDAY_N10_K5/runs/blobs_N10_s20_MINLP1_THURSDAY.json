@@ -1,0 +1,109 @@
+{
+  "formulation": "MINLP1",
+  "args": {
+    "K": 5,
+    "N": 10,
+    "data": "blobs",
+    "noise": 0.0,
+    "factor": 0.5,
+    "n_features": 2,
+    "cluster_std": 1.0,
+    "n_total": 1000,
+    "seed": 20,
+    "no_scale": false,
+    "check_conflicts": false,
+    "formulation": "MINLP1",
+    "margin": 1.0,
+    "exact": true,
+    "w_bound": 10.0,
+    "b_bound": 1.0,
+    "v_bound": 1.0,
+    "retries": 3,
+    "time_limit": 900.0,
+    "cpu_time": true,
+    "wall_limit": null,
+    "threads": 1,
+    "verbose": false,
+    "gurobi_log": null,
+    "out": "classification/results/CPAIOR/THURSDAY/compare_THURSDAY_N10_K5/runs/blobs_N10_s20_MINLP1_THURSDAY.json"
+  },
+  "D": 2,
+  "features": [
+    "x1",
+    "x2"
+  ],
+  "label": "class",
+  "n_total": 1000,
+  "n_oos": 990,
+  "train_idx": [
+    248,
+    277,
+    259,
+    121,
+    890,
+    409,
+    521,
+    241,
+    884,
+    458
+  ],
+  "attempts": [
+    {
+      "w_bound": 10.0,
+      "b_bound": 1.0,
+      "status": "TimeLimit",
+      "UB": 5.0,
+      "LB": 1.0000000000000004,
+      "nodes": 307256,
+      "runtime": 908.199000120163,
+      "subproblems": null
+    }
+  ],
+  "status": "TimeLimit",
+  "objective": 5.0,
+  "LB": 1.0000000000000004,
+  "nodes": 307256,
+  "runtime": 908.199000120163,
+  "cpu_seconds": 900.0625,
+  "wall_seconds": 908.2822999954224,
+  "wall_limit": null,
+  "wall_capped": false,
+  "full_acc": 0.998,
+  "oos_acc": 0.997979797979798,
+  "mse": 4.5803236309395e-30,
+  "acc": 1.0,
+  "spars": 5,
+  "act": 3,
+  "min_margin": 0.9999999999999971,
+  "gap": 80.0,
+  "W": [
+    [
+      0.0,
+      -5.691651611084392,
+      0.0,
+      -5.6916516110843975,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "b": [
+    1.0,
+    -1.0,
+    0.0,
+    1.0,
+    0.0
+  ],
+  "v": [
+    1.0,
+    1.0,
+    -1.0,
+    -1.0,
+    -1.0
+  ]
+}

@@ -1,0 +1,11 @@
+Set parameter Username
+Set parameter LicenseID to value 2887987
+Academic license - for non-commercial use only - expires 2027-11-24
+data=vertebral-column  N=10  D=5  K=5  class balance (+1)=1.00
+features: pelvic_incidence, pelvic_tilt, lumbar_lordosis_angle, pelvic_radius, degree_spondylolisthesis  |  label: class=Abnormal (larger value -> +1)
+MIP: MILP1  exact: f(x_n) = y_n  time limit=900 s CPU
+attempt 1: bounds w=10 b=1  status=Optimal  objective=1  LB=1.0  nodes=1  0.1 s
+CPU 0.1 s, wall 0.1 s
+status=Optimal  MSE=0.00e+00  train acc=1.000  spars=1  act=1  min margin=1.000  gap=0.0%
+whole-dataset acc=0.676 (309 points)  out-of-sample acc=0.666 (299 points)
+saved results to classification/results/CPAIOR/THURSDAY/compare_THURSDAY_N10_K5/runs/vertebral-column_N10_s23_MILP1_THURSDAY.json

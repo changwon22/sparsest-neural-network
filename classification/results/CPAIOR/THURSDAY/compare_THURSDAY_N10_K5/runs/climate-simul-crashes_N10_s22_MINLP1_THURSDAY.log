@@ -1,0 +1,11 @@
+Set parameter Username
+Set parameter LicenseID to value 2887987
+Academic license - for non-commercial use only - expires 2027-11-24
+data=climate-simul-crashes  N=10  D=18  K=5  class balance (+1)=1.00
+features: vconst_corr, vconst_2, vconst_3, vconst_4, vconst_5, vconst_7, ah_corr, ah_bolus, slm_corr, efficiency_factor, tidal_mix_max, vertical_decay_scale, convect_corr, bckgrnd_vdc1, bckgrnd_vdc_ban, bckgrnd_vdc_eq, bckgrnd_vdc_psim, Prandtl  |  label: outcome (larger value -> +1)
+MIP: MINLP1  exact: f(x_n) = y_n  time limit=900 s CPU
+attempt 1: bounds w=10 b=1  status=Optimal  objective=1  LB=1.0  nodes=1  1.4 s
+CPU 1.3 s, wall 1.4 s
+status=Optimal  MSE=0.00e+00  train acc=1.000  spars=1  act=1  min margin=1.000  gap=0.0%
+whole-dataset acc=0.915 (540 points)  out-of-sample acc=0.913 (530 points)
+saved results to classification/results/CPAIOR/THURSDAY/compare_THURSDAY_N10_K5/runs/climate-simul-crashes_N10_s22_MINLP1_THURSDAY.json

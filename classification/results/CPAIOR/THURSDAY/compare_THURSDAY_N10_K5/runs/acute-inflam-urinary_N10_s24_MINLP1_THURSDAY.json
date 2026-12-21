@@ -1,0 +1,141 @@
+{
+  "formulation": "MINLP1",
+  "args": {
+    "K": 5,
+    "N": 10,
+    "data": "acute-inflam-urinary",
+    "noise": 0.0,
+    "factor": 0.5,
+    "n_features": 2,
+    "cluster_std": 1.0,
+    "n_total": 1000,
+    "seed": 24,
+    "no_scale": false,
+    "check_conflicts": false,
+    "formulation": "MINLP1",
+    "margin": 1.0,
+    "exact": true,
+    "w_bound": 10.0,
+    "b_bound": 1.0,
+    "v_bound": 1.0,
+    "retries": 3,
+    "time_limit": 900.0,
+    "cpu_time": true,
+    "wall_limit": null,
+    "threads": 1,
+    "verbose": false,
+    "gurobi_log": null,
+    "out": "classification/results/CPAIOR/THURSDAY/compare_THURSDAY_N10_K5/runs/acute-inflam-urinary_N10_s24_MINLP1_THURSDAY.json"
+  },
+  "D": 6,
+  "features": [
+    "temperature",
+    "nausea=yes",
+    "lumbar-pain=yes",
+    "urine-pushing=yes",
+    "micturition-pains=yes",
+    "burning-urethra=yes"
+  ],
+  "label": "bladder-inflammation=yes",
+  "n_total": 120,
+  "n_oos": 110,
+  "train_idx": [
+    36,
+    59,
+    46,
+    48,
+    42,
+    84,
+    14,
+    90,
+    67,
+    66
+  ],
+  "attempts": [
+    {
+      "w_bound": 10.0,
+      "b_bound": 1.0,
+      "status": "TimeLimit",
+      "UB": 4.0,
+      "LB": 1.000000000000001,
+      "nodes": 326350,
+      "runtime": 928.808000087738,
+      "subproblems": null
+    }
+  ],
+  "status": "TimeLimit",
+  "objective": 4.0,
+  "LB": 1.000000000000001,
+  "nodes": 326350,
+  "runtime": 928.808000087738,
+  "cpu_seconds": 900.078125,
+  "wall_seconds": 928.9028677940369,
+  "wall_limit": null,
+  "wall_capped": false,
+  "full_acc": 0.9166666666666666,
+  "oos_acc": 0.9090909090909091,
+  "mse": 2.0951056151804255e-25,
+  "acc": 1.0,
+  "spars": 4,
+  "act": 3,
+  "min_margin": 0.9999999999993142,
+  "gap": 74.99999999999997,
+  "W": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      -0.9999999999993142,
+      0.0,
+      0.0,
+      1.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      -0.9999999999995537,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.9999999999995537,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "b": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "v": [
+    1.0,
+    -1.0,
+    -1.0,
+    1.0,
+    1.0
+  ]
+}

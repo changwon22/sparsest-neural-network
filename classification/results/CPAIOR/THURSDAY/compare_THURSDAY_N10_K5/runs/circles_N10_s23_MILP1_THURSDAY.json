@@ -1,0 +1,109 @@
+{
+  "formulation": "MILP1",
+  "args": {
+    "K": 5,
+    "N": 10,
+    "data": "circles",
+    "noise": 0.0,
+    "factor": 0.5,
+    "n_features": 2,
+    "cluster_std": 1.0,
+    "n_total": 1000,
+    "seed": 23,
+    "no_scale": false,
+    "check_conflicts": false,
+    "formulation": "MILP1",
+    "margin": 1.0,
+    "exact": true,
+    "w_bound": 10.0,
+    "b_bound": 1.0,
+    "v_bound": 1.0,
+    "retries": 3,
+    "time_limit": 900.0,
+    "cpu_time": true,
+    "wall_limit": null,
+    "threads": 1,
+    "verbose": false,
+    "gurobi_log": null,
+    "out": "classification/results/CPAIOR/THURSDAY/compare_THURSDAY_N10_K5/runs/circles_N10_s23_MILP1_THURSDAY.json"
+  },
+  "D": 2,
+  "features": [
+    "x1",
+    "x2"
+  ],
+  "label": "class",
+  "n_total": 1000,
+  "n_oos": 990,
+  "train_idx": [
+    120,
+    262,
+    419,
+    35,
+    128,
+    653,
+    688,
+    637,
+    113,
+    604
+  ],
+  "attempts": [
+    {
+      "w_bound": 10.0,
+      "b_bound": 1.0,
+      "status": "TimeLimit",
+      "UB": 11.0,
+      "LB": 9.0,
+      "nodes": 832456,
+      "runtime": 1365.5150001049042,
+      "subproblems": null
+    }
+  ],
+  "status": "TimeLimit",
+  "objective": 11.0,
+  "LB": 9.0,
+  "nodes": 832456,
+  "runtime": 1365.5150001049042,
+  "cpu_seconds": 900.171875,
+  "wall_seconds": 1365.8100712299347,
+  "wall_limit": null,
+  "wall_capped": false,
+  "full_acc": 1.0,
+  "oos_acc": 1.0,
+  "mse": 8.167511453738619e-14,
+  "acc": 1.0,
+  "spars": 11,
+  "act": 5,
+  "min_margin": 0.9999991067379884,
+  "gap": 18.181818181818183,
+  "W": [
+    [
+      -3.4858312709197685,
+      0.0,
+      1.5738279987348298,
+      0.0,
+      2.091200700171947
+    ],
+    [
+      -0.6056741628863174,
+      -0.9863652197484384,
+      3.1858030837529627,
+      0.0,
+      -3.2502690251892803
+    ]
+  ],
+  "b": [
+    -0.20644723854769903,
+    0.8453317584758525,
+    -1.0,
+    0.9699652512076852,
+    0.0
+  ],
+  "v": [
+    -1.0,
+    1.0,
+    -1.0,
+    1.0,
+    -1.0
+  ]
+}

@@ -1,0 +1,11 @@
+Set parameter Username
+Set parameter LicenseID to value 2887987
+Academic license - for non-commercial use only - expires 2027-11-24
+data=magic-gamma-telescope  N=10  D=10  K=5  class balance (+1)=0.80
+features: fLength, fWidth, fSize, fConc, fConc1, fAsym, fM3Long, fM3Trans, fAlpha, fDist  |  label: class=g (larger value -> +1)
+MIP: MILP1  exact: f(x_n) = y_n  time limit=900 s CPU
+attempt 1: bounds w=10 b=1  status=TimeLimit  objective=6  LB=4.0  nodes=820594  1302.1 s
+CPU 900.7 s, wall 1303.2 s
+status=TimeLimit  MSE=2.06e-26  train acc=1.000  spars=6  act=3  min margin=1.000  gap=33.3%
+whole-dataset acc=0.666 (19020 points)  out-of-sample acc=0.665 (19010 points)
+saved results to classification/results/CPAIOR/THURSDAY/compare_THURSDAY_N10_K5/runs/magic-gamma-telescope_N10_s21_MILP1_THURSDAY.json

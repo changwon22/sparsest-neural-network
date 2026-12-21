@@ -1,0 +1,55 @@
+data=circles  N=10  D=2  K=10  p=0.7  class balance (+1)=0.30
+features: x1, x2  |  label: class (larger value -> +1)
+snapshot: fixed (old v x old w)
+best iterate checked every 100 epochs; stop: epoch >= max(3 x e_best, e_best + 30000), CPU budget 300 s, at most 10000000 epochs
+Epoch 1:  MSE=9.73e-01  train acc=0.400  spars=30  act=10  lp=2.8870
+Epoch 1000:  MSE=4.71e-04  train acc=1.000  spars=14  act=6  lp=14.7440
+Epoch 2000:  MSE=4.17e-04  train acc=1.000  spars=12  act=5  lp=14.7149
+Epoch 3000:  MSE=3.55e-04  train acc=1.000  spars=12  act=5  lp=14.9236
+Epoch 4000:  MSE=3.34e-04  train acc=1.000  spars=12  act=5  lp=15.0039
+Epoch 5000:  MSE=3.34e-04  train acc=1.000  spars=12  act=5  lp=14.9718
+Epoch 6000:  MSE=3.34e-04  train acc=1.000  spars=12  act=5  lp=14.9059
+Epoch 7000:  MSE=3.34e-04  train acc=1.000  spars=12  act=5  lp=14.8289
+Epoch 8000:  MSE=3.35e-04  train acc=1.000  spars=12  act=5  lp=14.7416
+Epoch 9000:  MSE=3.35e-04  train acc=1.000  spars=12  act=5  lp=14.6429
+Epoch 10000:  MSE=3.38e-04  train acc=1.000  spars=12  act=5  lp=14.5302
+Epoch 11000:  MSE=3.34e-04  train acc=1.000  spars=12  act=5  lp=14.4038
+Epoch 12000:  MSE=3.55e-04  train acc=1.000  spars=12  act=5  lp=14.2449
+Epoch 13000:  MSE=3.34e-04  train acc=1.000  spars=12  act=5  lp=14.0573
+Epoch 14000:  MSE=3.34e-04  train acc=1.000  spars=11  act=5  lp=13.8228
+Epoch 15000:  MSE=3.34e-04  train acc=1.000  spars=11  act=5  lp=13.6742
+Epoch 16000:  MSE=3.34e-04  train acc=1.000  spars=10  act=5  lp=13.5824
+Epoch 17000:  MSE=3.34e-04  train acc=1.000  spars=10  act=5  lp=13.5670
+Epoch 18000:  MSE=3.34e-04  train acc=1.000  spars=10  act=5  lp=13.5522
+Epoch 19000:  MSE=3.34e-04  train acc=1.000  spars=10  act=5  lp=13.5354
+Epoch 20000:  MSE=3.34e-04  train acc=1.000  spars=10  act=5  lp=13.5196
+Epoch 21000:  MSE=3.47e-04  train acc=1.000  spars=10  act=5  lp=13.5008
+Epoch 22000:  MSE=3.34e-04  train acc=1.000  spars=10  act=5  lp=13.4860
+Epoch 23000:  MSE=3.35e-04  train acc=1.000  spars=10  act=5  lp=13.4669
+Epoch 24000:  MSE=4.28e-04  train acc=1.000  spars=10  act=5  lp=13.4542
+Epoch 25000:  MSE=3.34e-04  train acc=1.000  spars=10  act=5  lp=13.4294
+Epoch 26000:  MSE=3.34e-04  train acc=1.000  spars=10  act=5  lp=13.4099
+Epoch 27000:  MSE=3.34e-04  train acc=1.000  spars=10  act=5  lp=13.3878
+Epoch 28000:  MSE=3.34e-04  train acc=1.000  spars=10  act=5  lp=13.3661
+Epoch 29000:  MSE=3.58e-04  train acc=1.000  spars=10  act=5  lp=13.3423
+Epoch 30000:  MSE=3.51e-04  train acc=1.000  spars=10  act=5  lp=13.3204
+Epoch 31000:  MSE=3.34e-04  train acc=1.000  spars=10  act=5  lp=13.2931
+Epoch 32000:  MSE=3.34e-04  train acc=1.000  spars=10  act=5  lp=13.2657
+Epoch 33000:  MSE=3.34e-04  train acc=1.000  spars=10  act=5  lp=13.2367
+Epoch 34000:  MSE=3.38e-04  train acc=1.000  spars=10  act=5  lp=13.2039
+Epoch 35000:  MSE=3.34e-04  train acc=1.000  spars=10  act=5  lp=13.1724
+Epoch 36000:  MSE=3.34e-04  train acc=1.000  spars=10  act=5  lp=13.1358
+Epoch 37000:  MSE=3.36e-04  train acc=1.000  spars=10  act=5  lp=13.0946
+Epoch 38000:  MSE=3.34e-04  train acc=1.000  spars=10  act=5  lp=13.0526
+Epoch 39000:  MSE=3.38e-04  train acc=1.000  spars=10  act=5  lp=13.0015
+Epoch 40000:  MSE=3.37e-04  train acc=1.000  spars=10  act=5  lp=12.9486
+Epoch 41000:  MSE=3.34e-04  train acc=1.000  spars=10  act=5  lp=12.8964
+Epoch 42000:  MSE=3.39e-04  train acc=1.000  spars=10  act=5  lp=12.8419
+Epoch 43000:  MSE=3.34e-04  train acc=1.000  spars=10  act=5  lp=12.7872
+Epoch 44000:  MSE=3.40e-04  train acc=1.000  spars=10  act=5  lp=12.7284
+Epoch 45000:  MSE=3.34e-04  train acc=1.000  spars=10  act=5  lp=12.6624
+Epoch 45900:  MSE=3.34e-04  train acc=1.000  spars=10  act=5  lp=12.5986
+stopped at epoch 45900 (rule); CPU 67.0 s, wall 67.9 s
+last iterate: train acc=1.000 spars=10 whole-dataset acc=1.000 (1000 points)  out-of-sample acc=1.0 (990 points)
+best iterate (epoch 15300): train acc=1.000 spars=10 act=5 whole-dataset acc=1.000  out-of-sample acc=1.0
+saved metrics to src\results\compare_20261206_040848_K10\runs\circles_N10_s23_p0.7.json

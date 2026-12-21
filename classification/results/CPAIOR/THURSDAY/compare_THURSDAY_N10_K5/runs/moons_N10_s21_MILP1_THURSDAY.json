@@ -1,0 +1,109 @@
+{
+  "formulation": "MILP1",
+  "args": {
+    "K": 5,
+    "N": 10,
+    "data": "moons",
+    "noise": 0.0,
+    "factor": 0.5,
+    "n_features": 2,
+    "cluster_std": 1.0,
+    "n_total": 1000,
+    "seed": 21,
+    "no_scale": false,
+    "check_conflicts": false,
+    "formulation": "MILP1",
+    "margin": 1.0,
+    "exact": true,
+    "w_bound": 10.0,
+    "b_bound": 1.0,
+    "v_bound": 1.0,
+    "retries": 3,
+    "time_limit": 900.0,
+    "cpu_time": true,
+    "wall_limit": null,
+    "threads": 1,
+    "verbose": false,
+    "gurobi_log": null,
+    "out": "classification/results/CPAIOR/THURSDAY/compare_THURSDAY_N10_K5/runs/moons_N10_s21_MILP1_THURSDAY.json"
+  },
+  "D": 2,
+  "features": [
+    "x1",
+    "x2"
+  ],
+  "label": "class",
+  "n_total": 1000,
+  "n_oos": 990,
+  "train_idx": [
+    463,
+    88,
+    602,
+    630,
+    298,
+    706,
+    383,
+    774,
+    293,
+    343
+  ],
+  "attempts": [
+    {
+      "w_bound": 10.0,
+      "b_bound": 1.0,
+      "status": "Optimal",
+      "UB": 7.0,
+      "LB": 7.0,
+      "nodes": 592750,
+      "runtime": 1293.9360001087189,
+      "subproblems": null
+    }
+  ],
+  "status": "Optimal",
+  "objective": 7.0,
+  "LB": 7.0,
+  "nodes": 592750,
+  "runtime": 1293.9360001087189,
+  "cpu_seconds": 816.609375,
+  "wall_seconds": 1294.0621900558472,
+  "wall_limit": null,
+  "wall_capped": false,
+  "full_acc": 0.903,
+  "oos_acc": 0.902020202020202,
+  "mse": 1.67632942359465e-31,
+  "acc": 1.0,
+  "spars": 7,
+  "act": 4,
+  "min_margin": 0.9999999999999991,
+  "gap": 0.0,
+  "W": [
+    [
+      0.0,
+      -8.70289214332712,
+      -3.333355486392975,
+      0.0,
+      -7.588645585447665
+    ],
+    [
+      0.0,
+      7.971467753561964,
+      10.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "b": [
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    -0.5438680300975267
+  ],
+  "v": [
+    1.0,
+    1.0,
+    -1.0,
+    1.0,
+    -1.0
+  ]
+}

@@ -1,0 +1,11 @@
+Set parameter Username
+Set parameter LicenseID to value 2887987
+Academic license - for non-commercial use only - expires 2027-11-24
+data=planning-relax  N=10  D=12  K=5  class balance (+1)=0.20
+features: coef1, coef2, coef3, coef4, coef5, coef6, coef7, coef8, coef9, coef10, coef11, coef12  |  label: class=2 (larger value -> +1)
+MIP: MILP1  exact: f(x_n) = y_n  time limit=900 s CPU
+attempt 1: bounds w=10 b=1  status=TimeLimit  objective=4  LB=3.0  nodes=751942  1416.4 s
+CPU 900.3 s, wall 1416.9 s
+status=TimeLimit  MSE=1.22e-13  train acc=1.000  spars=5  act=3  min margin=1.000  gap=25.0%
+whole-dataset acc=0.698 (182 points)  out-of-sample acc=0.68 (172 points)
+saved results to classification/results/CPAIOR/THURSDAY/compare_THURSDAY_N10_K5/runs/planning-relax_N10_s22_MILP1_THURSDAY.json

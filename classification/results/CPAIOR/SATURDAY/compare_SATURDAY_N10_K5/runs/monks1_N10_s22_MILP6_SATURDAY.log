@@ -1,0 +1,11 @@
+Set parameter Username
+Set parameter LicenseID to value 2887987
+Academic license - for non-commercial use only - expires 2027-11-24
+data=monks1  N=10  D=15  K=5  class balance (+1)=0.70
+features: a1=1, a1=2, a1=3, a2=1, a2=2, a2=3, a3=1, a4=1, a4=2, a4=3, a5=1, a5=2, a5=3, a5=4, a6=1  |  label: class (larger value -> +1)
+MIP: MILP6  exact: f(x_n) = y_n  time limit=900 s CPU
+attempt 1: bounds w=10 b=100  status=Optimal  objective=4  LB=4.0  nodes=2017  2.6 s
+CPU 2.7 s, wall 2.7 s
+status=Optimal  MSE=0.00e+00  train acc=1.000  spars=4  act=2  min margin=1.000  gap=0.0%
+whole-dataset acc=0.491 (432 points)  out-of-sample acc=0.479 (422 points)
+saved results to classification/results/CPAIOR/SATURDAY/compare_SATURDAY_N10_K5/runs/monks1_N10_s22_MILP6_SATURDAY.json

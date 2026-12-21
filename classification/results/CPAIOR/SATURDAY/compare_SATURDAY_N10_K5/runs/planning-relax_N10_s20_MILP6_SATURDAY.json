@@ -1,0 +1,234 @@
+{
+  "formulation": "MILP6",
+  "args": {
+    "K": 5,
+    "N": 10,
+    "data": "planning-relax",
+    "noise": 0.0,
+    "factor": 0.5,
+    "n_features": 2,
+    "cluster_std": 1.0,
+    "n_total": 1000,
+    "seed": 20,
+    "no_scale": false,
+    "check_conflicts": false,
+    "formulation": "MILP6",
+    "margin": 1.0,
+    "exact": true,
+    "w_bound": 10.0,
+    "b_bound": 100.0,
+    "v_bound": 1.0,
+    "retries": 0,
+    "time_limit": 900.0,
+    "cpu_time": true,
+    "wall_limit": null,
+    "threads": 1,
+    "verbose": false,
+    "gurobi_log": null,
+    "out": "classification/results/CPAIOR/SATURDAY/compare_SATURDAY_N10_K5/runs/planning-relax_N10_s20_MILP6_SATURDAY.json"
+  },
+  "D": 12,
+  "features": [
+    "coef1",
+    "coef2",
+    "coef3",
+    "coef4",
+    "coef5",
+    "coef6",
+    "coef7",
+    "coef8",
+    "coef9",
+    "coef10",
+    "coef11",
+    "coef12"
+  ],
+  "label": "class=2",
+  "n_total": 182,
+  "n_oos": 172,
+  "train_idx": [
+    44,
+    48,
+    45,
+    21,
+    158,
+    74,
+    94,
+    43,
+    154,
+    81
+  ],
+  "attempts": [
+    {
+      "w_bound": 10.0,
+      "b_bound": 100.0,
+      "status": "TimeLimit",
+      "UB": 8.0,
+      "LB": 4.0,
+      "nodes": 756811,
+      "runtime": 910.1849999427795,
+      "subproblems": [
+        {
+          "k": 2,
+          "status": "TimeLimit",
+          "cpu_seconds": 500.171875,
+          "gurobi_seconds": 506.0789999961853,
+          "time_limit": 500.0,
+          "nodes": 362942,
+          "UB": 8.0,
+          "LB": 4.0,
+          "cutoff": null
+        },
+        {
+          "k": 3,
+          "status": "TimeLimit",
+          "cpu_seconds": 199.921875,
+          "gurobi_seconds": 201.90400004386902,
+          "time_limit": 199.9140625,
+          "nodes": 191711,
+          "UB": null,
+          "LB": 4.0,
+          "cutoff": 7.001
+        },
+        {
+          "k": 1,
+          "status": "TimeLimit",
+          "cpu_seconds": 99.96875,
+          "gurobi_seconds": 101.04999995231628,
+          "time_limit": 99.953125,
+          "nodes": 81363,
+          "UB": null,
+          "LB": 5.0,
+          "cutoff": 7.001
+        },
+        {
+          "k": 4,
+          "status": "TimeLimit",
+          "cpu_seconds": 100.0,
+          "gurobi_seconds": 101.15199995040894,
+          "time_limit": 99.9375,
+          "nodes": 120795,
+          "UB": null,
+          "LB": 4.0,
+          "cutoff": 7.001
+        }
+      ]
+    }
+  ],
+  "status": "TimeLimit",
+  "objective": 8.0,
+  "LB": 4.0,
+  "nodes": 756811,
+  "runtime": 910.1849999427795,
+  "cpu_seconds": 900.0625,
+  "wall_seconds": 910.5295491218567,
+  "wall_limit": null,
+  "wall_capped": false,
+  "full_acc": 0.6153846153846154,
+  "oos_acc": 0.5930232558139535,
+  "mse": 4.646883769817523e-31,
+  "acc": 1.0,
+  "spars": 8,
+  "act": 3,
+  "min_margin": 0.9999999999999982,
+  "gap": 50.0,
+  "W": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -2.050062845865549
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -1.7084532326601711
+    ],
+    [
+      0.0,
+      -9.031636151869957,
+      0.0,
+      0.0,
+      0.6627581928384375
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      6.753052052991361
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      -9.581340969816786,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      -6.670377891107999,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "b": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "v": [
+    -1.0,
+    -1.0,
+    1.0,
+    1.0,
+    1.0
+  ]
+}

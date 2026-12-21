@@ -1,0 +1,11 @@
+Set parameter Username
+Set parameter LicenseID to value 2887987
+Academic license - for non-commercial use only - expires 2027-11-24
+data=acute-inflam-nephritis  N=10  D=6  K=10  class balance (+1)=0.40
+features: temperature, nausea=yes, lumbar-pain=yes, urine-pushing=yes, micturition-pains=yes, burning-urethra=yes  |  label: nephritis=yes (larger value -> +1)
+MIP: MILP6  exact: f(x_n) = y_n  time limit=900 s CPU
+attempt 1: bounds w=10 b=100  status=Optimal  objective=3  LB=3.0  nodes=9  0.2 s
+CPU 0.4 s, wall 0.4 s
+status=Optimal  MSE=0.00e+00  train acc=1.000  spars=3  act=2  min margin=1.000  gap=0.0%
+whole-dataset acc=0.917 (120 points)  out-of-sample acc=0.909 (110 points)
+saved results to classification/results/CPAIOR/SATURDAY/compare_SATURDAY_N10_K10/runs/acute-inflam-nephritis_N10_s23_MILP6_SATURDAY.json

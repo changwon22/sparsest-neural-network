@@ -1,0 +1,162 @@
+{
+  "formulation": "MILP6",
+  "args": {
+    "K": 5,
+    "N": 10,
+    "data": "blood-transfusion-center",
+    "noise": 0.0,
+    "factor": 0.5,
+    "n_features": 2,
+    "cluster_std": 1.0,
+    "n_total": 1000,
+    "seed": 24,
+    "no_scale": false,
+    "check_conflicts": false,
+    "formulation": "MILP6",
+    "margin": 1.0,
+    "exact": true,
+    "w_bound": 10.0,
+    "b_bound": 100.0,
+    "v_bound": 1.0,
+    "retries": 0,
+    "time_limit": 900.0,
+    "cpu_time": true,
+    "wall_limit": null,
+    "threads": 1,
+    "verbose": false,
+    "gurobi_log": null,
+    "out": "classification/results/CPAIOR/SATURDAY/compare_SATURDAY_N10_K5/runs/blood-transfusion-center_N10_s24_MILP6_SATURDAY.json"
+  },
+  "D": 3,
+  "features": [
+    "Recency",
+    "Frequency",
+    "Time"
+  ],
+  "label": "Donated_Blood",
+  "n_total": 748,
+  "n_oos": 738,
+  "train_idx": [
+    244,
+    377,
+    300,
+    304,
+    282,
+    556,
+    94,
+    582,
+    422,
+    427
+  ],
+  "attempts": [
+    {
+      "w_bound": 10.0,
+      "b_bound": 100.0,
+      "status": "Optimal",
+      "UB": 1.0,
+      "LB": 1.0,
+      "nodes": 1,
+      "runtime": 0.031000137329101562,
+      "subproblems": [
+        {
+          "k": 2,
+          "status": "Optimal",
+          "cpu_seconds": 0.03125,
+          "gurobi_seconds": 0.01699995994567871,
+          "time_limit": 500.0,
+          "nodes": 1,
+          "UB": 1.0,
+          "LB": 1.0,
+          "cutoff": null
+        },
+        {
+          "k": 3,
+          "status": "Infeasible",
+          "cpu_seconds": 0.015625,
+          "gurobi_seconds": 0.004000186920166016,
+          "time_limit": 449.984375,
+          "nodes": 0,
+          "UB": null,
+          "LB": null,
+          "cutoff": 0.0010000000000000009
+        },
+        {
+          "k": 1,
+          "status": "Cutoff",
+          "cpu_seconds": 0.03125,
+          "gurobi_seconds": 0.007999897003173828,
+          "time_limit": 449.9765625,
+          "nodes": 0,
+          "UB": null,
+          "LB": 0.001000000100100001,
+          "cutoff": 0.0010000000000000009
+        },
+        {
+          "k": 4,
+          "status": "Infeasible",
+          "cpu_seconds": 0.03125,
+          "gurobi_seconds": 0.002000093460083008,
+          "time_limit": 899.921875,
+          "nodes": 0,
+          "UB": null,
+          "LB": null,
+          "cutoff": 0.0010000000000000009
+        }
+      ]
+    }
+  ],
+  "status": "Optimal",
+  "objective": 1.0,
+  "LB": 1.0,
+  "nodes": 1,
+  "runtime": 0.031000137329101562,
+  "cpu_seconds": 0.109375,
+  "wall_seconds": 0.10468149185180664,
+  "wall_limit": null,
+  "wall_capped": false,
+  "full_acc": 0.7620320855614974,
+  "oos_acc": 0.7588075880758808,
+  "mse": 0.0,
+  "acc": 1.0,
+  "spars": 1,
+  "act": 1,
+  "min_margin": 1.0,
+  "gap": 0.0,
+  "W": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "b": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "v": [
+    -1.0,
+    -1.0,
+    1.0,
+    1.0,
+    1.0
+  ]
+}

@@ -1,0 +1,41 @@
+data=magic-gamma-telescope  N=10  D=10  K=10  p=0.4  class balance (+1)=0.80
+features: fLength, fWidth, fSize, fConc, fConc1, fAsym, fM3Long, fM3Trans, fAlpha, fDist  |  label: class=g (larger value -> +1)
+snapshot: fixed (old v x old w)
+best iterate checked every 100 epochs; stop: epoch >= max(3 x e_best, e_best + 30000), CPU budget 300 s, at most 10000000 epochs
+Epoch 1:  MSE=1.02e+00  train acc=0.300  spars=110  act=10  lp=21.1277
+Epoch 1000:  MSE=6.93e-02  train acc=1.000  spars=15  act=6  lp=26.4070
+Epoch 2000:  MSE=9.93e-03  train acc=1.000  spars=14  act=6  lp=31.2970
+Epoch 3000:  MSE=9.80e-03  train acc=1.000  spars=14  act=6  lp=30.9479
+Epoch 4000:  MSE=9.73e-03  train acc=1.000  spars=14  act=6  lp=30.3055
+Epoch 5000:  MSE=9.66e-03  train acc=1.000  spars=14  act=6  lp=29.3219
+Epoch 6000:  MSE=9.60e-03  train acc=1.000  spars=14  act=6  lp=28.2201
+Epoch 7000:  MSE=9.57e-03  train acc=1.000  spars=14  act=6  lp=27.3833
+Epoch 8000:  MSE=9.58e-03  train acc=1.000  spars=14  act=6  lp=26.7331
+Epoch 9000:  MSE=9.56e-03  train acc=1.000  spars=14  act=6  lp=26.2312
+Epoch 10000:  MSE=9.57e-03  train acc=1.000  spars=14  act=6  lp=25.9121
+Epoch 11000:  MSE=9.59e-03  train acc=1.000  spars=14  act=6  lp=25.6262
+Epoch 12000:  MSE=9.58e-03  train acc=1.000  spars=14  act=6  lp=25.4209
+Epoch 13000:  MSE=9.58e-03  train acc=1.000  spars=14  act=6  lp=25.2379
+Epoch 14000:  MSE=9.58e-03  train acc=1.000  spars=14  act=6  lp=25.0989
+Epoch 15000:  MSE=9.56e-03  train acc=1.000  spars=14  act=6  lp=25.0112
+Epoch 16000:  MSE=9.57e-03  train acc=1.000  spars=14  act=6  lp=24.9271
+Epoch 17000:  MSE=9.56e-03  train acc=1.000  spars=14  act=6  lp=24.8577
+Epoch 18000:  MSE=9.57e-03  train acc=1.000  spars=14  act=6  lp=24.7907
+Epoch 19000:  MSE=9.57e-03  train acc=1.000  spars=14  act=6  lp=24.7474
+Epoch 20000:  MSE=9.58e-03  train acc=1.000  spars=14  act=6  lp=24.7349
+Epoch 21000:  MSE=9.56e-03  train acc=1.000  spars=14  act=6  lp=24.6467
+Epoch 22000:  MSE=9.60e-03  train acc=1.000  spars=14  act=6  lp=24.6176
+Epoch 23000:  MSE=9.57e-03  train acc=1.000  spars=14  act=6  lp=24.6022
+Epoch 24000:  MSE=9.59e-03  train acc=1.000  spars=14  act=6  lp=24.5756
+Epoch 25000:  MSE=9.58e-03  train acc=1.000  spars=14  act=6  lp=24.5280
+Epoch 26000:  MSE=9.58e-03  train acc=1.000  spars=14  act=6  lp=24.5074
+Epoch 27000:  MSE=9.57e-03  train acc=1.000  spars=14  act=6  lp=24.4845
+Epoch 28000:  MSE=9.57e-03  train acc=1.000  spars=14  act=6  lp=24.4192
+Epoch 29000:  MSE=9.57e-03  train acc=1.000  spars=14  act=6  lp=24.4074
+Epoch 30000:  MSE=9.57e-03  train acc=1.000  spars=14  act=6  lp=24.3832
+Epoch 31000:  MSE=9.58e-03  train acc=1.000  spars=14  act=6  lp=24.3234
+Epoch 31300:  MSE=9.57e-03  train acc=1.000  spars=14  act=6  lp=24.3148
+stopped at epoch 31300 (rule); CPU 42.8 s, wall 43.2 s
+last iterate: train acc=1.000 spars=14 whole-dataset acc=0.660 (19020 points)  out-of-sample acc=0.66 (19010 points)
+best iterate (epoch 1300): train acc=1.000 spars=14 act=6 whole-dataset acc=0.663  out-of-sample acc=0.663
+saved metrics to src\results\compare_20261206_040848_K10\runs\magic-gamma-telescope_N10_s23_p0.4.json

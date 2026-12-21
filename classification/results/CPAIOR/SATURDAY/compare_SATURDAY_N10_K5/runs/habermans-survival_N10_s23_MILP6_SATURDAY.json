@@ -1,0 +1,117 @@
+{
+  "formulation": "MILP6",
+  "args": {
+    "K": 5,
+    "N": 10,
+    "data": "habermans-survival",
+    "noise": 0.0,
+    "factor": 0.5,
+    "n_features": 2,
+    "cluster_std": 1.0,
+    "n_total": 1000,
+    "seed": 23,
+    "no_scale": false,
+    "check_conflicts": false,
+    "formulation": "MILP6",
+    "margin": 1.0,
+    "exact": true,
+    "w_bound": 10.0,
+    "b_bound": 100.0,
+    "v_bound": 1.0,
+    "retries": 0,
+    "time_limit": 900.0,
+    "cpu_time": true,
+    "wall_limit": null,
+    "threads": 1,
+    "verbose": false,
+    "gurobi_log": null,
+    "out": "classification/results/CPAIOR/SATURDAY/compare_SATURDAY_N10_K5/runs/habermans-survival_N10_s23_MILP6_SATURDAY.json"
+  },
+  "D": 3,
+  "features": [
+    "age",
+    "operation_year",
+    "positive_auxillary_nodes"
+  ],
+  "label": "survival_status=died_within_5_years",
+  "n_total": 306,
+  "n_oos": 296,
+  "train_idx": [
+    36,
+    79,
+    126,
+    10,
+    38,
+    199,
+    206,
+    192,
+    34,
+    183
+  ],
+  "attempts": [
+    {
+      "w_bound": 10.0,
+      "b_bound": 100.0,
+      "status": "NoSolution",
+      "UB": Infinity,
+      "LB": null,
+      "nodes": 18633,
+      "runtime": 20.351999759674072,
+      "subproblems": [
+        {
+          "k": 2,
+          "status": "Infeasible",
+          "cpu_seconds": 17.453125,
+          "gurobi_seconds": 17.512999773025513,
+          "time_limit": 500.0,
+          "nodes": 15907,
+          "UB": null,
+          "LB": null,
+          "cutoff": null
+        },
+        {
+          "k": 3,
+          "status": "Infeasible",
+          "cpu_seconds": 1.125,
+          "gurobi_seconds": 1.1150000095367432,
+          "time_limit": 441.2734375,
+          "nodes": 902,
+          "UB": null,
+          "LB": null,
+          "cutoff": null
+        },
+        {
+          "k": 1,
+          "status": "Infeasible",
+          "cpu_seconds": 0.1875,
+          "gurobi_seconds": 0.19099998474121094,
+          "time_limit": 440.7109375,
+          "nodes": 71,
+          "UB": null,
+          "LB": null,
+          "cutoff": null
+        },
+        {
+          "k": 4,
+          "status": "Infeasible",
+          "cpu_seconds": 1.515625,
+          "gurobi_seconds": 1.5329999923706055,
+          "time_limit": 881.234375,
+          "nodes": 1753,
+          "UB": null,
+          "LB": null,
+          "cutoff": null
+        }
+      ]
+    }
+  ],
+  "status": "NoSolution",
+  "objective": Infinity,
+  "LB": null,
+  "nodes": 18633,
+  "runtime": 20.351999759674072,
+  "cpu_seconds": 20.28125,
+  "wall_seconds": 20.40589714050293,
+  "wall_limit": null,
+  "wall_capped": false
+}

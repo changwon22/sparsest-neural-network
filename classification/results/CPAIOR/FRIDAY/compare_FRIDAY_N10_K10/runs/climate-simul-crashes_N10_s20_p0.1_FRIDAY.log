@@ -1,0 +1,65 @@
+data=climate-simul-crashes  N=10  D=18  K=10  p=0.1  class balance (+1)=0.90
+features: vconst_corr, vconst_2, vconst_3, vconst_4, vconst_5, vconst_7, ah_corr, ah_bolus, slm_corr, efficiency_factor, tidal_mix_max, vertical_decay_scale, convect_corr, bckgrnd_vdc1, bckgrnd_vdc_ban, bckgrnd_vdc_eq, bckgrnd_vdc_psim, Prandtl  |  label: outcome (larger value -> +1)
+snapshot: fixed (old v x old w)
+best iterate checked every 100 epochs; stop: epoch >= max(3 x e_best, e_best + 30000), CPU budget 300 s, at most 10000000 epochs
+Epoch 1:  MSE=6.45e-01  train acc=0.900  spars=190  act=10  lp=128.2058
+Epoch 1000:  MSE=1.44e-08  train acc=1.000  spars=66  act=8  lp=53.2715
+Epoch 2000:  MSE=2.24e-08  train acc=1.000  spars=59  act=7  lp=47.2766
+Epoch 3000:  MSE=1.53e-09  train acc=1.000  spars=44  act=7  lp=36.1639
+Epoch 4000:  MSE=7.34e-08  train acc=1.000  spars=39  act=7  lp=32.0395
+Epoch 5000:  MSE=9.43e-09  train acc=1.000  spars=33  act=7  lp=27.6983
+Epoch 6000:  MSE=8.58e-10  train acc=1.000  spars=32  act=6  lp=26.8403
+Epoch 7000:  MSE=3.66e-09  train acc=1.000  spars=31  act=6  lp=25.7605
+Epoch 8000:  MSE=1.85e-05  train acc=1.000  spars=28  act=6  lp=23.6191
+Epoch 9000:  MSE=2.21e-07  train acc=1.000  spars=25  act=6  lp=21.2309
+Epoch 10000:  MSE=3.90e-07  train acc=1.000  spars=21  act=5  lp=18.2211
+Epoch 11000:  MSE=1.33e-08  train acc=1.000  spars=20  act=5  lp=17.4711
+Epoch 12000:  MSE=5.57e-08  train acc=1.000  spars=20  act=5  lp=17.3952
+Epoch 13000:  MSE=2.20e-06  train acc=1.000  spars=19  act=5  lp=16.6201
+Epoch 14000:  MSE=2.90e-07  train acc=1.000  spars=19  act=5  lp=16.5176
+Epoch 15000:  MSE=5.91e-07  train acc=1.000  spars=17  act=5  lp=15.0813
+Epoch 16000:  MSE=8.75e-07  train acc=1.000  spars=17  act=5  lp=15.0418
+Epoch 17000:  MSE=2.63e-10  train acc=1.000  spars=17  act=5  lp=14.9660
+Epoch 18000:  MSE=1.20e-09  train acc=1.000  spars=16  act=5  lp=14.1801
+Epoch 19000:  MSE=6.70e-12  train acc=1.000  spars=15  act=5  lp=13.4721
+Epoch 20000:  MSE=1.04e-08  train acc=1.000  spars=15  act=5  lp=13.4692
+Epoch 21000:  MSE=5.83e-12  train acc=1.000  spars=15  act=5  lp=13.4917
+Epoch 22000:  MSE=1.65e-07  train acc=1.000  spars=15  act=5  lp=13.4862
+Epoch 23000:  MSE=2.41e-07  train acc=1.000  spars=15  act=5  lp=13.4803
+Epoch 24000:  MSE=1.25e-09  train acc=1.000  spars=15  act=5  lp=13.4937
+Epoch 25000:  MSE=1.77e-10  train acc=1.000  spars=15  act=5  lp=13.5023
+Epoch 26000:  MSE=2.09e-09  train acc=1.000  spars=15  act=5  lp=13.4949
+Epoch 27000:  MSE=4.40e-08  train acc=1.000  spars=15  act=5  lp=13.4870
+Epoch 28000:  MSE=2.89e-09  train acc=1.000  spars=15  act=5  lp=13.5058
+Epoch 29000:  MSE=6.88e-12  train acc=1.000  spars=15  act=5  lp=13.4956
+Epoch 30000:  MSE=1.37e-08  train acc=1.000  spars=15  act=5  lp=13.5130
+Epoch 31000:  MSE=1.96e-10  train acc=1.000  spars=15  act=5  lp=13.5089
+Epoch 32000:  MSE=1.56e-05  train acc=1.000  spars=15  act=5  lp=13.5092
+Epoch 33000:  MSE=2.55e-08  train acc=1.000  spars=15  act=5  lp=13.4976
+Epoch 34000:  MSE=2.39e-12  train acc=1.000  spars=15  act=5  lp=13.5143
+Epoch 35000:  MSE=6.62e-06  train acc=1.000  spars=15  act=5  lp=13.5089
+Epoch 36000:  MSE=9.28e-08  train acc=1.000  spars=15  act=5  lp=13.5079
+Epoch 37000:  MSE=3.79e-12  train acc=1.000  spars=15  act=5  lp=13.5169
+Epoch 38000:  MSE=1.38e-07  train acc=1.000  spars=15  act=5  lp=13.5074
+Epoch 39000:  MSE=9.04e-12  train acc=1.000  spars=15  act=5  lp=13.4954
+Epoch 40000:  MSE=1.26e-07  train acc=1.000  spars=15  act=5  lp=13.5124
+Epoch 41000:  MSE=2.09e-07  train acc=1.000  spars=15  act=5  lp=13.5040
+Epoch 42000:  MSE=1.43e-07  train acc=1.000  spars=15  act=5  lp=13.5047
+Epoch 43000:  MSE=7.96e-08  train acc=1.000  spars=15  act=5  lp=13.5106
+Epoch 44000:  MSE=2.38e-10  train acc=1.000  spars=15  act=5  lp=13.5044
+Epoch 45000:  MSE=1.85e-08  train acc=1.000  spars=15  act=5  lp=13.4993
+Epoch 46000:  MSE=1.02e-08  train acc=1.000  spars=15  act=5  lp=13.5148
+Epoch 47000:  MSE=9.86e-07  train acc=1.000  spars=15  act=5  lp=13.5064
+Epoch 48000:  MSE=7.14e-08  train acc=1.000  spars=15  act=5  lp=13.4989
+Epoch 49000:  MSE=2.76e-12  train acc=1.000  spars=15  act=5  lp=13.5226
+Epoch 50000:  MSE=2.70e-09  train acc=1.000  spars=15  act=5  lp=13.5139
+Epoch 51000:  MSE=5.81e-06  train acc=1.000  spars=15  act=5  lp=13.5057
+Epoch 52000:  MSE=2.20e-08  train acc=1.000  spars=15  act=5  lp=13.5334
+Epoch 53000:  MSE=4.35e-06  train acc=1.000  spars=15  act=5  lp=13.5266
+Epoch 54000:  MSE=4.98e-08  train acc=1.000  spars=15  act=5  lp=13.5171
+Epoch 55000:  MSE=1.34e-07  train acc=1.000  spars=15  act=5  lp=13.5067
+Epoch 55200:  MSE=5.13e-07  train acc=1.000  spars=15  act=5  lp=13.5041
+stopped at epoch 55200 (rule); CPU 86.0 s, wall 135.8 s
+last iterate: train acc=1.000 spars=15 whole-dataset acc=0.839 (540 points)  out-of-sample acc=0.836 (530 points)
+best iterate (epoch 18400): train acc=1.000 spars=15 act=5 whole-dataset acc=0.835  out-of-sample acc=0.832
+saved metrics to src\results\compare_20261206_040848_K10\runs\climate-simul-crashes_N10_s20_p0.1.json

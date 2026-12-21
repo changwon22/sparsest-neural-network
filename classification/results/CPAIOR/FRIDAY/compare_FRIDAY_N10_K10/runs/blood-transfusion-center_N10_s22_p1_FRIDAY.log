@@ -1,0 +1,54 @@
+data=blood-transfusion-center  N=10  D=3  K=10  p=1.0  class balance (+1)=0.10
+features: Recency, Frequency, Time  |  label: Donated_Blood (larger value -> +1)
+snapshot: fixed (old v x old w)
+best iterate checked every 100 epochs; stop: epoch >= max(3 x e_best, e_best + 30000), CPU budget 300 s, at most 10000000 epochs
+Epoch 1:  MSE=1.00e+00  train acc=0.600  spars=40  act=10  lp=1.6178
+Epoch 1000:  MSE=1.32e-01  train acc=0.900  spars=17  act=6  lp=7.5240
+Epoch 2000:  MSE=1.25e-01  train acc=0.900  spars=13  act=4  lp=8.4628
+Epoch 3000:  MSE=1.03e-01  train acc=0.900  spars=12  act=3  lp=16.7933
+Epoch 4000:  MSE=1.00e-01  train acc=0.900  spars=12  act=3  lp=21.0957
+Epoch 5000:  MSE=1.00e-01  train acc=0.900  spars=12  act=3  lp=21.5539
+Epoch 6000:  MSE=1.00e-01  train acc=0.900  spars=12  act=3  lp=21.8401
+Epoch 7000:  MSE=1.00e-01  train acc=0.900  spars=12  act=3  lp=21.2215
+Epoch 8000:  MSE=1.00e-01  train acc=0.900  spars=12  act=3  lp=22.1196
+Epoch 9000:  MSE=1.00e-01  train acc=0.900  spars=12  act=3  lp=21.1016
+Epoch 10000:  MSE=1.00e-01  train acc=0.900  spars=12  act=3  lp=21.0739
+Epoch 11000:  MSE=1.00e-01  train acc=0.900  spars=12  act=3  lp=20.1326
+Epoch 12000:  MSE=1.00e-01  train acc=0.900  spars=12  act=3  lp=20.9053
+Epoch 13000:  MSE=1.00e-01  train acc=0.900  spars=12  act=3  lp=20.4324
+Epoch 14000:  MSE=1.00e-01  train acc=0.900  spars=12  act=3  lp=20.7993
+Epoch 15000:  MSE=1.00e-01  train acc=0.900  spars=12  act=3  lp=20.1553
+Epoch 16000:  MSE=1.00e-01  train acc=0.900  spars=12  act=3  lp=20.4051
+Epoch 17000:  MSE=1.00e-01  train acc=0.900  spars=12  act=3  lp=19.7793
+Epoch 18000:  MSE=1.00e-01  train acc=0.900  spars=12  act=3  lp=20.2840
+Epoch 19000:  MSE=1.02e-01  train acc=0.900  spars=12  act=3  lp=20.3033
+Epoch 20000:  MSE=1.00e-01  train acc=0.900  spars=12  act=3  lp=20.9306
+Epoch 21000:  MSE=1.00e-01  train acc=0.900  spars=12  act=3  lp=20.3421
+Epoch 22000:  MSE=1.00e-01  train acc=0.900  spars=12  act=3  lp=20.9527
+Epoch 23000:  MSE=1.00e-01  train acc=0.900  spars=12  act=3  lp=20.0612
+Epoch 24000:  MSE=1.02e-01  train acc=0.900  spars=12  act=3  lp=20.8530
+Epoch 25000:  MSE=1.01e-01  train acc=0.900  spars=12  act=3  lp=21.1947
+Epoch 26000:  MSE=1.00e-01  train acc=0.900  spars=12  act=3  lp=20.5122
+Epoch 27000:  MSE=1.00e-01  train acc=0.900  spars=12  act=3  lp=19.6358
+Epoch 28000:  MSE=1.01e-01  train acc=0.900  spars=12  act=3  lp=21.0353
+Epoch 29000:  MSE=1.00e-01  train acc=0.900  spars=12  act=3  lp=19.9385
+Epoch 30000:  MSE=1.00e-01  train acc=0.900  spars=12  act=3  lp=20.3591
+Epoch 31000:  MSE=1.00e-01  train acc=0.900  spars=12  act=3  lp=22.1674
+Epoch 32000:  MSE=1.00e-01  train acc=0.900  spars=12  act=3  lp=21.2988
+Epoch 33000:  MSE=1.00e-01  train acc=0.900  spars=12  act=3  lp=20.8144
+Epoch 34000:  MSE=1.00e-01  train acc=0.900  spars=12  act=3  lp=20.1891
+Epoch 35000:  MSE=1.00e-01  train acc=0.900  spars=12  act=3  lp=20.3762
+Epoch 36000:  MSE=1.01e-01  train acc=0.900  spars=12  act=3  lp=20.8738
+Epoch 37000:  MSE=1.00e-01  train acc=0.900  spars=12  act=3  lp=20.0774
+Epoch 38000:  MSE=1.00e-01  train acc=0.900  spars=12  act=3  lp=19.5107
+Epoch 39000:  MSE=1.00e-01  train acc=0.900  spars=12  act=3  lp=21.2288
+Epoch 40000:  MSE=1.00e-01  train acc=0.900  spars=12  act=3  lp=20.7472
+Epoch 41000:  MSE=1.00e-01  train acc=0.900  spars=12  act=3  lp=19.8246
+Epoch 42000:  MSE=1.00e-01  train acc=0.900  spars=12  act=3  lp=21.5921
+Epoch 43000:  MSE=1.00e-01  train acc=0.900  spars=12  act=3  lp=21.1847
+Epoch 44000:  MSE=1.00e-01  train acc=0.900  spars=12  act=3  lp=20.3534
+Epoch 44500:  MSE=1.01e-01  train acc=0.900  spars=12  act=3  lp=20.5623
+stopped at epoch 44500 (rule); CPU 60.8 s, wall 87.8 s
+last iterate: train acc=0.900 spars=12 whole-dataset acc=0.759 (748 points)  out-of-sample acc=0.757 (738 points)
+best iterate (epoch 14500): train acc=0.900 spars=11 act=3 whole-dataset acc=0.762  out-of-sample acc=0.76
+saved metrics to src\results\compare_20261206_040848_K10\runs\blood-transfusion-center_N10_s22_p1.json

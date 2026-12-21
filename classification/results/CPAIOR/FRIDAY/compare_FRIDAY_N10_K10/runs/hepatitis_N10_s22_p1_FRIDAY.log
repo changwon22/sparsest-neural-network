@@ -1,0 +1,69 @@
+data=hepatitis  N=10  D=4  K=10  p=1.0  class balance (+1)=0.20
+features: Age, Sex=female, Antivirals=yes, Histology=yes  |  label: Class=die (larger value -> +1)
+snapshot: fixed (old v x old w)
+best iterate checked every 100 epochs; stop: epoch >= max(3 x e_best, e_best + 30000), CPU budget 300 s, at most 10000000 epochs
+Epoch 1:  MSE=7.15e-01  train acc=0.800  spars=50  act=10  lp=1.9475
+Epoch 1000:  MSE=1.55e-01  train acc=1.000  spars=37  act=8  lp=40.8596
+Epoch 2000:  MSE=1.53e-01  train acc=1.000  spars=33  act=7  lp=41.8773
+Epoch 3000:  MSE=1.53e-01  train acc=1.000  spars=35  act=7  lp=43.1811
+Epoch 4000:  MSE=1.52e-01  train acc=1.000  spars=35  act=7  lp=44.3694
+Epoch 5000:  MSE=1.55e-01  train acc=1.000  spars=35  act=7  lp=43.9294
+Epoch 6000:  MSE=1.52e-01  train acc=1.000  spars=31  act=7  lp=42.5532
+Epoch 7000:  MSE=1.52e-01  train acc=1.000  spars=30  act=7  lp=41.1248
+Epoch 8000:  MSE=1.52e-01  train acc=1.000  spars=33  act=7  lp=40.0844
+Epoch 9000:  MSE=1.52e-01  train acc=1.000  spars=32  act=7  lp=43.9203
+Epoch 10000:  MSE=1.52e-01  train acc=1.000  spars=29  act=7  lp=42.6211
+Epoch 11000:  MSE=1.52e-01  train acc=1.000  spars=29  act=7  lp=41.0197
+Epoch 12000:  MSE=1.52e-01  train acc=1.000  spars=28  act=7  lp=39.8201
+Epoch 13000:  MSE=1.52e-01  train acc=1.000  spars=31  act=7  lp=42.5371
+Epoch 14000:  MSE=1.52e-01  train acc=1.000  spars=31  act=7  lp=41.5432
+Epoch 15000:  MSE=1.52e-01  train acc=1.000  spars=29  act=6  lp=40.4052
+Epoch 16000:  MSE=1.52e-01  train acc=1.000  spars=29  act=6  lp=39.5728
+Epoch 17000:  MSE=1.52e-01  train acc=1.000  spars=30  act=6  lp=41.7521
+Epoch 18000:  MSE=1.52e-01  train acc=1.000  spars=30  act=6  lp=40.4809
+Epoch 19000:  MSE=1.52e-01  train acc=1.000  spars=30  act=6  lp=39.8290
+Epoch 20000:  MSE=1.52e-01  train acc=1.000  spars=30  act=6  lp=39.3207
+Epoch 21000:  MSE=1.52e-01  train acc=1.000  spars=30  act=6  lp=40.1251
+Epoch 22000:  MSE=1.52e-01  train acc=1.000  spars=28  act=6  lp=39.2639
+Epoch 23000:  MSE=1.52e-01  train acc=1.000  spars=29  act=6  lp=40.9559
+Epoch 24000:  MSE=1.52e-01  train acc=1.000  spars=29  act=6  lp=39.7807
+Epoch 25000:  MSE=1.52e-01  train acc=1.000  spars=28  act=6  lp=39.0308
+Epoch 26000:  MSE=1.52e-01  train acc=1.000  spars=30  act=6  lp=39.7305
+Epoch 27000:  MSE=1.53e-01  train acc=1.000  spars=30  act=6  lp=39.0246
+Epoch 28000:  MSE=1.53e-01  train acc=1.000  spars=30  act=6  lp=41.9130
+Epoch 29000:  MSE=1.52e-01  train acc=1.000  spars=30  act=6  lp=40.4691
+Epoch 30000:  MSE=1.52e-01  train acc=1.000  spars=30  act=6  lp=39.7468
+Epoch 31000:  MSE=1.56e-01  train acc=1.000  spars=30  act=6  lp=41.0237
+Epoch 32000:  MSE=1.52e-01  train acc=1.000  spars=30  act=6  lp=39.0342
+Epoch 33000:  MSE=1.52e-01  train acc=1.000  spars=30  act=6  lp=38.5106
+Epoch 34000:  MSE=1.52e-01  train acc=1.000  spars=30  act=6  lp=40.7461
+Epoch 35000:  MSE=1.52e-01  train acc=1.000  spars=29  act=6  lp=39.9689
+Epoch 36000:  MSE=1.53e-01  train acc=1.000  spars=30  act=6  lp=39.4087
+Epoch 37000:  MSE=1.52e-01  train acc=1.000  spars=30  act=6  lp=41.2664
+Epoch 38000:  MSE=1.52e-01  train acc=1.000  spars=30  act=6  lp=40.3810
+Epoch 39000:  MSE=1.52e-01  train acc=1.000  spars=30  act=6  lp=39.6043
+Epoch 40000:  MSE=1.52e-01  train acc=1.000  spars=30  act=6  lp=40.4996
+Epoch 41000:  MSE=1.52e-01  train acc=1.000  spars=30  act=6  lp=39.8364
+Epoch 42000:  MSE=1.52e-01  train acc=1.000  spars=30  act=6  lp=40.9790
+Epoch 43000:  MSE=1.52e-01  train acc=1.000  spars=30  act=6  lp=40.5821
+Epoch 44000:  MSE=1.52e-01  train acc=1.000  spars=30  act=6  lp=40.2421
+Epoch 45000:  MSE=1.52e-01  train acc=1.000  spars=30  act=6  lp=41.0487
+Epoch 46000:  MSE=1.52e-01  train acc=1.000  spars=30  act=6  lp=40.3780
+Epoch 47000:  MSE=1.52e-01  train acc=1.000  spars=30  act=6  lp=40.1551
+Epoch 48000:  MSE=1.53e-01  train acc=1.000  spars=30  act=6  lp=41.2543
+Epoch 49000:  MSE=1.52e-01  train acc=1.000  spars=30  act=6  lp=40.4364
+Epoch 50000:  MSE=1.52e-01  train acc=1.000  spars=30  act=6  lp=42.1535
+Epoch 51000:  MSE=1.52e-01  train acc=1.000  spars=28  act=6  lp=41.0261
+Epoch 52000:  MSE=1.52e-01  train acc=1.000  spars=28  act=6  lp=40.0423
+Epoch 53000:  MSE=1.52e-01  train acc=1.000  spars=28  act=6  lp=39.0205
+Epoch 54000:  MSE=1.52e-01  train acc=1.000  spars=30  act=6  lp=43.0487
+Epoch 55000:  MSE=1.52e-01  train acc=1.000  spars=30  act=6  lp=41.8302
+Epoch 56000:  MSE=1.52e-01  train acc=1.000  spars=28  act=6  lp=40.5287
+Epoch 57000:  MSE=1.52e-01  train acc=1.000  spars=29  act=6  lp=39.1632
+Epoch 58000:  MSE=1.52e-01  train acc=1.000  spars=30  act=6  lp=41.8063
+Epoch 59000:  MSE=1.52e-01  train acc=1.000  spars=30  act=6  lp=40.3333
+Epoch 59100:  MSE=1.52e-01  train acc=1.000  spars=29  act=6  lp=40.2330
+stopped at epoch 59100 (rule); CPU 80.8 s, wall 120.3 s
+last iterate: train acc=1.000 spars=29 whole-dataset acc=0.568 (155 points)  out-of-sample acc=0.538 (145 points)
+best iterate (epoch 19700): train acc=1.000 spars=27 act=6 whole-dataset acc=0.574  out-of-sample acc=0.545
+saved metrics to src\results\compare_20261206_040848_K10\runs\hepatitis_N10_s22_p1.json

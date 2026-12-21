@@ -1,0 +1,117 @@
+{
+  "formulation": "MILP1",
+  "args": {
+    "K": 5,
+    "N": 10,
+    "data": "blood-transfusion-center",
+    "noise": 0.0,
+    "factor": 0.5,
+    "n_features": 2,
+    "cluster_std": 1.0,
+    "n_total": 1000,
+    "seed": 22,
+    "no_scale": false,
+    "check_conflicts": false,
+    "formulation": "MILP1",
+    "margin": 1.0,
+    "exact": true,
+    "w_bound": 10.0,
+    "b_bound": 1.0,
+    "v_bound": 1.0,
+    "retries": 3,
+    "time_limit": 900.0,
+    "cpu_time": true,
+    "wall_limit": null,
+    "threads": 1,
+    "verbose": false,
+    "gurobi_log": null,
+    "out": "classification/results/CPAIOR/THURSDAY/compare_THURSDAY_N10_K5/runs/blood-transfusion-center_N10_s22_MILP1_THURSDAY.json"
+  },
+  "D": 3,
+  "features": [
+    "Recency",
+    "Frequency",
+    "Time"
+  ],
+  "label": "Donated_Blood",
+  "n_total": 748,
+  "n_oos": 738,
+  "train_idx": [
+    197,
+    487,
+    147,
+    569,
+    701,
+    343,
+    65,
+    488,
+    12,
+    271
+  ],
+  "attempts": [
+    {
+      "w_bound": 10.0,
+      "b_bound": 1.0,
+      "status": "Optimal",
+      "UB": 5.0,
+      "LB": 5.0,
+      "nodes": 308225,
+      "runtime": 366.09100008010864,
+      "subproblems": null
+    }
+  ],
+  "status": "Optimal",
+  "objective": 5.0,
+  "LB": 5.0,
+  "nodes": 308225,
+  "runtime": 366.09100008010864,
+  "cpu_seconds": 363.328125,
+  "wall_seconds": 366.11182713508606,
+  "wall_limit": null,
+  "wall_capped": false,
+  "full_acc": 0.7820855614973262,
+  "oos_acc": 0.7791327913279132,
+  "mse": 8.011868568650901e-32,
+  "acc": 1.0,
+  "spars": 5,
+  "act": 3,
+  "min_margin": 0.9999999999999999,
+  "gap": 0.0,
+  "W": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      -8.299777012491953,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      10.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      -1.0372153647782039,
+      6.46132676803623
+    ]
+  ],
+  "b": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "v": [
+    -1.0,
+    -1.0,
+    -1.0,
+    1.0,
+    -1.0
+  ]
+}

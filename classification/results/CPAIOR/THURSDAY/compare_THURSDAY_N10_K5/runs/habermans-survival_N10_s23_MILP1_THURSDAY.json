@@ -1,0 +1,82 @@
+{
+  "formulation": "MILP1",
+  "args": {
+    "K": 5,
+    "N": 10,
+    "data": "habermans-survival",
+    "noise": 0.0,
+    "factor": 0.5,
+    "n_features": 2,
+    "cluster_std": 1.0,
+    "n_total": 1000,
+    "seed": 23,
+    "no_scale": false,
+    "check_conflicts": false,
+    "formulation": "MILP1",
+    "margin": 1.0,
+    "exact": true,
+    "w_bound": 10.0,
+    "b_bound": 1.0,
+    "v_bound": 1.0,
+    "retries": 3,
+    "time_limit": 900.0,
+    "cpu_time": true,
+    "wall_limit": null,
+    "threads": 1,
+    "verbose": false,
+    "gurobi_log": null,
+    "out": "classification/results/CPAIOR/THURSDAY/compare_THURSDAY_N10_K5/runs/habermans-survival_N10_s23_MILP1_THURSDAY.json"
+  },
+  "D": 3,
+  "features": [
+    "age",
+    "operation_year",
+    "positive_auxillary_nodes"
+  ],
+  "label": "survival_status=died_within_5_years",
+  "n_total": 306,
+  "n_oos": 296,
+  "train_idx": [
+    36,
+    79,
+    126,
+    10,
+    38,
+    199,
+    206,
+    192,
+    34,
+    183
+  ],
+  "attempts": [
+    {
+      "w_bound": 10.0,
+      "b_bound": 1.0,
+      "status": "Infeasible",
+      "UB": Infinity,
+      "LB": null,
+      "nodes": 362648,
+      "runtime": 831.0820000171661,
+      "subproblems": null
+    },
+    {
+      "w_bound": 100.0,
+      "b_bound": 10.0,
+      "status": "TimeLimit",
+      "UB": Infinity,
+      "LB": 3.0,
+      "nodes": 93940,
+      "runtime": 166.8899998664856,
+      "subproblems": null
+    }
+  ],
+  "status": "TimeLimit",
+  "objective": Infinity,
+  "LB": 3.0,
+  "nodes": 456588,
+  "runtime": 997.9719998836517,
+  "cpu_seconds": 900.046875,
+  "wall_seconds": 998.172164440155,
+  "wall_limit": null,
+  "wall_capped": false
+}

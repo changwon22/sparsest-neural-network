@@ -1,0 +1,11 @@
+Set parameter Username
+Set parameter LicenseID to value 2887987
+Academic license - for non-commercial use only - expires 2027-11-24
+data=credit-approval  N=10  D=10  K=10  class balance (+1)=0.50
+features: A3, A8, A9=t, A10=t, A11, A12=t, A13=g, A13=p, A13=s, A15  |  label: A16=+ (larger value -> +1)
+MIP: MILP1  exact: f(x_n) = y_n  time limit=900 s CPU
+attempt 1: bounds w=10 b=1  status=TimeLimit  objective=11  LB=1.0000000000411597  nodes=67790  933.8 s
+CPU 900.2 s, wall 934.1 s
+status=TimeLimit  MSE=1.60e-30  train acc=1.000  spars=11  act=4  min margin=1.000  gap=90.9%
+whole-dataset acc=0.725 (690 points)  out-of-sample acc=0.721 (680 points)
+saved results to classification/results/CPAIOR/THURSDAY/compare_THURSDAY_N10_K10/runs/credit-approval_N10_s21_MILP1_THURSDAY.json

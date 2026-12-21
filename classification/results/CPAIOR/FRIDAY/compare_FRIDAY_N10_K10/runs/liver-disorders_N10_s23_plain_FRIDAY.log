@@ -1,0 +1,40 @@
+data=liver-disorders  N=10  D=5  K=10  plain (no sparsity step)  class balance (+1)=0.10
+features: mcv, alkphos, sgpt, sgot, gammagt  |  label: drinks>3 (larger value -> +1)
+snapshot: fixed (old v x old w)
+best iterate checked every 100 epochs; stop: epoch >= max(3 x e_best, e_best + 30000), CPU budget 300 s, at most 10000000 epochs
+Epoch 1:  MSE=9.97e-01  train acc=0.500  spars=60  act=10  lp=1.5205
+Epoch 1000:  MSE=1.11e-01  train acc=0.900  spars=60  act=10  lp=22.1491
+Epoch 2000:  MSE=1.01e-01  train acc=0.900  spars=60  act=10  lp=22.4317
+Epoch 3000:  MSE=1.01e-01  train acc=0.900  spars=60  act=10  lp=23.0059
+Epoch 4000:  MSE=1.02e-01  train acc=0.900  spars=60  act=10  lp=23.8098
+Epoch 5000:  MSE=1.02e-01  train acc=0.900  spars=60  act=10  lp=24.6616
+Epoch 6000:  MSE=1.02e-01  train acc=0.900  spars=60  act=10  lp=24.3084
+Epoch 7000:  MSE=1.02e-01  train acc=0.900  spars=60  act=10  lp=24.3976
+Epoch 8000:  MSE=1.02e-01  train acc=0.900  spars=60  act=10  lp=23.8610
+Epoch 9000:  MSE=1.02e-01  train acc=0.900  spars=60  act=10  lp=24.0613
+Epoch 10000:  MSE=1.02e-01  train acc=0.900  spars=60  act=10  lp=24.0686
+Epoch 11000:  MSE=1.01e-01  train acc=0.900  spars=60  act=10  lp=23.7141
+Epoch 12000:  MSE=1.01e-01  train acc=0.900  spars=60  act=10  lp=23.1669
+Epoch 13000:  MSE=1.02e-01  train acc=0.900  spars=60  act=10  lp=23.4271
+Epoch 14000:  MSE=1.02e-01  train acc=0.900  spars=60  act=10  lp=23.8147
+Epoch 15000:  MSE=1.02e-01  train acc=0.900  spars=60  act=10  lp=23.3145
+Epoch 16000:  MSE=1.02e-01  train acc=0.900  spars=60  act=10  lp=23.4311
+Epoch 17000:  MSE=1.02e-01  train acc=0.900  spars=60  act=10  lp=22.7711
+Epoch 18000:  MSE=1.02e-01  train acc=0.900  spars=60  act=10  lp=23.3050
+Epoch 19000:  MSE=1.02e-01  train acc=0.900  spars=60  act=10  lp=23.4262
+Epoch 20000:  MSE=1.03e-01  train acc=0.900  spars=60  act=10  lp=23.5779
+Epoch 21000:  MSE=1.01e-01  train acc=0.900  spars=60  act=10  lp=22.8694
+Epoch 22000:  MSE=1.02e-01  train acc=0.900  spars=60  act=10  lp=23.6432
+Epoch 23000:  MSE=1.00e-01  train acc=0.900  spars=60  act=10  lp=27.8701
+Epoch 24000:  MSE=1.00e-01  train acc=0.900  spars=60  act=10  lp=27.8703
+Epoch 25000:  MSE=1.00e-01  train acc=0.900  spars=60  act=10  lp=27.8703
+Epoch 26000:  MSE=1.00e-01  train acc=0.900  spars=60  act=10  lp=27.8703
+Epoch 27000:  MSE=1.00e-01  train acc=0.900  spars=60  act=10  lp=27.7102
+Epoch 28000:  MSE=1.00e-01  train acc=0.900  spars=60  act=10  lp=27.8042
+Epoch 29000:  MSE=1.00e-01  train acc=0.900  spars=60  act=10  lp=27.8044
+Epoch 30000:  MSE=1.00e-01  train acc=0.900  spars=60  act=10  lp=27.8044
+Epoch 30100:  MSE=1.00e-01  train acc=0.900  spars=60  act=10  lp=27.8044
+stopped at epoch 30100 (rule); CPU 30.9 s, wall 44.5 s
+last iterate: train acc=0.900 spars=60 whole-dataset acc=0.522 (345 points)  out-of-sample acc=0.51 (335 points)
+best iterate (epoch 100): train acc=0.900 spars=60 act=10 whole-dataset acc=0.551  out-of-sample acc=0.54
+saved metrics to src\results\compare_20261206_040848_K10\runs\liver-disorders_N10_s23_plain.json

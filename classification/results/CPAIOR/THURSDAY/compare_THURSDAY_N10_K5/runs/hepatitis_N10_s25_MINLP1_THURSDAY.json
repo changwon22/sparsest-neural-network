@@ -1,0 +1,125 @@
+{
+  "formulation": "MINLP1",
+  "args": {
+    "K": 5,
+    "N": 10,
+    "data": "hepatitis",
+    "noise": 0.0,
+    "factor": 0.5,
+    "n_features": 2,
+    "cluster_std": 1.0,
+    "n_total": 1000,
+    "seed": 25,
+    "no_scale": false,
+    "check_conflicts": false,
+    "formulation": "MINLP1",
+    "margin": 1.0,
+    "exact": true,
+    "w_bound": 10.0,
+    "b_bound": 1.0,
+    "v_bound": 1.0,
+    "retries": 3,
+    "time_limit": 900.0,
+    "cpu_time": true,
+    "wall_limit": null,
+    "threads": 1,
+    "verbose": false,
+    "gurobi_log": null,
+    "out": "classification/results/CPAIOR/THURSDAY/compare_THURSDAY_N10_K5/runs/hepatitis_N10_s25_MINLP1_THURSDAY.json"
+  },
+  "D": 4,
+  "features": [
+    "Age",
+    "Sex=female",
+    "Antivirals=yes",
+    "Histology=yes"
+  ],
+  "label": "Class=die",
+  "n_total": 155,
+  "n_oos": 145,
+  "train_idx": [
+    24,
+    34,
+    73,
+    56,
+    154,
+    0,
+    82,
+    126,
+    23,
+    32
+  ],
+  "attempts": [
+    {
+      "w_bound": 10.0,
+      "b_bound": 1.0,
+      "status": "TimeLimit",
+      "UB": 3.0,
+      "LB": 1.0000000000000036,
+      "nodes": 363620,
+      "runtime": 910.9830000400543,
+      "subproblems": null
+    }
+  ],
+  "status": "TimeLimit",
+  "objective": 3.0,
+  "LB": 1.0000000000000036,
+  "nodes": 363620,
+  "runtime": 910.9830000400543,
+  "cpu_seconds": 900.09375,
+  "wall_seconds": 911.0903112888336,
+  "wall_limit": null,
+  "wall_capped": false,
+  "full_acc": 0.7032258064516129,
+  "oos_acc": 0.6827586206896552,
+  "mse": 4.851810111471311e-27,
+  "acc": 1.0,
+  "spars": 3,
+  "act": 2,
+  "min_margin": 0.9999999999997797,
+  "gap": 66.66666666666656,
+  "W": [
+    [
+      4.733333463229549,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      1.9333333327453524,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "b": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+  ],
+  "v": [
+    1.0,
+    1.0,
+    -1.0,
+    1.0,
+    -1.0
+  ]
+}

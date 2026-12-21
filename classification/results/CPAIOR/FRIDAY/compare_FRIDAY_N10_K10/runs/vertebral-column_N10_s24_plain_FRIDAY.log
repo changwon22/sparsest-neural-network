@@ -1,0 +1,40 @@
+data=vertebral-column  N=10  D=5  K=10  plain (no sparsity step)  class balance (+1)=0.80
+features: pelvic_incidence, pelvic_tilt, lumbar_lordosis_angle, pelvic_radius, degree_spondylolisthesis  |  label: class=Abnormal (larger value -> +1)
+snapshot: fixed (old v x old w)
+best iterate checked every 100 epochs; stop: epoch >= max(3 x e_best, e_best + 30000), CPU budget 300 s, at most 10000000 epochs
+Epoch 1:  MSE=9.17e-01  train acc=0.800  spars=60  act=10  lp=2.7882
+Epoch 1000:  MSE=2.00e-01  train acc=0.800  spars=60  act=10  lp=18.8515
+Epoch 2000:  MSE=2.00e-01  train acc=0.800  spars=60  act=10  lp=19.8762
+Epoch 3000:  MSE=2.00e-01  train acc=0.800  spars=60  act=10  lp=19.8762
+Epoch 4000:  MSE=2.00e-01  train acc=0.800  spars=60  act=10  lp=19.8762
+Epoch 5000:  MSE=2.00e-01  train acc=0.800  spars=60  act=10  lp=19.8762
+Epoch 6000:  MSE=2.00e-01  train acc=0.800  spars=60  act=10  lp=19.8762
+Epoch 7000:  MSE=2.00e-01  train acc=0.800  spars=60  act=10  lp=19.8762
+Epoch 8000:  MSE=2.00e-01  train acc=0.800  spars=60  act=10  lp=19.8762
+Epoch 9000:  MSE=2.00e-01  train acc=0.800  spars=60  act=10  lp=19.8762
+Epoch 10000:  MSE=2.00e-01  train acc=0.800  spars=60  act=10  lp=19.8762
+Epoch 11000:  MSE=2.00e-01  train acc=0.800  spars=60  act=10  lp=19.8762
+Epoch 12000:  MSE=2.00e-01  train acc=0.800  spars=60  act=10  lp=19.8762
+Epoch 13000:  MSE=2.00e-01  train acc=0.800  spars=60  act=10  lp=19.8762
+Epoch 14000:  MSE=2.00e-01  train acc=0.800  spars=60  act=10  lp=19.8762
+Epoch 15000:  MSE=2.00e-01  train acc=0.800  spars=60  act=10  lp=19.8762
+Epoch 16000:  MSE=2.00e-01  train acc=0.800  spars=60  act=10  lp=19.8762
+Epoch 17000:  MSE=2.00e-01  train acc=0.800  spars=60  act=10  lp=19.8762
+Epoch 18000:  MSE=2.00e-01  train acc=0.800  spars=60  act=10  lp=19.8762
+Epoch 19000:  MSE=2.00e-01  train acc=0.800  spars=60  act=10  lp=19.8762
+Epoch 20000:  MSE=2.00e-01  train acc=0.800  spars=60  act=10  lp=19.8762
+Epoch 21000:  MSE=2.00e-01  train acc=0.800  spars=60  act=10  lp=19.8762
+Epoch 22000:  MSE=2.00e-01  train acc=0.800  spars=60  act=10  lp=19.8762
+Epoch 23000:  MSE=2.00e-01  train acc=0.800  spars=60  act=10  lp=19.8762
+Epoch 24000:  MSE=2.00e-01  train acc=0.800  spars=60  act=10  lp=19.8762
+Epoch 25000:  MSE=2.00e-01  train acc=0.800  spars=60  act=10  lp=19.8762
+Epoch 26000:  MSE=2.00e-01  train acc=0.800  spars=60  act=10  lp=19.8762
+Epoch 27000:  MSE=2.00e-01  train acc=0.800  spars=60  act=10  lp=19.8762
+Epoch 28000:  MSE=2.00e-01  train acc=0.800  spars=60  act=10  lp=19.8762
+Epoch 29000:  MSE=2.00e-01  train acc=0.800  spars=60  act=10  lp=19.8762
+Epoch 30000:  MSE=2.00e-01  train acc=0.800  spars=60  act=10  lp=19.8762
+Epoch 30100:  MSE=2.00e-01  train acc=0.800  spars=60  act=10  lp=19.8762
+stopped at epoch 30100 (rule); CPU 33.2 s, wall 48.5 s
+last iterate: train acc=0.800 spars=60 whole-dataset acc=0.644 (309 points)  out-of-sample acc=0.639 (299 points)
+best iterate (epoch 100): train acc=0.800 spars=60 act=10 whole-dataset acc=0.673  out-of-sample acc=0.669
+saved metrics to src\results\compare_20261206_040848_K10\runs\vertebral-column_N10_s24_plain.json

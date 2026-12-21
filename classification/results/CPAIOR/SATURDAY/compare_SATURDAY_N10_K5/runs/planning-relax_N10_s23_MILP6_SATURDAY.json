@@ -1,0 +1,234 @@
+{
+  "formulation": "MILP6",
+  "args": {
+    "K": 5,
+    "N": 10,
+    "data": "planning-relax",
+    "noise": 0.0,
+    "factor": 0.5,
+    "n_features": 2,
+    "cluster_std": 1.0,
+    "n_total": 1000,
+    "seed": 23,
+    "no_scale": false,
+    "check_conflicts": false,
+    "formulation": "MILP6",
+    "margin": 1.0,
+    "exact": true,
+    "w_bound": 10.0,
+    "b_bound": 100.0,
+    "v_bound": 1.0,
+    "retries": 0,
+    "time_limit": 900.0,
+    "cpu_time": true,
+    "wall_limit": null,
+    "threads": 1,
+    "verbose": false,
+    "gurobi_log": null,
+    "out": "classification/results/CPAIOR/SATURDAY/compare_SATURDAY_N10_K5/runs/planning-relax_N10_s23_MILP6_SATURDAY.json"
+  },
+  "D": 12,
+  "features": [
+    "coef1",
+    "coef2",
+    "coef3",
+    "coef4",
+    "coef5",
+    "coef6",
+    "coef7",
+    "coef8",
+    "coef9",
+    "coef10",
+    "coef11",
+    "coef12"
+  ],
+  "label": "class=2",
+  "n_total": 182,
+  "n_oos": 172,
+  "train_idx": [
+    21,
+    46,
+    73,
+    6,
+    22,
+    118,
+    120,
+    112,
+    20,
+    108
+  ],
+  "attempts": [
+    {
+      "w_bound": 10.0,
+      "b_bound": 100.0,
+      "status": "TimeLimit",
+      "UB": 7.0,
+      "LB": 4.0,
+      "nodes": 905955,
+      "runtime": 910.3050000667572,
+      "subproblems": [
+        {
+          "k": 2,
+          "status": "TimeLimit",
+          "cpu_seconds": 500.265625,
+          "gurobi_seconds": 506.00600004196167,
+          "time_limit": 500.0,
+          "nodes": 433258,
+          "UB": 7.0,
+          "LB": 4.000000000000002,
+          "cutoff": null
+        },
+        {
+          "k": 3,
+          "status": "TimeLimit",
+          "cpu_seconds": 199.90625,
+          "gurobi_seconds": 201.92700004577637,
+          "time_limit": 199.8671875,
+          "nodes": 154961,
+          "UB": null,
+          "LB": 4.0,
+          "cutoff": 6.001
+        },
+        {
+          "k": 1,
+          "status": "TimeLimit",
+          "cpu_seconds": 99.96875,
+          "gurobi_seconds": 101.21000003814697,
+          "time_limit": 99.9140625,
+          "nodes": 165357,
+          "UB": null,
+          "LB": 4.0,
+          "cutoff": 6.001
+        },
+        {
+          "k": 4,
+          "status": "TimeLimit",
+          "cpu_seconds": 99.90625,
+          "gurobi_seconds": 101.16199994087219,
+          "time_limit": 99.859375,
+          "nodes": 152379,
+          "UB": null,
+          "LB": 5.0,
+          "cutoff": 6.001
+        }
+      ]
+    }
+  ],
+  "status": "TimeLimit",
+  "objective": 7.0,
+  "LB": 4.0,
+  "nodes": 905955,
+  "runtime": 910.3050000667572,
+  "cpu_seconds": 900.046875,
+  "wall_seconds": 910.781742811203,
+  "wall_limit": null,
+  "wall_capped": false,
+  "full_acc": 0.5054945054945055,
+  "oos_acc": 0.47674418604651164,
+  "mse": 9.895914929351559e-28,
+  "acc": 1.0,
+  "spars": 7,
+  "act": 3,
+  "min_margin": 0.9999999999999005,
+  "gap": 42.857142857142854,
+  "W": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      10.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -4.757167197515457
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -1.1382194902594125
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      -7.399981111203714,
+      4.841684848763602
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "b": [
+    0.0,
+    1.0,
+    0.0,
+    -3.742362754414925,
+    0.0
+  ],
+  "v": [
+    -1.0,
+    -1.0,
+    1.0,
+    1.0,
+    1.0
+  ]
+}
