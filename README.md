@@ -3,7 +3,7 @@
 Code and results for the paper **"What is the sparsest neural network that fits the data?"**
 by Changwon Lee, Jeff Linderoth and Thiago Serra.
 
-The paper asks for the one-hidden-layer ReLU network with the fewest nonzero weights and
+The paper asks for the single-hidden-layer ReLU network with the fewest nonzero weights and
 biases that fits a training sample exactly. It compares mixed-integer formulations of this
 problem with gradient descent (plain and sparsified) on binary classification samples from 23
 datasets.
